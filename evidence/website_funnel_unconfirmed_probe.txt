@@ -1,0 +1,15 @@
+04668891 | orthoscopics.co.uk | title="" | name_core_in_text=False | "VAT"_word=False | chars=0
+04668891 | orthoscopics.com | title="" | name_core_in_text=False | "VAT"_word=False | chars=0
+11488890 | colchesterradio.com | title="Actual Radio Colchester - Local Radio from Colchester for North East E" | name_core_in_text=False | "VAT"_word=False | chars=5195
+17284120 | pjpaesthetics.co.uk | title="Home | PJP Aesthetics" | name_core_in_text=True | "VAT"_word=False | chars=4677
+15055276 | simabelrealty.com | title="Simabel Realty – Real Estate in the UK" | name_core_in_text=True | "VAT"_word=False | chars=3713
+09529266 | limestoneuk.co.uk | title="Limestone Tiles UK - Floor Tiles Supplier in London" | name_core_in_text=True | "VAT"_word=False | chars=4308
+09529266 | limestoneuk.com | title="Limestone Tiles UK - Floor Tiles Supplier in London" | name_core_in_text=True | "VAT"_word=False | chars=4308
+17054647 | chemycare.co.uk | title="Welcome to Chemycare Pharmacy" | name_core_in_text=True | "VAT"_word=False | chars=11307
+17054647 | chemycare.com | title="Welcome to Chemycare Pharmacy" | name_core_in_text=True | "VAT"_word=False | chars=11307
+05020794 | boxelle.co.uk | title="Boxelle · Branded packaging and stickers" | name_core_in_text=True | "VAT"_word=False | chars=4353
+08832957 | manchesterpropertymanagement.co.uk | title="MPM (UK) ~ Manchester Property Management" | name_core_in_text=True | "VAT"_word=False | chars=1926
+06733717 | abundancehill.co.uk | title="" | name_core_in_text=False | "VAT"_word=False | chars=0
+06733717 | abundancehill.com | title="Home :: Abundance Hill" | name_core_in_text=True | "VAT"_word=False | chars=1700
+08144055 | checkprovide.co.uk | title="" | name_core_in_text=False | "VAT"_word=False | chars=0
+08144055 | checkprovide.com | title="AI-Powered BS7858 & Compliance Screening | CheckProvide" | name_core_in_text=True | "VAT"_word=False | chars=9965

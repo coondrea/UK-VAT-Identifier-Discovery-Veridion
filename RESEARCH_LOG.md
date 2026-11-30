@@ -185,3 +185,78 @@ Outputs: `data/sample_companies.json`, `evidence/ch_sample_attempts.csv`,
   not be the trading address HMRC holds. Not yet checked.
 
 **Next step:** User decides what to test first for VAT discovery on this sample.
+
+---
+
+## 2026-11-30 — Company websites as a VAT source: funnel on the 20-company sample
+
+**Goal:** Measure, stage by stage, how far a no-budget website route gets: find the
+company's site, confirm it belongs to the company, extract VAT candidates, verify.
+
+**What was run:** `scripts/website_funnel.py` on `data/sample_companies.json` (20 companies).
+- Discovery: domains guessed from the registered name with LIMITED/LTD/PLC/LLP removed
+  and "&" turned into "and", as one joined slug and one hyphenated slug (if there is more
+  than one word), each with `.co.uk`, `.com`, `.uk`, over `https://`. 100 domains tried.
+- Confirmation: a site counts as the company's only if the homepage + up to 5 same-site
+  pages whose link mentions contact/terms/privacy/about/legal/imprint/policy show the
+  Companies House number (leading zeros optional) or the exact registered name AND the
+  registered postcode.
+- Extraction: 60 characters after each word "VAT"; regex for 9 or 12 digits with optional
+  "GB" and spaces, and for GBGD/GBHA + 3 digits; local checksum on the 9/12-digit forms.
+- Politeness: User-Agent `VATDiscoveryResearchBot/0.1 (...)`, robots.txt checked, 1 s
+  between requests, sequential.
+- Follow-up probe: re-fetched each homepage that returned 200 and recorded the title,
+  whether the name (minus LIMITED/LTD) appears, whether the word "VAT" appears, and
+  the text length.
+
+Raw outputs: `evidence/website_funnel_run.json`, `evidence/website_funnel_stdout.txt`,
+`evidence/website_funnel_unconfirmed_probe.txt`.
+
+**Raw result (funnel):**
+| Stage | Companies |
+|---|---|
+| Sample | 20 |
+| 1. No site found (no guessed domain returned 200) | 10 |
+| 1. Site found (200) but not confirmed | 9 |
+| 1. Site confirmed | 1 (05020794 BOXELLE LTD, boxelle.co.uk) |
+| 2. Confirmed site with a VAT candidate | 0 |
+| 2. ... with a checksum-valid candidate | 0 |
+| 3. Verified at HMRC | not run (no production access) |
+| Unconfirmed sites with a VAT candidate | 0 |
+
+The 10 "no site" include 10470794 (dannetwork.com returned HTTP 530) and 10 companies
+where no guessed domain answered at all.
+
+**Raw result (probe of the 9 unconfirmed):**
+- 7 companies have a homepage whose text contains the company's name and whose title
+  looks like a real business site (17284120 PJP Aesthetics, 15055276 Simabel Realty,
+  09529266 Limestone Tiles UK, 17054647 Chemycare Pharmacy, 08832957 MPM (UK),
+  06733717 Abundance Hill on .com, 08144055 CheckProvide on .com). None of their
+  fetched pages showed the company number or exact name + postcode.
+- 1 company (11488890 COLCHESTER RADIO LTD): colchesterradio.com redirects to
+  actualradio.com ("Actual Radio Colchester"); the registered name does not appear.
+- 1 company (04668891 ORTHOSCOPICS LIMITED): both domains return 200 with 0 characters
+  of visible text (empty page or JavaScript-only).
+- The word "VAT" appears on none of the 15 homepages probed, including the confirmed one.
+
+**Interpretation:**
+- On this sample the website route fails at stage 1, before VAT extraction is even
+  tested: 1 of 20 sites could be confirmed. The main cause is not missing websites
+  (at least 8 of 20 likely have one) but that small-company sites rarely print their
+  company number, so the strict ownership rule rejects them.
+- The strict rule is deliberate: a looser rule (name on the page) would accept sites we
+  cannot prove belong to the company, which is exactly where wrong-company VAT numbers
+  come from. Relaxing it is a decision for the user, and it would need its own
+  false-positive measurement.
+- Zero VAT candidates anywhere, even on probable own sites. Small companies' sites in
+  this sample do not show VAT numbers on homepage/contact/terms/privacy. This fits
+  the sample: many are likely below the VAT threshold or not trading online. We cannot
+  tell "not VAT-registered" from "not published" with this source.
+- Limits of this run: only homepage + up to 5 linked pages; no JavaScript rendering
+  (the 0-character pages may be JS sites); domain guessing misses brand names that
+  differ from the registered name (e.g. MPM's real domain is mpmuk1.com, reached only
+  via redirect). n = 20, so these are not rates to extrapolate.
+
+**Next step:** User decision. Options: scale to 150-200 to get rates with usable
+confidence intervals; or test sources where publishing the VAT number is more likely
+(e-commerce sites, which must show it on invoices, and legally mandated contexts).

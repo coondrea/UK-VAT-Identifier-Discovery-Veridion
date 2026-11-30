@@ -1,0 +1,434 @@
+{
+  "run_at_utc": "2026-11-30T21:26:04.577883+00:00",
+  "user_agent": "VATDiscoveryResearchBot/0.1 (one-off research prototype; low request rate)",
+  "funnel": {
+    "companies": 20,
+    "stage1_no_site_found": 10,
+    "stage1_site_found_not_confirmed": 9,
+    "stage1_site_confirmed": 1,
+    "stage2_confirmed_with_vat_candidate": 0,
+    "stage2_confirmed_with_checksum_valid_candidate": 0,
+    "stage3_verified_at_hmrc": "not run (no production access): all candidates unverified",
+    "unconfirmed_sites_with_vat_candidate": 0,
+    "domains_tried": 100
+  },
+  "results": [
+    {
+      "company_number": "04668891",
+      "company_name": "ORTHOSCOPICS LIMITED",
+      "domains_tried": [
+        "orthoscopics.co.uk",
+        "orthoscopics.com",
+        "orthoscopics.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "orthoscopics.co.uk",
+          "status": 200,
+          "final_url": "https://orthoscopics.co.uk/"
+        },
+        {
+          "domain": "orthoscopics.com",
+          "status": 200,
+          "final_url": "https://orthoscopics.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "11718103",
+      "company_name": "EMOSQ LONDON LTD",
+      "domains_tried": [
+        "emosqlondon.co.uk",
+        "emosqlondon.com",
+        "emosqlondon.uk",
+        "emosq-london.co.uk",
+        "emosq-london.com",
+        "emosq-london.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10470794",
+      "company_name": "DAN NETWORK LIMITED",
+      "domains_tried": [
+        "dannetwork.co.uk",
+        "dannetwork.com",
+        "dannetwork.uk",
+        "dan-network.co.uk",
+        "dan-network.com",
+        "dan-network.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "dannetwork.com",
+          "status": 530,
+          "final_url": "https://dannetwork.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "11488890",
+      "company_name": "COLCHESTER RADIO LTD",
+      "domains_tried": [
+        "colchesterradio.co.uk",
+        "colchesterradio.com",
+        "colchesterradio.uk",
+        "colchester-radio.co.uk",
+        "colchester-radio.com",
+        "colchester-radio.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "colchesterradio.com",
+          "status": 200,
+          "final_url": "https://www.actualradio.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17284120",
+      "company_name": "PJP AESTHETICS LTD",
+      "domains_tried": [
+        "pjpaesthetics.co.uk",
+        "pjpaesthetics.com",
+        "pjpaesthetics.uk",
+        "pjp-aesthetics.co.uk",
+        "pjp-aesthetics.com",
+        "pjp-aesthetics.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "pjpaesthetics.co.uk",
+          "status": 200,
+          "final_url": "https://www.pjpaesthetics.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15055276",
+      "company_name": "SIMABEL REALTY LIMITED",
+      "domains_tried": [
+        "simabelrealty.co.uk",
+        "simabelrealty.com",
+        "simabelrealty.uk",
+        "simabel-realty.co.uk",
+        "simabel-realty.com",
+        "simabel-realty.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "simabelrealty.com",
+          "status": 200,
+          "final_url": "https://simabelrealty.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "SC440167",
+      "company_name": "ESPICE INNOVATIONS LIMITED",
+      "domains_tried": [
+        "espiceinnovations.co.uk",
+        "espiceinnovations.com",
+        "espiceinnovations.uk",
+        "espice-innovations.co.uk",
+        "espice-innovations.com",
+        "espice-innovations.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10857816",
+      "company_name": "A SCHOLES JOINER LIMITED",
+      "domains_tried": [
+        "ascholesjoiner.co.uk",
+        "ascholesjoiner.com",
+        "ascholesjoiner.uk",
+        "a-scholes-joiner.co.uk",
+        "a-scholes-joiner.com",
+        "a-scholes-joiner.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "09529266",
+      "company_name": "LIMESTONEUK LIMITED",
+      "domains_tried": [
+        "limestoneuk.co.uk",
+        "limestoneuk.com",
+        "limestoneuk.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "limestoneuk.co.uk",
+          "status": 200,
+          "final_url": "https://limestoneuk.com/"
+        },
+        {
+          "domain": "limestoneuk.com",
+          "status": 200,
+          "final_url": "https://limestoneuk.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "06801399",
+      "company_name": "LIFETIME FINANCIAL SOLUTIONS (YORKSHIRE) LTD",
+      "domains_tried": [
+        "lifetimefinancialsolutionsyorkshire.co.uk",
+        "lifetimefinancialsolutionsyorkshire.com",
+        "lifetimefinancialsolutionsyorkshire.uk",
+        "lifetime-financial-solutions-yorkshire.co.uk",
+        "lifetime-financial-solutions-yorkshire.com",
+        "lifetime-financial-solutions-yorkshire.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17054647",
+      "company_name": "CHEMYCARE LIMITED",
+      "domains_tried": [
+        "chemycare.co.uk",
+        "chemycare.com",
+        "chemycare.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "chemycare.co.uk",
+          "status": 200,
+          "final_url": "https://chemycare.co.uk/"
+        },
+        {
+          "domain": "chemycare.com",
+          "status": 200,
+          "final_url": "https://chemycare.co.uk"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "05020794",
+      "company_name": "BOXELLE LTD",
+      "domains_tried": [
+        "boxelle.co.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "boxelle.co.uk",
+          "status": 200,
+          "final_url": "https://boxelle.co.uk/"
+        }
+      ],
+      "confirmed_site": "boxelle.co.uk",
+      "pages_fetched": [
+        "https://boxelle.co.uk/",
+        "https://boxelle.co.uk/about",
+        "https://boxelle.co.uk/privacy",
+        "https://boxelle.co.uk/cookies",
+        "https://boxelle.co.uk/terms"
+      ],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "13992615",
+      "company_name": "RGD PLUMBING LTD",
+      "domains_tried": [
+        "rgdplumbing.co.uk",
+        "rgdplumbing.com",
+        "rgdplumbing.uk",
+        "rgd-plumbing.co.uk",
+        "rgd-plumbing.com",
+        "rgd-plumbing.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16007385",
+      "company_name": "FLM RECRUIT LTD",
+      "domains_tried": [
+        "flmrecruit.co.uk",
+        "flmrecruit.com",
+        "flmrecruit.uk",
+        "flm-recruit.co.uk",
+        "flm-recruit.com",
+        "flm-recruit.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08832957",
+      "company_name": "MANCHESTER PROPERTY MANAGEMENT LIMITED",
+      "domains_tried": [
+        "manchesterpropertymanagement.co.uk",
+        "manchesterpropertymanagement.com",
+        "manchesterpropertymanagement.uk",
+        "manchester-property-management.co.uk",
+        "manchester-property-management.com",
+        "manchester-property-management.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "manchesterpropertymanagement.co.uk",
+          "status": 200,
+          "final_url": "https://mpmuk1.com"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15488239",
+      "company_name": "BESTLEG UK LTD",
+      "domains_tried": [
+        "bestleguk.co.uk",
+        "bestleguk.com",
+        "bestleguk.uk",
+        "bestleg-uk.co.uk",
+        "bestleg-uk.com",
+        "bestleg-uk.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17396076",
+      "company_name": "LUCIE'S COFFEE & BAKES LTD",
+      "domains_tried": [
+        "luciescoffeeandbakes.co.uk",
+        "luciescoffeeandbakes.com",
+        "luciescoffeeandbakes.uk",
+        "lucies-coffee-and-bakes.co.uk",
+        "lucies-coffee-and-bakes.com",
+        "lucies-coffee-and-bakes.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "06733717",
+      "company_name": "ABUNDANCE HILL LTD",
+      "domains_tried": [
+        "abundancehill.co.uk",
+        "abundancehill.com",
+        "abundancehill.uk",
+        "abundance-hill.co.uk",
+        "abundance-hill.com",
+        "abundance-hill.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "abundancehill.co.uk",
+          "status": 200,
+          "final_url": "https://abundancehill.co.uk/"
+        },
+        {
+          "domain": "abundancehill.com",
+          "status": 200,
+          "final_url": "https://abundancehill.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12285855",
+      "company_name": "BLISSWELL LIMITED",
+      "domains_tried": [
+        "blisswell.co.uk",
+        "blisswell.com",
+        "blisswell.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08144055",
+      "company_name": "CHECKPROVIDE LIMITED",
+      "domains_tried": [
+        "checkprovide.co.uk",
+        "checkprovide.com",
+        "checkprovide.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "checkprovide.co.uk",
+          "status": 200,
+          "final_url": "https://checkprovide.co.uk/"
+        },
+        {
+          "domain": "checkprovide.com",
+          "status": 200,
+          "final_url": "https://checkprovide.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    }
+  ]
+}
