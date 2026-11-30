@@ -1,0 +1,75 @@
+{
+  "run_at_utc": "2026-11-30T20:20:13.521215+00:00",
+  "calls": [
+    {
+      "label": "spec example, simple check",
+      "target": "553557881",
+      "requester": null,
+      "local_checksum_ok": false,
+      "status": 200,
+      "body": {
+        "target": {
+          "name": "Credite Sberger Donal Inc.",
+          "vatNumber": "553557881",
+          "address": {
+            "line1": "131B Barton Hamlet",
+            "postcode": "SW97 5CK",
+            "countryCode": "GB"
+          }
+        },
+        "processingDate": "2026-11-30T20:20:15+00:00"
+      }
+    },
+    {
+      "label": "spec example, with requester VRN",
+      "target": "553557881",
+      "requester": "146295999727",
+      "local_checksum_ok": false,
+      "status": 200,
+      "body": {
+        "target": {
+          "name": "Credite Sberger Donal Inc.",
+          "vatNumber": "553557881",
+          "address": {
+            "line1": "131B Barton Hamlet",
+            "postcode": "SW97 5CK",
+            "countryCode": "GB"
+          }
+        },
+        "requester": "146295999727",
+        "consultationNumber": "YWN-MRX-YAY",
+        "processingDate": "2026-11-30T20:20:15+00:00"
+      }
+    },
+    {
+      "label": "number not in the sandbox list",
+      "target": "123456789",
+      "requester": null,
+      "local_checksum_ok": false,
+      "status": 404,
+      "body": {
+        "code": "NOT_FOUND",
+        "message": "targetVrn does not match a registered company"
+      }
+    },
+    {
+      "label": "bad format (5 digits)",
+      "target": "12345",
+      "requester": null,
+      "local_checksum_ok": false,
+      "status": 400,
+      "body": {
+        "code": "INVALID_REQUEST",
+        "message": "Invalid targetVrn - Vrn parameters should be 9 or 12 digits"
+      }
+    }
+  ],
+  "token_request": {
+    "status": 200,
+    "body_without_token": {
+      "scope": "read:vat",
+      "expires_in": 14400,
+      "token_type": "bearer"
+    }
+  }
+}
