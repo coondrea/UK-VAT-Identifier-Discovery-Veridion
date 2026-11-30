@@ -224,7 +224,7 @@ Raw outputs: `evidence/website_funnel_run.json`, `evidence/website_funnel_stdout
 | 3. Verified at HMRC | not run (no production access) |
 | Unconfirmed sites with a VAT candidate | 0 |
 
-The 10 "no site" include 10470794 (dannetwork.com returned HTTP 530) and 10 companies
+The 10 "no site" are 10470794 (dannetwork.com returned HTTP 530) and 9 companies
 where no guessed domain answered at all.
 
 **Raw result (probe of the 9 unconfirmed):**
