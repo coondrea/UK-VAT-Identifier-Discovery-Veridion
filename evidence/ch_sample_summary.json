@@ -1,0 +1,71 @@
+{
+  "run_at_utc": "2026-11-30T20:44:03.475077+00:00",
+  "seed": 20261130,
+  "prefixes": [
+    "",
+    "SC",
+    "NI",
+    "OC",
+    "SO",
+    "NC"
+  ],
+  "upper_bounds": {
+    "": 17611203,
+    "SC": 910657,
+    "NI": 745708,
+    "OC": 462168,
+    "SO": 308461,
+    "NC": 1858
+  },
+  "numbers_tried": 80,
+  "accepted": 20,
+  "tries_per_accepted_company": [
+    1,
+    4,
+    4,
+    5,
+    5,
+    22,
+    1,
+    1,
+    2,
+    7,
+    3,
+    1,
+    2,
+    6,
+    2,
+    2,
+    4,
+    2,
+    5,
+    1
+  ],
+  "results_count": {
+    "active": 20,
+    "http_404": 30,
+    "dissolved": 30
+  },
+  "per_prefix": {
+    "(none)": {
+      "tried": 72,
+      "accepted": 19
+    },
+    "OC": {
+      "tried": 2,
+      "accepted": 0
+    },
+    "NI": {
+      "tried": 3,
+      "accepted": 0
+    },
+    "SO": {
+      "tried": 1,
+      "accepted": 0
+    },
+    "SC": {
+      "tried": 2,
+      "accepted": 1
+    }
+  }
+}

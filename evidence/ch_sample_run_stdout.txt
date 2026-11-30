@@ -1,0 +1,88 @@
+  window 2026-11-28..2026-11-30: 3710 companies
+  LLPs since 2025-11-30: 3369
+Upper bounds per prefix: {'': 17611203, 'SC': 910657, 'NI': 745708, 'OC': 462168, 'SO': 308461, 'NC': 1858}
+  04668891: active
+  OC330272: http_404
+  01914140: http_404
+  11149948: dissolved
+  11718103: active
+  10047572: dissolved
+  03031297: http_404
+  05684572: http_404
+  10470794: active
+  00050789: http_404
+  06917130: dissolved
+  03310878: http_404
+  07877521: dissolved
+  11488890: active
+  12669252: dissolved
+  08889717: http_404
+  02482282: http_404
+  OC185380: http_404
+  17284120: active
+  NI647367: dissolved
+  00858163: http_404
+  02425052: http_404
+  06746865: dissolved
+  13274570: dissolved
+  10981397: dissolved
+  06779970: dissolved
+  06254142: dissolved
+  02201857: http_404
+  07209473: dissolved
+  06713955: dissolved
+  11596773: dissolved
+  03109657: http_404
+  08669089: dissolved
+  SO001816: http_404
+  10435900: dissolved
+  09220864: dissolved
+  NI448917: http_404
+  04367724: http_404
+  02272793: http_404
+  09175196: dissolved
+  15055276: active
+  SC440167: active
+  10857816: active
+  04206615: http_404
+  09529266: active
+  01412834: http_404
+  12281160: dissolved
+  01799776: http_404
+  SC827229: dissolved
+  15538605: dissolved
+  NI062515: dissolved
+  06801399: active
+  13941863: dissolved
+  06107701: http_404
+  17054647: active
+  05020794: active
+  03462283: dissolved
+  13992615: active
+  07777931: dissolved
+  02621367: http_404
+  00131913: http_404
+  02120304: http_404
+  13457235: dissolved
+  16007385: active
+  04974087: http_404
+  08832957: active
+  07102065: dissolved
+  15488239: active
+  11222448: dissolved
+  06566816: http_404
+  02167637: http_404
+  17396076: active
+  09638693: dissolved
+  06733717: active
+  06147347: http_404
+  01783402: http_404
+  07931155: dissolved
+  04504097: http_404
+  12285855: active
+  08144055: active
+
+Tried 80 numbers, accepted 20
+Results: {'active': 20, 'http_404': 30, 'dissolved': 30}
+Per prefix: {'(none)': {'tried': 72, 'accepted': 19}, 'OC': {'tried': 2, 'accepted': 0}, 'NI': {'tried': 3, 'accepted': 0}, 'SO': {'tried': 1, 'accepted': 0}, 'SC': {'tried': 2, 'accepted': 1}}
+Tries per accepted company: [1, 4, 4, 5, 5, 22, 1, 1, 2, 7, 3, 1, 2, 6, 2, 2, 4, 2, 5, 1]

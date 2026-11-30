@@ -1,0 +1,368 @@
+[
+  {
+    "company_number": "04668891",
+    "company_name": "ORTHOSCOPICS LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2003-02-18",
+    "sic_codes": [
+      "86900"
+    ],
+    "registered_office_address": {
+      "address_line_1": "60 Grove Lane",
+      "country": "England",
+      "locality": "Camberwell Green",
+      "postal_code": "SE5 8ST",
+      "region": "London"
+    },
+    "tries_for_this_company": 1
+  },
+  {
+    "company_number": "11718103",
+    "company_name": "EMOSQ LONDON LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2018-12-07",
+    "sic_codes": [
+      "46420",
+      "46900",
+      "47910"
+    ],
+    "registered_office_address": {
+      "address_line_1": "128 City Road",
+      "country": "United Kingdom",
+      "locality": "London",
+      "postal_code": "EC1V 2NX"
+    },
+    "tries_for_this_company": 4
+  },
+  {
+    "company_number": "10470794",
+    "company_name": "DAN NETWORK LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2016-11-09",
+    "sic_codes": [
+      "82990"
+    ],
+    "registered_office_address": {
+      "address_line_1": "2 Laurel House 1 Station Road",
+      "address_line_2": "Worle",
+      "locality": "Weston Super Mare",
+      "postal_code": "BS22 6AR",
+      "region": "North Somerset"
+    },
+    "tries_for_this_company": 4
+  },
+  {
+    "company_number": "11488890",
+    "company_name": "COLCHESTER RADIO LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2018-07-30",
+    "sic_codes": [
+      "60100"
+    ],
+    "registered_office_address": {
+      "address_line_1": "4 Chester Court",
+      "address_line_2": "Chester Hall Lane",
+      "country": "England",
+      "locality": "Basildon",
+      "postal_code": "SS14 3WR",
+      "region": "Essex"
+    },
+    "tries_for_this_company": 5
+  },
+  {
+    "company_number": "17284120",
+    "company_name": "PJP AESTHETICS LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2026-06-18",
+    "sic_codes": [
+      "86220"
+    ],
+    "registered_office_address": {
+      "address_line_1": "128 Stoke Lane Westbury On Trym",
+      "country": "United Kingdom",
+      "locality": "Bristol",
+      "postal_code": "BS9 3RJ",
+      "region": "Avon"
+    },
+    "tries_for_this_company": 5
+  },
+  {
+    "company_number": "15055276",
+    "company_name": "SIMABEL REALTY LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2023-08-07",
+    "sic_codes": [
+      "68100",
+      "68209"
+    ],
+    "registered_office_address": {
+      "address_line_1": "Sherborne House Humber Ave",
+      "address_line_2": "Humber Avenue",
+      "country": "England",
+      "locality": "Coventry",
+      "postal_code": "CV1 2AQ"
+    },
+    "tries_for_this_company": 22
+  },
+  {
+    "company_number": "SC440167",
+    "company_name": "ESPICE INNOVATIONS LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2013-01-14",
+    "sic_codes": [
+      "62012",
+      "62020"
+    ],
+    "registered_office_address": {
+      "address_line_1": "Unit 5b Block 8, Trading Estate",
+      "address_line_2": "Fourth Road, Blantyre Industrial Estate",
+      "country": "United Kingdom",
+      "locality": "Blantyre",
+      "postal_code": "G72 0AD"
+    },
+    "tries_for_this_company": 1
+  },
+  {
+    "company_number": "10857816",
+    "company_name": "A SCHOLES JOINER LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2017-07-10",
+    "sic_codes": [
+      "43320"
+    ],
+    "registered_office_address": {
+      "address_line_1": "2 Rose Farm Approach Alltofts",
+      "address_line_2": "Rose Farm Approach Alltofts",
+      "country": "England",
+      "locality": "Wakefield",
+      "postal_code": "WF6 2RZ"
+    },
+    "tries_for_this_company": 1
+  },
+  {
+    "company_number": "09529266",
+    "company_name": "LIMESTONEUK LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2015-04-08",
+    "sic_codes": [
+      "96090"
+    ],
+    "registered_office_address": {
+      "address_line_1": "Yard1 Harper Lane",
+      "country": "England",
+      "locality": "Radlett",
+      "postal_code": "WD7 7HU"
+    },
+    "tries_for_this_company": 2
+  },
+  {
+    "company_number": "06801399",
+    "company_name": "LIFETIME FINANCIAL SOLUTIONS (YORKSHIRE) LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2009-01-26",
+    "sic_codes": [
+      "66190"
+    ],
+    "registered_office_address": {
+      "address_line_1": "1 Kings Close",
+      "country": "England",
+      "locality": "Ossett",
+      "postal_code": "WF5 8QU"
+    },
+    "tries_for_this_company": 7
+  },
+  {
+    "company_number": "17054647",
+    "company_name": "CHEMYCARE LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2026-02-25",
+    "sic_codes": [
+      "86900"
+    ],
+    "registered_office_address": {
+      "address_line_1": "Office 1 Hatherton Court",
+      "address_line_2": "21 Hatherton Street",
+      "country": "England",
+      "locality": "Walsall",
+      "postal_code": "WS4 2LA"
+    },
+    "tries_for_this_company": 3
+  },
+  {
+    "company_number": "05020794",
+    "company_name": "BOXELLE LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2004-01-20",
+    "sic_codes": [
+      "46900",
+      "47430",
+      "68209"
+    ],
+    "registered_office_address": {
+      "address_line_1": "Viglen House Business Centre",
+      "address_line_2": "368 Alperton Lane",
+      "country": "United Kingdom",
+      "locality": "Wembley",
+      "postal_code": "HA0 1HD",
+      "region": "Middlesex"
+    },
+    "tries_for_this_company": 1
+  },
+  {
+    "company_number": "13992615",
+    "company_name": "RGD PLUMBING LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2022-03-21",
+    "sic_codes": [
+      "43220"
+    ],
+    "registered_office_address": {
+      "address_line_1": "Independence House",
+      "address_line_2": "14a Nelson Street",
+      "country": "England",
+      "locality": "Southend-On-Sea",
+      "postal_code": "SS1 1EF"
+    },
+    "tries_for_this_company": 2
+  },
+  {
+    "company_number": "16007385",
+    "company_name": "FLM RECRUIT LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2024-10-09",
+    "sic_codes": [
+      "78109"
+    ],
+    "registered_office_address": {
+      "address_line_1": "Teriva",
+      "address_line_2": "Halcog",
+      "country": "Wales",
+      "locality": "Wrexham",
+      "postal_code": "LL11 5DQ"
+    },
+    "tries_for_this_company": 6
+  },
+  {
+    "company_number": "08832957",
+    "company_name": "MANCHESTER PROPERTY MANAGEMENT LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2014-01-06",
+    "sic_codes": [
+      "68320"
+    ],
+    "registered_office_address": {
+      "address_line_1": "76 Gloucester Road",
+      "address_line_2": "Urmston",
+      "country": "England",
+      "locality": "Manchester",
+      "postal_code": "M41 9AE"
+    },
+    "tries_for_this_company": 2
+  },
+  {
+    "company_number": "15488239",
+    "company_name": "BESTLEG UK LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2024-02-14",
+    "sic_codes": [
+      "68209",
+      "93199"
+    ],
+    "registered_office_address": {
+      "address_line_1": "124 City Road",
+      "country": "United Kingdom",
+      "locality": "London",
+      "postal_code": "EC1V 2NX"
+    },
+    "tries_for_this_company": 2
+  },
+  {
+    "company_number": "17396076",
+    "company_name": "LUCIE'S COFFEE & BAKES LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2026-08-12",
+    "sic_codes": [
+      "56102"
+    ],
+    "registered_office_address": {
+      "address_line_1": "46 Marine Drive",
+      "address_line_2": "Selsey",
+      "country": "England",
+      "locality": "Chichester",
+      "postal_code": "PO20 0SR"
+    },
+    "tries_for_this_company": 4
+  },
+  {
+    "company_number": "06733717",
+    "company_name": "ABUNDANCE HILL LTD",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2008-10-27",
+    "sic_codes": [
+      "69201",
+      "69202",
+      "69203"
+    ],
+    "registered_office_address": {
+      "address_line_1": "Chapel House 1-6 Chapel Road",
+      "address_line_2": "Office 210",
+      "country": "England",
+      "locality": "Worthing",
+      "postal_code": "BN11 1EX"
+    },
+    "tries_for_this_company": 2
+  },
+  {
+    "company_number": "12285855",
+    "company_name": "BLISSWELL LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2019-10-28",
+    "sic_codes": [
+      "98000"
+    ],
+    "registered_office_address": {
+      "address_line_1": "C/O Partners In Enterprise Ltd Ground & Lower Ground Floor",
+      "address_line_2": "9 St Georges Place",
+      "country": "United Kingdom",
+      "locality": "Brighton",
+      "postal_code": "BN1 4GB"
+    },
+    "tries_for_this_company": 5
+  },
+  {
+    "company_number": "08144055",
+    "company_name": "CHECKPROVIDE LIMITED",
+    "company_status": "active",
+    "type": "ltd",
+    "date_of_creation": "2012-07-16",
+    "sic_codes": [
+      "63120"
+    ],
+    "registered_office_address": {
+      "address_line_1": "36 Scotts Road",
+      "country": "England",
+      "locality": "Bromley",
+      "postal_code": "BR1 3QD"
+    },
+    "tries_for_this_company": 1
+  }
+]
