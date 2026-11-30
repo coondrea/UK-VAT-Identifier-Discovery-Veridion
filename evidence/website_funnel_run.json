@@ -1,13 +1,16 @@
 {
-  "run_at_utc": "2026-11-30T21:26:04.577883+00:00",
+  "run_at_utc": "2026-11-30T21:39:50.050094+00:00",
   "user_agent": "VATDiscoveryResearchBot/0.1 (one-off research prototype; low request rate)",
   "funnel": {
     "companies": 20,
     "stage1_no_site_found": 10,
-    "stage1_site_found_not_confirmed": 9,
-    "stage1_site_confirmed": 1,
-    "stage2_confirmed_with_vat_candidate": 0,
-    "stage2_confirmed_with_checksum_valid_candidate": 0,
+    "stage1_site_found_owner_unknown": 2,
+    "stage1_tier2_likely_owner": 7,
+    "stage1_tier1_high_confidence": 1,
+    "stage2_tier1_with_vat_candidate": 0,
+    "stage2_tier1_with_checksum_valid_candidate": 0,
+    "stage2_tier2_with_vat_candidate": 0,
+    "stage2_tier2_with_checksum_valid_candidate": 0,
     "stage3_verified_at_hmrc": "not run (no production access): all candidates unverified",
     "unconfirmed_sites_with_vat_candidate": 0,
     "domains_tried": 100
@@ -16,6 +19,7 @@
     {
       "company_number": "04668891",
       "company_name": "ORTHOSCOPICS LIMITED",
+      "tier": "none",
       "domains_tried": [
         "orthoscopics.co.uk",
         "orthoscopics.com",
@@ -36,11 +40,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "11718103",
       "company_name": "EMOSQ LONDON LTD",
+      "tier": "none",
       "domains_tried": [
         "emosqlondon.co.uk",
         "emosqlondon.com",
@@ -53,11 +61,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "10470794",
       "company_name": "DAN NETWORK LIMITED",
+      "tier": "none",
       "domains_tried": [
         "dannetwork.co.uk",
         "dannetwork.com",
@@ -76,11 +88,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "11488890",
       "company_name": "COLCHESTER RADIO LTD",
+      "tier": "none",
       "domains_tried": [
         "colchesterradio.co.uk",
         "colchesterradio.com",
@@ -99,11 +115,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "17284120",
       "company_name": "PJP AESTHETICS LTD",
+      "tier": "likely_owner",
       "domains_tried": [
         "pjpaesthetics.co.uk",
         "pjpaesthetics.com",
@@ -122,11 +142,18 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": "pjpaesthetics.co.uk",
+      "likely_owner_pages": [
+        "https://www.pjpaesthetics.co.uk/",
+        "https://www.pjpaesthetics.co.uk"
+      ],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "15055276",
       "company_name": "SIMABEL REALTY LIMITED",
+      "tier": "likely_owner",
       "domains_tried": [
         "simabelrealty.co.uk",
         "simabelrealty.com",
@@ -145,11 +172,19 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": "simabelrealty.com",
+      "likely_owner_pages": [
+        "https://simabelrealty.com/",
+        "https://simabelrealty.com/about/",
+        "https://simabelrealty.com/contact/"
+      ],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "SC440167",
       "company_name": "ESPICE INNOVATIONS LIMITED",
+      "tier": "none",
       "domains_tried": [
         "espiceinnovations.co.uk",
         "espiceinnovations.com",
@@ -162,11 +197,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "10857816",
       "company_name": "A SCHOLES JOINER LIMITED",
+      "tier": "none",
       "domains_tried": [
         "ascholesjoiner.co.uk",
         "ascholesjoiner.com",
@@ -179,11 +218,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "09529266",
       "company_name": "LIMESTONEUK LIMITED",
+      "tier": "likely_owner",
       "domains_tried": [
         "limestoneuk.co.uk",
         "limestoneuk.com",
@@ -204,11 +247,21 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": "limestoneuk.co.uk",
+      "likely_owner_pages": [
+        "https://limestoneuk.com/",
+        "https://limestoneuk.com/contact.html",
+        "https://limestoneuk.com/about-us.html",
+        "https://limestoneuk.com/Cookie-policy.html",
+        "https://limestoneuk.com/Terms-and-Condition.pdf"
+      ],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "06801399",
       "company_name": "LIFETIME FINANCIAL SOLUTIONS (YORKSHIRE) LTD",
+      "tier": "none",
       "domains_tried": [
         "lifetimefinancialsolutionsyorkshire.co.uk",
         "lifetimefinancialsolutionsyorkshire.com",
@@ -221,11 +274,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "17054647",
       "company_name": "CHEMYCARE LIMITED",
+      "tier": "likely_owner",
       "domains_tried": [
         "chemycare.co.uk",
         "chemycare.com",
@@ -246,11 +303,20 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": "chemycare.co.uk",
+      "likely_owner_pages": [
+        "https://chemycare.co.uk/",
+        "https://chemycare.co.uk/privacy-policy",
+        "https://chemycare.co.uk/cookies-policy",
+        "https://chemycare.co.uk/terms-and-conditions"
+      ],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "05020794",
       "company_name": "BOXELLE LTD",
+      "tier": "high_confidence",
       "domains_tried": [
         "boxelle.co.uk"
       ],
@@ -270,11 +336,15 @@
         "https://boxelle.co.uk/terms"
       ],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "13992615",
       "company_name": "RGD PLUMBING LTD",
+      "tier": "none",
       "domains_tried": [
         "rgdplumbing.co.uk",
         "rgdplumbing.com",
@@ -287,11 +357,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "16007385",
       "company_name": "FLM RECRUIT LTD",
+      "tier": "none",
       "domains_tried": [
         "flmrecruit.co.uk",
         "flmrecruit.com",
@@ -304,11 +378,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "08832957",
       "company_name": "MANCHESTER PROPERTY MANAGEMENT LIMITED",
+      "tier": "likely_owner",
       "domains_tried": [
         "manchesterpropertymanagement.co.uk",
         "manchesterpropertymanagement.com",
@@ -327,11 +405,18 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": "manchesterpropertymanagement.co.uk",
+      "likely_owner_pages": [
+        "https://mpmuk1.com",
+        "https://mpmuk1.com/contact.html"
+      ],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "15488239",
       "company_name": "BESTLEG UK LTD",
+      "tier": "none",
       "domains_tried": [
         "bestleguk.co.uk",
         "bestleguk.com",
@@ -344,11 +429,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "17396076",
       "company_name": "LUCIE'S COFFEE & BAKES LTD",
+      "tier": "none",
       "domains_tried": [
         "luciescoffeeandbakes.co.uk",
         "luciescoffeeandbakes.com",
@@ -361,11 +450,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "06733717",
       "company_name": "ABUNDANCE HILL LTD",
+      "tier": "likely_owner",
       "domains_tried": [
         "abundancehill.co.uk",
         "abundancehill.com",
@@ -389,11 +482,18 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": "abundancehill.com",
+      "likely_owner_pages": [
+        "https://abundancehill.com/",
+        "https://abundancehill.com/contact"
+      ],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "12285855",
       "company_name": "BLISSWELL LIMITED",
+      "tier": "none",
       "domains_tried": [
         "blisswell.co.uk",
         "blisswell.com",
@@ -403,11 +503,15 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     },
     {
       "company_number": "08144055",
       "company_name": "CHECKPROVIDE LIMITED",
+      "tier": "likely_owner",
       "domains_tried": [
         "checkprovide.co.uk",
         "checkprovide.com",
@@ -428,6 +532,16 @@
       "confirmed_site": null,
       "pages_fetched": [],
       "vat_candidates": [],
+      "likely_owner_site": "checkprovide.com",
+      "likely_owner_pages": [
+        "https://checkprovide.com/",
+        "https://checkprovide.com/products/dbs-checks",
+        "https://checkprovide.com/products/right-to-work",
+        "https://checkprovide.com/products/country-court-of-judgement",
+        "https://checkprovide.com/about-us",
+        "https://checkprovide.com/terms"
+      ],
+      "likely_owner_candidates": [],
       "candidates_on_unconfirmed_sites": []
     }
   ]

@@ -1,0 +1,17 @@
+Sitemap: https://vat-search.com/sitemap.php
+
+
+user-agent: *
+disallow: /suche/*
+disallow: /search/*
+disallow: /zoeken/*
+disallow: /nearest/*
+disallow: /order/*
+disallow: /order
+disallow: /payment/
+disallow: /fastapi/
+disallow: /prefetcher/
+
+
+User-Agent: ImagesiftBot 
+disallow: / 

@@ -113,6 +113,19 @@ def likely_links(response):
     return found[:MAX_EXTRA_PAGES]
 
 
+def core_name(company_name):
+    """Registered name without LIMITED/LTD/PLC/LLP, upper case, single spaces."""
+    words = company_name.upper().split()
+    while words and words[-1] in SUFFIXES:
+        words.pop()
+    return " ".join(words)
+
+
+def is_likely_owner(text, company):
+    """Tier 2: the name (minus LIMITED/LTD) appears on the site, but no company number."""
+    return core_name(company["company_name"]) in " ".join(text.upper().split())
+
+
 def is_confirmed(text, company):
     """True if the text shows the company number, or exact name + postcode."""
     number = company["company_number"]
@@ -149,8 +162,11 @@ def check_company(company):
     """Run stages 1 and 2 for one company. Return a result dict."""
     result = {"company_number": company["company_number"],
               "company_name": company["company_name"],
+              "tier": "none",
               "domains_tried": [], "sites_responding": [], "confirmed_site": None,
               "pages_fetched": [], "vat_candidates": [],
+              "likely_owner_site": None, "likely_owner_pages": [],
+              "likely_owner_candidates": [],
               "candidates_on_unconfirmed_sites": []}
     for slug in name_slugs(company["company_name"]):
         for tld in TLDS:
@@ -176,14 +192,25 @@ def check_company(company):
             candidates = extract_vat_candidates(site_text)
 
             if is_confirmed(site_text, company):
+                result["tier"] = "high_confidence"
                 result["confirmed_site"] = domain
                 result["pages_fetched"] = [url for url, _ in pages]
                 result["vat_candidates"] = candidates
                 return result
-            # Keep what an unconfirmed site shows: a candidate here could be another company's VAT.
             for c in candidates:
                 c["domain"] = domain
-            result["candidates_on_unconfirmed_sites"].extend(candidates)
+            if is_likely_owner(site_text, company) and result["likely_owner_site"] is None:
+                # Tier 2: keep looking for a high-confidence site, but remember this one.
+                # Its candidates count as found ONLY if HMRC name/address strictly
+                # matches Companies House (stage 3).
+                result["likely_owner_site"] = domain
+                result["likely_owner_pages"] = [url for url, _ in pages]
+                result["likely_owner_candidates"] = candidates
+            else:
+                # A candidate here could easily be another company's VAT number.
+                result["candidates_on_unconfirmed_sites"].extend(candidates)
+    if result["likely_owner_site"]:
+        result["tier"] = "likely_owner"
     return result
 
 
@@ -195,24 +222,35 @@ def main():
     for company in companies:
         print(company["company_number"], company["company_name"])
         result = check_company(company)
-        print("   confirmed site:", result["confirmed_site"],
+        print("   tier:", result["tier"], "| confirmed:", result["confirmed_site"],
+              "| likely owner:", result["likely_owner_site"],
               "| responding:", [s["domain"] for s in result["sites_responding"]],
-              "| VAT candidates:", [c["vrn"] for c in result["vat_candidates"]])
+              "| VAT candidates:", [c["vrn"] for c in result["vat_candidates"]],
+              [c["vrn"] for c in result["likely_owner_candidates"]])
         results.append(result)
 
-    # Funnel counts.
-    confirmed = [r for r in results if r["confirmed_site"]]
-    responding_only = [r for r in results if not r["confirmed_site"] and
-                       any(s["status"] == 200 for s in r["sites_responding"])]
-    with_candidate = [r for r in confirmed if r["vat_candidates"]]
-    with_valid = [r for r in confirmed if any(c["checksum_ok"] for c in r["vat_candidates"])]
+    # Funnel counts, per tier.
+    confirmed = [r for r in results if r["tier"] == "high_confidence"]
+    likely = [r for r in results if r["tier"] == "likely_owner"]
+    responding_other = [r for r in results if r["tier"] == "none" and
+                        any(s["status"] == 200 for s in r["sites_responding"])]
+
+    def has_candidate(rows, key):
+        return sum(1 for r in rows if r[key])
+
+    def has_valid(rows, key):
+        return sum(1 for r in rows if any(c["checksum_ok"] for c in r[key]))
+
     funnel = {
         "companies": len(results),
-        "stage1_no_site_found": len(results) - len(confirmed) - len(responding_only),
-        "stage1_site_found_not_confirmed": len(responding_only),
-        "stage1_site_confirmed": len(confirmed),
-        "stage2_confirmed_with_vat_candidate": len(with_candidate),
-        "stage2_confirmed_with_checksum_valid_candidate": len(with_valid),
+        "stage1_no_site_found": len(results) - len(confirmed) - len(likely) - len(responding_other),
+        "stage1_site_found_owner_unknown": len(responding_other),
+        "stage1_tier2_likely_owner": len(likely),
+        "stage1_tier1_high_confidence": len(confirmed),
+        "stage2_tier1_with_vat_candidate": has_candidate(confirmed, "vat_candidates"),
+        "stage2_tier1_with_checksum_valid_candidate": has_valid(confirmed, "vat_candidates"),
+        "stage2_tier2_with_vat_candidate": has_candidate(likely, "likely_owner_candidates"),
+        "stage2_tier2_with_checksum_valid_candidate": has_valid(likely, "likely_owner_candidates"),
         "stage3_verified_at_hmrc": "not run (no production access): all candidates unverified",
         "unconfirmed_sites_with_vat_candidate": sum(
             1 for r in results if r["candidates_on_unconfirmed_sites"]),

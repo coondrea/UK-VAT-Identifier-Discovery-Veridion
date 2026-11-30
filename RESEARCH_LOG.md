@@ -260,3 +260,151 @@ where no guessed domain answered at all.
 **Next step:** User decision. Options: scale to 150-200 to get rates with usable
 confidence intervals; or test sources where publishing the VAT number is more likely
 (e-commerce sites, which must show it on invoices, and legally mandated contexts).
+
+---
+
+## 2026-11-30 21:33 UTC — EORI test (VAT -> GB + VAT + 000) and first checksum check on real numbers
+
+**Goal:** Check whether a company's EORI number can be derived from its VAT number
+(GB + 9-digit VAT + 000), using HMRC's open "Check an EORI number" API, and decide
+whether EORI is a discovery source or only a verification/corroboration source.
+Also run the local checksum on real VAT numbers for the first time.
+
+**Inputs (chosen manually by the user):**
+| VAT | Company | Source of the VAT number |
+|---|---|---|
+| 220430231 | Tesco PLC | third-party VAT lookup site |
+| 365684514 | Marks & Spencer Financial Services plc | official M&S legal page |
+| 613451470 | University of Leeds | official university page showing VAT GB613451470 and EORI GB613451470000 side by side (screenshot to be added to evidence/ by the user) |
+| 220430232 | negative control | Tesco number with the last digit changed |
+
+**What was run:** `scripts/eori_check.py 220430231 365684514 613451470 220430232`:
+one POST of the 4 derived EORIs to
+`https://api.service.hmrc.gov.uk/customs/eori/lookup/check-multiple-eori` (open access,
+spec in `evidence/hmrc_eori_application.yaml`). Raw output: `evidence/eori_check_run.json`.
+
+**Raw result:**
+| VAT | Local checksum | EORI checked | HMRC `valid` | Name/address returned |
+|---|---|---|---|---|
+| 220430231 | pass | GB220430231000 | true | no |
+| 365684514 | pass | GB365684514000 | true | no |
+| 613451470 | pass | GB613451470000 | true | no |
+| 220430232 | fail | GB220430232000 | false | no |
+
+HTTP 200. The response order differed from the request order (matched by `eori` field).
+
+**Interpretation:**
+- The GB + VAT + 000 relationship held for all 3 real numbers (3/3). The negative
+  control was rejected by both the checksum and HMRC.
+- First check of `scripts/vat_checksum.py` on real numbers: 3/3 real numbers pass,
+  the altered one fails. Still a tiny test; these 3 are not yet confirmed by the
+  HMRC VAT API (no production access).
+- **EORI is not a discovery source.** The derivation only goes VAT -> EORI: you need
+  the VAT number first, and the API takes EORIs, not names or company numbers.
+- **As corroboration it is weak.** `valid: true` says the EORI exists, which strongly
+  suggests GB<vat> is (or was) a real VAT registration, but none of the 3 returned
+  `companyDetails` (the business must opt in to share name/address). So it cannot tell
+  us WHICH company the number belongs to, and it cannot catch the main failure mode
+  (a valid number attached to the wrong company). Only VAT-registered businesses that
+  trade across borders have an EORI, so `valid: false` does not mean the VAT number is wrong.
+- Use: a free, open fallback check of "this VAT number is real" while HMRC VAT API
+  production access is pending; never a replacement for the name/address match.
+
+**Next step:** None on EORI unless the user decides otherwise.
+
+---
+
+## 2026-11-30 — Website funnel re-run with two ownership tiers
+
+**Goal:** Apply the user's decision: keep the strict rule as tier 1 "high confidence";
+add tier 2 "likely owner" = the registered name without LIMITED/LTD/PLC/LLP appears on
+the site (case-insensitive, whitespace normalised), but no company number. Tier 2 VAT
+candidates count as found ONLY if the HMRC name/address strictly matches Companies House.
+
+**What was run:** `scripts/website_funnel.py` (same discovery, pages and politeness as the
+first run; only the classification changed). Previous run kept as
+`evidence/website_funnel_run_v1.json` / `website_funnel_stdout_v1.txt`. New:
+`evidence/website_funnel_run.json`, `evidence/website_funnel_stdout.txt`.
+
+**Raw result:**
+| Stage | Companies |
+|---|---|
+| Sample | 20 |
+| No site found | 10 |
+| Site found, owner unknown (neither tier) | 2 (04668891 empty pages; 11488890 redirect to actualradio.com) |
+| Tier 2 likely owner | 7 (17284120, 15055276, 09529266, 17054647, 08832957, 06733717, 08144055) |
+| Tier 1 high confidence | 1 (05020794) |
+| Tier 1 with VAT candidate / checksum-valid | 0 / 0 |
+| Tier 2 with VAT candidate / checksum-valid | 0 / 0 |
+| Verified at HMRC | not run (no production access) |
+
+100 domains tried, as before.
+
+**Interpretation:** Tier 2 raises "site attributed to the company" from 1 to 8 of 20,
+matching the earlier homepage probe. It does not change the VAT result: 0 candidates in
+either tier. On this sample the bottleneck for the website route is that small-company
+sites do not publish a VAT number on homepage/contact/terms/privacy/about pages, not
+site ownership.
+
+**Next step:** Third-party VAT aggregator sites (terms, robots.txt, provenance first).
+
+---
+
+## 2026-11-30 — Third-party VAT aggregator sites: terms, robots.txt, provenance (no lookups run)
+
+**Goal:** Before any coverage test, check whether vat-search.com, btw-zoeken.nl and
+vat-lookup.co.uk may be used, and where their VAT data comes from.
+
+**What was done:** Fetched each `robots.txt` with our User-Agent (saved as
+`evidence/robots_<domain>.txt`). Read each site's homepage and footer-linked policy
+pages (terms/GTC, imprint, about, API docs, pricing). No company or VAT search was made.
+
+**Raw result:**
+- **vat-search.com and btw-zoeken.nl are one operator:** Linkomat GmbH, Vienna, Austria
+  (identical imprint with the same commercial register number and VAT-ID, identical GTC,
+  API docs and pricing; btw-zoeken.nl's robots.txt points to vat-search.com's sitemap).
+  - robots.txt (identical): `Disallow` for `/suche/*`, `/search/*`, `/zoeken/*`,
+    `/nearest/*`, `/order/*`, `/payment/`, `/fastapi/`, `/prefetcher/`; everything else
+    allowed for `*`.
+  - GTC (`/gtc`): other use and "retransmission of the contents of this site" is
+    "expressly forbidden unless otherwise specifically agreed"; services may only be used
+    in connection with supplying goods/services; content is Linkomat's intellectual
+    property; unpaid users are blocked after more than 3 requests in the last 168 hours.
+  - Provenance (`/about`): says it is "directly connected to public institutions";
+    for GB, extra data is from Companies House. VIES and HMRC are not named.
+  - Paid JSON API with credits (per click or per API call), incl. a `bulk_search`
+    endpoint. Pricing page (EUR, excl. VAT): 20 credits/year for 19 EUR; 50 credits/month
+    for 19 EUR/month; 5,000 credits/month for 299 EUR/month.
+- **vat-lookup.co.uk:** homepage says it is a "Datalog service"; footer copyright
+  "Market Footprint Ltd".
+  - robots.txt: a single `Disallow` line for one specific company's VAT-check URL, with
+    no `User-agent` line (so not a valid rule group).
+  - Terms: none readable. The footer "Copyright" and "GDPR Statement" links go to
+    datalog.co.uk hosts and failed with TLS certificate hostname mismatches.
+  - Provenance: homepage says it cross-checks with "the vast companies database on
+    Datalog" and claims "VAT details of over 1.5 million UK companies". No source named.
+  - URL patterns seen in homepage links: `/verify/vat_check.php/VATNumber/GB<vrn>/CompanyName/<name>`
+    (keyed by VAT number, not company number) and Datalog company pages
+    `datalog.co.uk/browse/detail.php/CompanyNumber/<number>/companyname/<name>`.
+
+**Interpretation:**
+- The Linkomat sites cannot be used for a free test: the free tier allows 3 requests a
+  week, and the GTC forbids retransmission of the content. Using them in a product we
+  sell would need a licence; this is a candidate answer to debate topic 4.
+- A legitimate test of Linkomat is possible through the paid API: the 19 EUR/year plan
+  has exactly 20 credits, one per sample company. That is a spend decision for the user.
+- vat-lookup.co.uk/Datalog: no readable terms and unstated provenance. Its 1.5M claim is
+  unverified. Its VAT pages are keyed by VAT number, so lookup by company would have to
+  go through the Datalog company page, which we have not looked at.
+- Neither operator says how a VAT number is tied to a company. That is exactly the
+  step where wrong-company numbers come from, so any number from them must pass the
+  same HMRC name/address match as every other source.
+
+**Proposed coverage test (NOT run, waiting for the user's decision):** for each of the
+20 sample companies, one lookup by company number or exact name, 1 request every 5 s,
+record: listed / not listed, VAT shown, local checksum, and later the HMRC strict match.
+Route options: (a) Linkomat paid API, 20 credits, 19 EUR; (b) Datalog company pages,
+after first reading their terms (needs a working copy of the terms page) and robots.txt;
+(c) skip aggregators and record them only as a Part 1 finding.
+
+**Next step:** User decides (a), (b), (c) or a mix.

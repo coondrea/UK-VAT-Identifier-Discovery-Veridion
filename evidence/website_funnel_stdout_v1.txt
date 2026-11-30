@@ -1,0 +1,52 @@
+04668891 ORTHOSCOPICS LIMITED
+   confirmed site: None | responding: ['orthoscopics.co.uk', 'orthoscopics.com'] | VAT candidates: []
+11718103 EMOSQ LONDON LTD
+   confirmed site: None | responding: [] | VAT candidates: []
+10470794 DAN NETWORK LIMITED
+   confirmed site: None | responding: ['dannetwork.com'] | VAT candidates: []
+11488890 COLCHESTER RADIO LTD
+   confirmed site: None | responding: ['colchesterradio.com'] | VAT candidates: []
+17284120 PJP AESTHETICS LTD
+   confirmed site: None | responding: ['pjpaesthetics.co.uk'] | VAT candidates: []
+15055276 SIMABEL REALTY LIMITED
+   confirmed site: None | responding: ['simabelrealty.com'] | VAT candidates: []
+SC440167 ESPICE INNOVATIONS LIMITED
+   confirmed site: None | responding: [] | VAT candidates: []
+10857816 A SCHOLES JOINER LIMITED
+   confirmed site: None | responding: [] | VAT candidates: []
+09529266 LIMESTONEUK LIMITED
+   confirmed site: None | responding: ['limestoneuk.co.uk', 'limestoneuk.com'] | VAT candidates: []
+06801399 LIFETIME FINANCIAL SOLUTIONS (YORKSHIRE) LTD
+   confirmed site: None | responding: [] | VAT candidates: []
+17054647 CHEMYCARE LIMITED
+   confirmed site: None | responding: ['chemycare.co.uk', 'chemycare.com'] | VAT candidates: []
+05020794 BOXELLE LTD
+   confirmed site: boxelle.co.uk | responding: ['boxelle.co.uk'] | VAT candidates: []
+13992615 RGD PLUMBING LTD
+   confirmed site: None | responding: [] | VAT candidates: []
+16007385 FLM RECRUIT LTD
+   confirmed site: None | responding: [] | VAT candidates: []
+08832957 MANCHESTER PROPERTY MANAGEMENT LIMITED
+   confirmed site: None | responding: ['manchesterpropertymanagement.co.uk'] | VAT candidates: []
+15488239 BESTLEG UK LTD
+   confirmed site: None | responding: [] | VAT candidates: []
+17396076 LUCIE'S COFFEE & BAKES LTD
+   confirmed site: None | responding: [] | VAT candidates: []
+06733717 ABUNDANCE HILL LTD
+   confirmed site: None | responding: ['abundancehill.co.uk', 'abundancehill.com'] | VAT candidates: []
+12285855 BLISSWELL LIMITED
+   confirmed site: None | responding: [] | VAT candidates: []
+08144055 CHECKPROVIDE LIMITED
+   confirmed site: None | responding: ['checkprovide.co.uk', 'checkprovide.com'] | VAT candidates: []
+
+Funnel: {
+  "companies": 20,
+  "stage1_no_site_found": 10,
+  "stage1_site_found_not_confirmed": 9,
+  "stage1_site_confirmed": 1,
+  "stage2_confirmed_with_vat_candidate": 0,
+  "stage2_confirmed_with_checksum_valid_candidate": 0,
+  "stage3_verified_at_hmrc": "not run (no production access): all candidates unverified",
+  "unconfirmed_sites_with_vat_candidate": 0,
+  "domains_tried": 100
+}

@@ -1,0 +1,48 @@
+{
+  "run_at_utc": "2026-11-30T21:33:46.457865+00:00",
+  "inputs": [
+    {
+      "vrn": "220430231",
+      "checksum_ok": true,
+      "eori": "GB220430231000"
+    },
+    {
+      "vrn": "365684514",
+      "checksum_ok": true,
+      "eori": "GB365684514000"
+    },
+    {
+      "vrn": "613451470",
+      "checksum_ok": true,
+      "eori": "GB613451470000"
+    },
+    {
+      "vrn": "220430232",
+      "checksum_ok": false,
+      "eori": "GB220430232000"
+    }
+  ],
+  "status": 200,
+  "response": [
+    {
+      "eori": "GB220430231000",
+      "valid": true,
+      "processingDate": "2026-11-30T21:33:47+00:00"
+    },
+    {
+      "eori": "GB220430232000",
+      "valid": false,
+      "processingDate": "2026-11-30T21:33:47+00:00"
+    },
+    {
+      "eori": "GB613451470000",
+      "valid": true,
+      "processingDate": "2026-11-30T21:33:47+00:00"
+    },
+    {
+      "eori": "GB365684514000",
+      "valid": true,
+      "processingDate": "2026-11-30T21:33:47+00:00"
+    }
+  ]
+}
