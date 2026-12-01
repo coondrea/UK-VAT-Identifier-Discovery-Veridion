@@ -177,15 +177,77 @@ attached; 0 of 1 was correct.
 
 ## Part 3: What I'd do with real resources
 
-### Coverage: sources and how they change the numbers
+### The main lesson from Parts 1 and 2
+On free sources, the binding constraint is not crawling capacity. Small companies simply do not
+publish their VAT number on their website: only 24% of my sample had a site I could tie to the
+company, and 2% (3/150) showed a VAT number, of which 2 verified. A bigger crawler raises this a little;
+it does not change the shape of the problem. Money should go to sources where the VAT number is
+present by obligation, and to entity resolution, which is what broke first even at n=150.
 
-### Accuracy: matching and false-positive control
+### Where coverage would come from
+1. **Invoices (where the VAT number is legally required).** A VAT invoice must show the supplier's
+   VAT number. For this customer, the cheapest route is their own supplier invoices: extract the number
+   (OCR), verify it with HMRC, match the name. A supplier invoicing without a VAT number is also the best
+   available signal for "not registered", which open-web sources cannot give. For a sellable dataset,
+   the scalable version is partnerships with e-invoicing networks and accounting software.
+   This is not "open web", and I flag it as a deliberate departure from the brief.
+2. **Bulk web corpus (Common Crawl) instead of site-by-site crawling.** Scan all pages for a
+   checksum-valid UK VAT number on the same page as a Companies House number, which ties the page to a
+   legal entity directly and avoids guessing domains (95/150 companies had no guessed domain answering).
+   Expected gain: a few percentage points over my 2% floor (assumption: my run read only the homepage
+   plus up to 5 linked pages, without JavaScript).
+3. **Commercial sources, only after measuring them.** The one aggregator I tested attached a wrong
+   number in 1 of 3 cases. Any purchased source would first be scored on the gold set below
+   (coverage and false-positive rate) before a contract is signed.
 
-### Cost per company
+### Entity resolution: what breaks first
+I found two real false-positive mechanisms in a tiny sample:
+- **Reused names after dissolution:** a VAT registration that ended in 2016 was linked by name to a
+  company incorporated in 2019.
+- **Related entities at the same address:** a valid VAT number belonged to a sister company / trading
+  name at the same postcode. A postcode match alone would have accepted it.
+Neither is caught by the checksum. Rules: never accept a name-only match; reject a VAT number whose
+registration ended before the company was incorporated; require exact legal-name match after
+normalisation (including removing whitespace, since HMRC returns names with broken spacing);
+send same-address/different-name cases to human review. At 4-5M companies, even a 1% false-positive
+rate is tens of thousands of invisible wrong joins for the customer.
 
-### What breaks first
+### HMRC verification at scale
+Free, but rate-limited to ~3 requests/second per application, and production access requires an
+approved organisation (terms-of-use checklist and manual review). Verification is per candidate, not
+per company: a monthly re-check of 1M numbers takes about 3.9 days of continuous calls
+(1,000,000 / 3 / 86,400). Feasible, but it is a business and legal dependency, not only a technical one.
+
+### Annotation team
+1. **Gold set:** ~1,000 randomly sampled active companies researched in depth by people. This is the
+   reference dataset the problem lacks; it measures true coverage and false-positive rate, and it is
+   re-audited monthly.
+2. **Ambiguous cases:** same address with a different legal name, name match with an address or date
+   mismatch. At ~5 minutes per case and ~£15/hour, about £1.25 per reviewed case (assumption).
+
+### Rough cost (assumptions, to argue with)
+| Item | Assumption | Cost |
+|---|---|---|
+| Companies to search | 5,422,749 active minus 11.9% dormant (deprioritised) | ~4.78M |
+| Web layer (search API + corpus processing) | ~£0.02 per company | ~£96k per full build |
+| HMRC verification | free, limited by rate | ~£0 |
+| Human review | ~10% of candidates ambiguous, ~£1.25 each | ~£0.13 per candidate |
+| Commercial data | unknown until negotiated | measure on gold set first |
+
+The useful metric is **cost per verified number**, not per company searched: at my measured 1.3% web
+coverage, even £0.03 per company is about £2.30 per verified number. Only high-coverage sources
+(invoices, partnerships) make the product economically viable.
+
+"Too new" companies (22.2%) are not excluded: one verified match in my sample had no accounts filed yet.
+They are re-searched periodically instead.
 
 ### What I'd monitor in production
+- False-positive rate on a weekly random audit sample (against the gold set method).
+- Share of delivered numbers that turn invalid on re-check (deregistrations), and companies entering
+  "proposal to strike off" (12% of my sample).
+- Name-match failure rate and volume sent to human review.
+- Coverage by segment (age, SIC section, accounts category).
+- HMRC errors, throttling and latency; format changes in sources.
 
 ## Debate topics
 
