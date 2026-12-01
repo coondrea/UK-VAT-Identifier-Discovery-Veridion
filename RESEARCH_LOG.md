@@ -754,8 +754,9 @@ i.e. after the bounds were taken on 30 Nov. They are 0.0024% of the population.
   share and the dormant/too new/no conclusion split. 1 of 37 comparisons outside a 95%
   interval is about what chance alone gives (about 2 expected). The one miss is companies
   incorporated in 2009 or earlier (9.3% vs 15.4%). This could be chance; it was not
-  tested further. If it were real, the sample would lean slightly towards younger companies,
-  which publish VAT numbers less, so our coverage figure would, if anything, be slightly low.
+  tested further. If it were real, the sample would lean slightly towards younger companies.
+  Untested hypothesis: younger companies publish VAT numbers less often, which would make
+  our coverage figure slightly low rather than high.
 - The bounds were correct for the population as it was when they were taken. Companies
   registered after that moment could not be drawn; they are 130 companies (0.0024%).
 - The frame leaves out 3.03% of active entities (CIOs, limited partnerships, overseas
