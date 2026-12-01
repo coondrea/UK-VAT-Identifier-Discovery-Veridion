@@ -451,3 +451,58 @@ The user then checks the number on gov.uk and reports name/address, and we recor
 whether it matches the Companies House record.
 
 **Raw result:** pending.
+
+---
+
+## 2026-12-01 — Aggregator coverage test: results on 3 random sample companies
+
+**What was run:** The user made 3 manual lookups on vat-search.com (free account, within
+the free tier) for the 3 seeded picks, and checked the one number found on
+gov.uk/check-uk-vat-number. Then `scripts/private_vat_check.py` ran the local checksum
+and the EORI check (GB + VAT + 000) on that number. Screenshots and the number are in
+`evidence/private/` (gitignored). Per the aggregator's terms, no aggregator VAT number
+appears in this log or the README.
+
+**Raw result:**
+| Company | Aggregator result | Our classification |
+|---|---|---|
+| 17284120 PJP AESTHETICS LTD (incorporated 2026-06-18) | correct company, "no VAT ID available" | not found; likely not yet VAT-registered (cannot confirm) |
+| 12285855 BLISSWELL LIMITED (incorporated 2019-10-28) | one VAT number linked to the company | **aggregator false positive** (details below) |
+| 11718103 EMOSQ LONDON LTD (accounts category: dormant, as seen by the user) | correct company, "no VAT ID available" | not found; very likely not VAT-registered (dormant) |
+
+Details for 12285855, from the aggregator page itself:
+- VAT status "inactive", "End of VAT registration: 12 May 2016", which is 3 years and 5 months
+  before the company was incorporated (2019-10-28).
+- VAT address in Shoreham-By-Sea, postcode BN43 5LH. The Companies House registered office
+  is c/o an accountancy firm in Brighton, BN1 4GB. The postcodes do not match.
+- The aggregator's own EORI check: invalid.
+
+Our checks on that number:
+- Local checksum: **pass**.
+- EORI GB + VAT + 000 via HMRC API: HTTP 200, `valid: false`, no name shared.
+- gov.uk checker, 2026-12-01 10:48 GMT (user): "VAT registration not found".
+
+**Counts:** 3 companies looked up. 1 of 3 had a VAT number attached. 0 of 1 was correct:
+the only number the aggregator returned was wrong (not registered now, and the registration
+ended before the company existed).
+
+**Interpretation:**
+- **Mechanism:** UK company names can be reused once the earlier company is dissolved.
+  An aggregator that links VAT records to companies by name will attach an old
+  company's VAT number to a new company with the same name. This is the "plausible number
+  on the wrong company" failure the task warns about, seen on a random company.
+- **The checksum does not catch it.** A stale number was once a real HMRC number, so it
+  passes the checksum. Only the HMRC check (not registered now) and the name/address
+  match catch it.
+- **New pipeline rules (from this case):** reject a candidate if its VAT registration end
+  date is before the company's incorporation date; never accept a link based on name
+  alone, require address or other evidence (company number on the same page,
+  matching postcode at HMRC).
+- **Hypothesis, not a fact:** the user saw "12 May 2016" as the VAT date on several
+  aggregator pages (also Tesco and John Lewis). It may be the aggregator's data-collection
+  date rather than a real registration date. Not tested.
+- **n = 3:** an illustrative case, not a measured rate. It does show that the aggregator's
+  output cannot be used without the same HMRC + name/address check as any other source.
+
+**Next step:** Use the Companies House accounts category to separate "not found" from
+"probably not VAT-registered" (plan below, waiting for the user's go-ahead).
