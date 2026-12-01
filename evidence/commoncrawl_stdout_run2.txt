@@ -1,0 +1,58 @@
+sites: 36
+resuming after 9 sites
+16185747 ['evolutionsolutions.co.uk'] captures=110 pages=1 cc=[] live=[]
+12913342 ['thelenardpractice.co.uk'] captures=0 pages=0 cc=[] live=[]
+03056243 ['clique-productions.co.uk'] captures=0 pages=0 cc=[] live=[]
+16742543 ['theclosetapp.com'] captures=0 pages=0 cc=[] live=[]
+12299030 ['wisteriagroup.com'] captures=0 pages=0 cc=[] live=[]
+11331605 ['eva-international.com'] captures=6 pages=0 cc=[] live=[]
+10125572 ['visionerp.co.uk'] captures=43 pages=2 cc=[] live=[]
+16217535 ['pulseheating.co.uk'] captures=0 pages=0 cc=[] live=[]
+14174212 ['svl2.com'] captures=0 pages=0 cc=[] live=[]
+12218642 ['newleafsheds.co.uk'] captures=0 pages=0 cc=[] live=['316713220']
+12883127 ['fateddiessmokehouse.co.uk', 'fateddiessmokehouse.com'] captures=18 pages=1 cc=[] live=[]
+15978543 ['apolloswim.com'] captures=0 pages=0 cc=[] live=[]
+17073668 ['kbsseating.com'] captures=0 pages=0 cc=[] live=['517571091']
+17084204 ['vantagelandscaping.co.uk'] captures=0 pages=0 cc=[] live=[]
+13999269 ['hushoom.com'] captures=4 pages=0 cc=[] live=[]
+08616595 ['julianpinn.com'] captures=5 pages=0 cc=[] live=['167267481']
+08879889 ['arksdesigners.com'] captures=43 pages=0 cc=[] live=[]
+10551431 ['jjsearch.co.uk'] captures=0 pages=0 cc=[] live=[]
+09850042 ['paywink.com'] captures=0 pages=0 cc=[] live=[]
+13913083 ['thecoachhirepeople.co.uk'] captures=2 pages=0 cc=[] live=[]
+15854737 ['grfmotorengineers.co.uk'] captures=0 pages=0 cc=[] live=[]
+14887596 ['limitless-adventures.com'] captures=35 pages=1 cc=[] live=[]
+08076030 ['mile34.com'] captures=0 pages=0 cc=[] live=[]
+17209677 ['thewarmthandwatergroup.co.uk'] captures=0 pages=0 cc=[] live=[]
+14488004 ['iccdholding.com'] captures=1 pages=0 cc=[] live=[]
+13526741 ['jamesengineering.co.uk'] captures=0 pages=0 cc=[] live=[]
+16131338 ['kentbeautytraining.com'] captures=8 pages=2 cc=[] live=[]
+{
+  "started_utc": "2026-12-01T18:55:47.426313+00:00",
+  "minutes": 19.4,
+  "stopped_early": false,
+  "crawls_used": [
+    "CC-MAIN-2026-47",
+    "CC-MAIN-2026-43"
+  ],
+  "sites_planned": 36,
+  "sites_processed": 36,
+  "sites_with_all_index_queries_ok": 24,
+  "sites_in_cc": 15,
+  "pages_fetched_ok": 18,
+  "pages_failed": 8,
+  "cc_candidates": 0,
+  "cc_candidates_checksum_ok": 0,
+  "live_candidates": 3,
+  "found_by_both": 0,
+  "new_in_cc_only": 0,
+  "live_only": 3,
+  "cc_shows_company_number_or_name_postcode": 1,
+  "megabytes_downloaded": 1.58,
+  "bytes_index": 459989,
+  "bytes_warc": 1120936,
+  "index_queries": 143,
+  "index_failures": 17,
+  "warc_fetches": 26,
+  "warc_failures": 8
+}

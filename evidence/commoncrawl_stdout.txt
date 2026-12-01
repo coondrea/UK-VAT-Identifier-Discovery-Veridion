@@ -1,0 +1,43 @@
+sites: 36
+resuming after 24 sites
+09529266 ['limestoneuk.co.uk', 'limestoneuk.com'] captures=0 pages=0 cc=[] live=[]
+08832957 ['manchesterpropertymanagement.co.uk', 'mpmuk1.com'] captures=0 pages=0 cc=[] live=[]
+08144055 ['checkprovide.com'] captures=2 pages=1 cc=[] live=[]
+16742543 ['theclosetapp.com'] captures=0 pages=0 cc=[] live=[]
+12299030 ['wisteriagroup.com'] captures=0 pages=0 cc=[] live=[]
+15978543 ['apolloswim.com'] captures=0 pages=0 cc=[] live=[]
+17073668 ['kbsseating.com'] captures=0 pages=0 cc=[] live=['517571091']
+17084204 ['vantagelandscaping.co.uk'] captures=10 pages=1 cc=[] live=[]
+13999269 ['hushoom.com'] captures=6 pages=0 cc=[] live=[]
+08616595 ['julianpinn.com'] captures=5 pages=2 cc=['167267481'] live=['167267481']
+14488004 ['iccdholding.com'] captures=3 pages=0 cc=[] live=[]
+13526741 ['jamesengineering.co.uk'] captures=46 pages=5 cc=[] live=[]
+{
+  "started_utc": "2026-12-01T19:15:51.739652+00:00",
+  "minutes": 12.2,
+  "stopped_early": false,
+  "crawls_used": [
+    "CC-MAIN-2026-47",
+    "CC-MAIN-2026-43"
+  ],
+  "sites_planned": 36,
+  "sites_processed": 36,
+  "sites_with_all_index_queries_ok": 30,
+  "sites_in_cc": 17,
+  "pages_fetched_ok": 26,
+  "pages_failed": 10,
+  "cc_candidates": 1,
+  "cc_candidates_checksum_ok": 1,
+  "live_candidates": 3,
+  "found_by_both": 1,
+  "new_in_cc_only": 0,
+  "live_only": 2,
+  "cc_shows_company_number_or_name_postcode": 2,
+  "megabytes_downloaded": 2.06,
+  "bytes_index": 504150,
+  "bytes_warc": 1559161,
+  "index_queries": 199,
+  "index_failures": 24,
+  "warc_fetches": 38,
+  "warc_failures": 11
+}

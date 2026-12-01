@@ -1,0 +1,5 @@
+final (after retry pass): in CC 17 | not in CC, all queries answered 15 | unknown 4
+in CC with >=1 page fetched ok: 12
+live-candidate site 12218642 {'CC-MAIN-2026-47:newleafsheds.co.uk': 0, 'CC-MAIN-2026-43:newleafsheds.co.uk': 0} {'CC-MAIN-2026-47:newleafsheds.co.uk': True, 'CC-MAIN-2026-43:newleafsheds.co.uk': True} [] cc: []
+live-candidate site 17073668 {'CC-MAIN-2026-47:kbsseating.com': 0, 'CC-MAIN-2026-43:kbsseating.com': 0} {'CC-MAIN-2026-47:kbsseating.com': False, 'CC-MAIN-2026-43:kbsseating.com': True} [] cc: []
+live-candidate site 08616595 {'CC-MAIN-2026-47:julianpinn.com': 0, 'CC-MAIN-2026-43:julianpinn.com': 5} {'CC-MAIN-2026-47:julianpinn.com': False, 'CC-MAIN-2026-43:julianpinn.com': True} [('https://www.julianpinn.com/about', True), ('https://www.julianpinn.com/contact', True)] cc: ['167267481']

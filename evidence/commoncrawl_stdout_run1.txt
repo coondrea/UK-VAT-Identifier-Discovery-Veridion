@@ -1,0 +1,30 @@
+sites: 36
+17284120 ['pjpaesthetics.co.uk'] captures=9 pages=1 cc=[] live=[]
+15055276 ['simabelrealty.com'] captures=0 pages=0 cc=[] live=[]
+09529266 ['limestoneuk.co.uk', 'limestoneuk.com'] captures=0 pages=0 cc=[] live=[]
+17054647 ['chemycare.co.uk'] captures=526 pages=7 cc=[] live=[]
+05020794 ['boxelle.co.uk'] captures=0 pages=0 cc=[] live=[]
+08832957 ['manchesterpropertymanagement.co.uk', 'mpmuk1.com'] captures=0 pages=0 cc=[] live=[]
+06733717 ['abundancehill.com'] captures=20 pages=2 cc=[] live=[]
+08144055 ['checkprovide.com'] captures=1 pages=1 cc=[] live=[]
+16486964 ['jvotransport.co.uk'] captures=0 pages=0 cc=[] live=[]
+Traceback (most recent call last):
+  File "C:\Users\Luca\Desktop\Veridion task\scripts\commoncrawl_test.py", line 252, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Luca\Desktop\Veridion task\scripts\commoncrawl_test.py", line 170, in main
+    found, ok = query_index(crawl, host)
+                ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Luca\Desktop\Veridion task\scripts\commoncrawl_test.py", line 63, in query_index
+    return [json.loads(line) for line in r.text.splitlines() if line.strip()], True
+            ~~~~~~~~~~^^^^^^
+  File "C:\Users\Luca\AppData\Local\Programs\Python\Python315\Lib\json\__init__.py", line 371, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\Luca\AppData\Local\Programs\Python\Python315\Lib\json\decoder.py", line 358, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Luca\AppData\Local\Programs\Python\Python315\Lib\json\decoder.py", line 374, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Unterminated string starting at: line 1 column 12 (char 11)

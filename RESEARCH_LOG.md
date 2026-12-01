@@ -768,3 +768,69 @@ i.e. after the bounds were taken on 30 Nov. They are 0.0024% of the population.
   active in the API, but many will be gone soon, which matters for a product.
 
 **Next step:** Update README with the validation results; Part 3 with the user.
+
+---
+
+## 2026-12-01 18:43–19:30 UTC — Common Crawl test on the 36 company-tied sites (time-boxed, 1.5 h)
+
+**Goal:** Check whether a bulk web corpus finds VAT numbers that the live crawl missed, on the
+36 sites tied to a company in the 150 run (tier 1: 7, tier 2: 29). Time-box: 1.5 hours.
+
+**What was run:** `scripts/commoncrawl_test.py`. For each site (guessed domain, plus the host it
+redirected to if different): query the Common Crawl URL index (`index.commoncrawl.org`,
+`matchType=domain`, `filter=status:200`) for CC-MAIN-2026-47 (Nov 2026) and CC-MAIN-2026-43
+(Oct 2026), up to 3 tries each; pick at most 10 likely pages (homepage for the footer, URLs
+containing contact/terms/about/privacy/legal/imprint/impressum/policy/conditions/company/footer,
+PDFs), newest capture per URL; fetch only those WARC records by HTTP range request from
+`data.commoncrawl.org`; same "VAT" regex + checksum as the live funnel. Sequential, 2 s between
+index queries, 1 s between record fetches, our User-Agent.
+Runs: pass 1 stopped after 9 sites on a truncated JSON line from the index (fixed: bad lines
+are skipped and counted; resume from saved results), pass 1 then completed all 36
+(`evidence/commoncrawl_run_pass1.json`); a retry pass re-ran the 12 sites where at least one
+index query had failed after 3 tries. Final: `evidence/commoncrawl_run.json`,
+`evidence/commoncrawl_breakdown.txt`, stdout files `evidence/commoncrawl_stdout*.txt`.
+New-candidate CSV: `evidence/commoncrawl_candidates_to_verify.csv` (header only, no rows).
+
+**Raw result (final, after the retry pass):**
+| Measure | Count |
+|---|---|
+| Sites | 36 |
+| In Common Crawl (>= 1 capture in the 2 crawls) | 17 |
+| Not in CC, every index query answered | 15 |
+| Unknown (0 captures, >= 1 index query failed after retries) | 4 |
+| In CC with >= 1 likely page fetched | 12 |
+| Pages fetched OK / failed (final results) | 26 / 10 |
+| VAT candidates from CC | 1 (checksum-valid) |
+| ... also found by the live crawl | 1 (08616595 JULIAN PINN LTD, from its /about and /contact pages) |
+| New candidates found only in CC | 0 |
+| Live candidates not found in CC | 2 |
+| CC pages show company number or name + postcode | 2 sites |
+
+The 2 live candidates CC missed: 12218642 New Leaf Sheds (newleafsheds.co.uk not in either
+crawl, both queries answered) and 17073668 KBS Seating (not in CC-MAIN-2026-43; the
+CC-MAIN-2026-47 query failed after retries, so unknown for November).
+
+Cost and time: 199 index queries (24 failed after retries, cumulative over passes, including
+504 Gateway Time-out on the November index), 38 record fetches (11 failed), 2.06 MB downloaded
+(0.50 MB index, 1.56 MB WARC). Wall time about 45 minutes of runs (pass 1: ~12 min to the crash
++ 19.4 min; retry pass: 12.2 min), within the 1.5 h box.
+
+**Interpretation:**
+- On these small-company sites, Common Crawl adds nothing over the live crawl: 0 new
+  candidates, and it recovered only 1 of the 3 live candidates. Fewer than half the sites are
+  in the two newest crawls (17 of 36; 15 confirmed absent), and when a site is in, CC often has
+  only a few pages of it.
+- This does not test CC's real strength. Its value would be in finding pages we cannot guess
+  (directories, PDFs, marketplace profiles, pages that state "Company No. X, VAT No. Y" for a
+  company whose own domain we do not know). That needs a full-text search over CC.
+- **Common Crawl has no full-text index.** The URL index only answers "which pages of this
+  domain were captured". A population-wide search for "a UK VAT number on the same page as a
+  Companies House number" means scanning the full WET (extracted text) archive of a crawl,
+  which is many terabytes per crawl: a Part 3 cluster cost, not something a laptop can do.
+- The public index is unreliable under load: 504 time-outs and one truncated response in a
+  run of under 200 queries. At scale, one would use the columnar index on S3 / Athena or
+  process the WARC/WET files directly, not the public API.
+- Method flaw noted, not fixed mid-experiment: the word "conditions" in the page filter picked
+  irrelevant pages on one site (chemycare.co.uk `/nhs_conditions_*`), using up its page budget.
+
+**Next step:** Push the repository to GitHub for submission.

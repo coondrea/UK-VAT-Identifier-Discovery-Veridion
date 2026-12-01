@@ -1,0 +1,992 @@
+{
+  "partial": false,
+  "summary": {
+    "started_utc": "2026-12-01T19:15:51.739652+00:00",
+    "minutes": 12.2,
+    "stopped_early": false,
+    "crawls_used": [
+      "CC-MAIN-2026-47",
+      "CC-MAIN-2026-43"
+    ],
+    "sites_planned": 36,
+    "sites_processed": 36,
+    "sites_with_all_index_queries_ok": 30,
+    "sites_in_cc": 17,
+    "pages_fetched_ok": 26,
+    "pages_failed": 10,
+    "cc_candidates": 1,
+    "cc_candidates_checksum_ok": 1,
+    "live_candidates": 3,
+    "found_by_both": 1,
+    "new_in_cc_only": 0,
+    "live_only": 2,
+    "cc_shows_company_number_or_name_postcode": 2,
+    "megabytes_downloaded": 2.06,
+    "bytes_index": 504150,
+    "bytes_warc": 1559161,
+    "index_queries": 199,
+    "index_failures": 24,
+    "warc_fetches": 38,
+    "warc_failures": 11
+  },
+  "results": [
+    {
+      "company_number": "17284120",
+      "company_name": "PJP AESTHETICS LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "pjpaesthetics.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:pjpaesthetics.co.uk": 3,
+        "CC-MAIN-2026-43:pjpaesthetics.co.uk": 6
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:pjpaesthetics.co.uk": true,
+        "CC-MAIN-2026-43:pjpaesthetics.co.uk": true
+      },
+      "pages": [
+        {
+          "url": "https://www.pjpaesthetics.co.uk/",
+          "timestamp": "20261109152500",
+          "ok": true,
+          "chars": 4677
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "15055276",
+      "company_name": "SIMABEL REALTY LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "simabelrealty.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:simabelrealty.com": 0,
+        "CC-MAIN-2026-43:simabelrealty.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:simabelrealty.com": true,
+        "CC-MAIN-2026-43:simabelrealty.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "17054647",
+      "company_name": "CHEMYCARE LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "chemycare.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:chemycare.co.uk": 116,
+        "CC-MAIN-2026-43:chemycare.co.uk": 410
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:chemycare.co.uk": true,
+        "CC-MAIN-2026-43:chemycare.co.uk": true
+      },
+      "pages": [
+        {
+          "url": "https://chemycare.co.uk/",
+          "timestamp": "20261115070259",
+          "ok": true,
+          "chars": 11458
+        },
+        {
+          "url": "https://chemycare.co.uk/cookies-policy",
+          "timestamp": "20261014051334",
+          "ok": true,
+          "chars": 8222
+        },
+        {
+          "url": "https://chemycare.co.uk/nhs_conditions_abdominal-aortic-aneurysm",
+          "timestamp": "20261014045346",
+          "ok": true,
+          "chars": 7485
+        },
+        {
+          "url": "https://chemycare.co.uk/nhs_conditions_acid-and-chemical-burns",
+          "timestamp": "20261014035752",
+          "ok": true,
+          "chars": 5302
+        },
+        {
+          "url": "https://chemycare.co.uk/nhs_conditions_acne",
+          "timestamp": "20261107195857",
+          "ok": true,
+          "chars": 7277
+        },
+        {
+          "url": "https://chemycare.co.uk/nhs_conditions_acr-test",
+          "timestamp": "20261018010727",
+          "ok": true,
+          "chars": 4470
+        },
+        {
+          "url": "https://chemycare.co.uk/nhs_conditions_acromegaly",
+          "ok": false
+        },
+        {
+          "url": "https://chemycare.co.uk/nhs_conditions_actinic-keratoses",
+          "ok": false
+        },
+        {
+          "url": "https://chemycare.co.uk/nhs_conditions_actinomycosis",
+          "ok": false
+        },
+        {
+          "url": "https://chemycare.co.uk/nhs_conditions_acute-cholecystitis",
+          "timestamp": "20261014042940",
+          "ok": true,
+          "chars": 11813
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "05020794",
+      "company_name": "BOXELLE LTD",
+      "live_tier": "high_confidence",
+      "hosts": [
+        "boxelle.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:boxelle.co.uk": 0,
+        "CC-MAIN-2026-43:boxelle.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:boxelle.co.uk": true,
+        "CC-MAIN-2026-43:boxelle.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "06733717",
+      "company_name": "ABUNDANCE HILL LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "abundancehill.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:abundancehill.com": 15,
+        "CC-MAIN-2026-43:abundancehill.com": 5
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:abundancehill.com": true,
+        "CC-MAIN-2026-43:abundancehill.com": true
+      },
+      "pages": [
+        {
+          "url": "https://www.abundancehill.com/",
+          "timestamp": "20261107163909",
+          "ok": true,
+          "chars": 1700
+        },
+        {
+          "url": "https://www.abundancehill.com/contact",
+          "timestamp": "20261107164320",
+          "ok": true,
+          "chars": 1107
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "16486964",
+      "company_name": "JVO TRANSPORT LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "jvotransport.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:jvotransport.co.uk": 0,
+        "CC-MAIN-2026-43:jvotransport.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:jvotransport.co.uk": true,
+        "CC-MAIN-2026-43:jvotransport.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "16185747",
+      "company_name": "EVOLUTION SOLUTIONS LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "evolutionsolutions.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:evolutionsolutions.co.uk": 77,
+        "CC-MAIN-2026-43:evolutionsolutions.co.uk": 33
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:evolutionsolutions.co.uk": true,
+        "CC-MAIN-2026-43:evolutionsolutions.co.uk": true
+      },
+      "pages": [
+        {
+          "url": "https://www.evolutionsolutions.co.uk/about-us/",
+          "ok": false
+        },
+        {
+          "url": "https://www.evolutionsolutions.co.uk/terms/",
+          "timestamp": "20261111101439",
+          "ok": true,
+          "chars": 7669
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "12913342",
+      "company_name": "THE LENARD PRACTICE LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "thelenardpractice.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:thelenardpractice.co.uk": 0,
+        "CC-MAIN-2026-43:thelenardpractice.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:thelenardpractice.co.uk": true,
+        "CC-MAIN-2026-43:thelenardpractice.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "03056243",
+      "company_name": "CLIQUE PRODUCTIONS LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "clique-productions.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:clique-productions.co.uk": 0,
+        "CC-MAIN-2026-43:clique-productions.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:clique-productions.co.uk": true,
+        "CC-MAIN-2026-43:clique-productions.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "11331605",
+      "company_name": "EVA INTERNATIONAL LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "eva-international.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:eva-international.com": 2,
+        "CC-MAIN-2026-43:eva-international.com": 4
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:eva-international.com": true,
+        "CC-MAIN-2026-43:eva-international.com": true
+      },
+      "pages": [
+        {
+          "url": "http://eva-international.com/",
+          "ok": false
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "10125572",
+      "company_name": "VISION ERP LIMITED",
+      "live_tier": "high_confidence",
+      "hosts": [
+        "visionerp.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:visionerp.co.uk": 41,
+        "CC-MAIN-2026-43:visionerp.co.uk": 2
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:visionerp.co.uk": true,
+        "CC-MAIN-2026-43:visionerp.co.uk": true
+      },
+      "pages": [
+        {
+          "url": "https://visionerp.co.uk/about-us",
+          "timestamp": "20261108072016",
+          "ok": true,
+          "chars": 4323
+        },
+        {
+          "url": "https://visionerp.co.uk/privacy-policy",
+          "timestamp": "20261118052816",
+          "ok": true,
+          "chars": 3340
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": true
+    },
+    {
+      "company_number": "16217535",
+      "company_name": "PULSE HEATING LTD",
+      "live_tier": "high_confidence",
+      "hosts": [
+        "pulseheating.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:pulseheating.co.uk": 0,
+        "CC-MAIN-2026-43:pulseheating.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:pulseheating.co.uk": true,
+        "CC-MAIN-2026-43:pulseheating.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "14174212",
+      "company_name": "SVL2 LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "svl2.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:svl2.com": 0,
+        "CC-MAIN-2026-43:svl2.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:svl2.com": true,
+        "CC-MAIN-2026-43:svl2.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "12218642",
+      "company_name": "NEW LEAF SHEDS LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "newleafsheds.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:newleafsheds.co.uk": 0,
+        "CC-MAIN-2026-43:newleafsheds.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:newleafsheds.co.uk": true,
+        "CC-MAIN-2026-43:newleafsheds.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [
+        "316713220"
+      ],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "12883127",
+      "company_name": "FAT EDDIES SMOKE HOUSE LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "fateddiessmokehouse.co.uk",
+        "fateddiessmokehouse.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:fateddiessmokehouse.co.uk": 0,
+        "CC-MAIN-2026-47:fateddiessmokehouse.com": 10,
+        "CC-MAIN-2026-43:fateddiessmokehouse.co.uk": 0,
+        "CC-MAIN-2026-43:fateddiessmokehouse.com": 8
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:fateddiessmokehouse.co.uk": true,
+        "CC-MAIN-2026-47:fateddiessmokehouse.com": true,
+        "CC-MAIN-2026-43:fateddiessmokehouse.co.uk": true,
+        "CC-MAIN-2026-43:fateddiessmokehouse.com": true
+      },
+      "pages": [
+        {
+          "url": "https://www.fateddiessmokehouse.com/",
+          "ok": false
+        },
+        {
+          "url": "https://www.fateddiessmokehouse.com/contact-us/",
+          "timestamp": "20261112200202",
+          "ok": true,
+          "chars": 1545
+        },
+        {
+          "url": "https://www.fateddiessmokehouse.com/terms-conditions/",
+          "ok": false
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "08879889",
+      "company_name": "ARKS DESIGNERS LIMITED",
+      "live_tier": "high_confidence",
+      "hosts": [
+        "arksdesigners.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:arksdesigners.com": 28,
+        "CC-MAIN-2026-43:arksdesigners.com": 15
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:arksdesigners.com": true,
+        "CC-MAIN-2026-43:arksdesigners.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "10551431",
+      "company_name": "JJ SEARCH LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "jjsearch.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:jjsearch.co.uk": 0,
+        "CC-MAIN-2026-43:jjsearch.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:jjsearch.co.uk": true,
+        "CC-MAIN-2026-43:jjsearch.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "09850042",
+      "company_name": "PAY WINK LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "paywink.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:paywink.com": 0,
+        "CC-MAIN-2026-43:paywink.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:paywink.com": true,
+        "CC-MAIN-2026-43:paywink.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "13913083",
+      "company_name": "THE COACH HIRE PEOPLE LTD",
+      "live_tier": "high_confidence",
+      "hosts": [
+        "thecoachhirepeople.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:thecoachhirepeople.co.uk": 2,
+        "CC-MAIN-2026-43:thecoachhirepeople.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:thecoachhirepeople.co.uk": true,
+        "CC-MAIN-2026-43:thecoachhirepeople.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "15854737",
+      "company_name": "GRF MOTOR ENGINEERS LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "grfmotorengineers.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:grfmotorengineers.co.uk": 0,
+        "CC-MAIN-2026-43:grfmotorengineers.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:grfmotorengineers.co.uk": true,
+        "CC-MAIN-2026-43:grfmotorengineers.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "14887596",
+      "company_name": "LIMITLESS ADVENTURES LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "limitless-adventures.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:limitless-adventures.com": 18,
+        "CC-MAIN-2026-43:limitless-adventures.com": 17
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:limitless-adventures.com": true,
+        "CC-MAIN-2026-43:limitless-adventures.com": true
+      },
+      "pages": [
+        {
+          "url": "https://limitless-adventures.com/",
+          "timestamp": "20261112194929",
+          "ok": true,
+          "chars": 8197
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "08076030",
+      "company_name": "MILE 34 LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "mile34.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:mile34.com": 0,
+        "CC-MAIN-2026-43:mile34.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:mile34.com": true,
+        "CC-MAIN-2026-43:mile34.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "17209677",
+      "company_name": "THE WARMTH AND WATER GROUP LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "thewarmthandwatergroup.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:thewarmthandwatergroup.co.uk": 0,
+        "CC-MAIN-2026-43:thewarmthandwatergroup.co.uk": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:thewarmthandwatergroup.co.uk": true,
+        "CC-MAIN-2026-43:thewarmthandwatergroup.co.uk": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "16131338",
+      "company_name": "KENT BEAUTY TRAINING LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "kentbeautytraining.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:kentbeautytraining.com": 4,
+        "CC-MAIN-2026-43:kentbeautytraining.com": 4
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:kentbeautytraining.com": true,
+        "CC-MAIN-2026-43:kentbeautytraining.com": true
+      },
+      "pages": [
+        {
+          "url": "https://www.kentbeautytraining.com/",
+          "timestamp": "20261006182244",
+          "ok": true,
+          "chars": 1173
+        },
+        {
+          "url": "https://www.kentbeautytraining.com/about",
+          "timestamp": "20261006184410",
+          "ok": true,
+          "chars": 1762
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "09529266",
+      "company_name": "LIMESTONEUK LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "limestoneuk.co.uk",
+        "limestoneuk.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:limestoneuk.co.uk": 0,
+        "CC-MAIN-2026-47:limestoneuk.com": 0,
+        "CC-MAIN-2026-43:limestoneuk.co.uk": 0,
+        "CC-MAIN-2026-43:limestoneuk.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:limestoneuk.co.uk": true,
+        "CC-MAIN-2026-47:limestoneuk.com": true,
+        "CC-MAIN-2026-43:limestoneuk.co.uk": false,
+        "CC-MAIN-2026-43:limestoneuk.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "08832957",
+      "company_name": "MANCHESTER PROPERTY MANAGEMENT LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "manchesterpropertymanagement.co.uk",
+        "mpmuk1.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:manchesterpropertymanagement.co.uk": 0,
+        "CC-MAIN-2026-47:mpmuk1.com": 0,
+        "CC-MAIN-2026-43:manchesterpropertymanagement.co.uk": 0,
+        "CC-MAIN-2026-43:mpmuk1.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:manchesterpropertymanagement.co.uk": true,
+        "CC-MAIN-2026-47:mpmuk1.com": true,
+        "CC-MAIN-2026-43:manchesterpropertymanagement.co.uk": false,
+        "CC-MAIN-2026-43:mpmuk1.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "08144055",
+      "company_name": "CHECKPROVIDE LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "checkprovide.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:checkprovide.com": 1,
+        "CC-MAIN-2026-43:checkprovide.com": 1
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:checkprovide.com": true,
+        "CC-MAIN-2026-43:checkprovide.com": true
+      },
+      "pages": [
+        {
+          "url": "https://checkprovide.com/",
+          "timestamp": "20261118150845",
+          "ok": true,
+          "chars": 9965
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "16742543",
+      "company_name": "THE CLOSET APP LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "theclosetapp.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:theclosetapp.com": 0,
+        "CC-MAIN-2026-43:theclosetapp.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:theclosetapp.com": true,
+        "CC-MAIN-2026-43:theclosetapp.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "12299030",
+      "company_name": "WISTERIA GROUP LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "wisteriagroup.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:wisteriagroup.com": 0,
+        "CC-MAIN-2026-43:wisteriagroup.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:wisteriagroup.com": false,
+        "CC-MAIN-2026-43:wisteriagroup.com": false
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "15978543",
+      "company_name": "APOLLO SWIM LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "apolloswim.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:apolloswim.com": 0,
+        "CC-MAIN-2026-43:apolloswim.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:apolloswim.com": true,
+        "CC-MAIN-2026-43:apolloswim.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "17073668",
+      "company_name": "KBS SEATING LTD",
+      "live_tier": "high_confidence",
+      "hosts": [
+        "kbsseating.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:kbsseating.com": 0,
+        "CC-MAIN-2026-43:kbsseating.com": 0
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:kbsseating.com": false,
+        "CC-MAIN-2026-43:kbsseating.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [
+        "517571091"
+      ],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "17084204",
+      "company_name": "VANTAGE LANDSCAPING LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "vantagelandscaping.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:vantagelandscaping.co.uk": 0,
+        "CC-MAIN-2026-43:vantagelandscaping.co.uk": 10
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:vantagelandscaping.co.uk": false,
+        "CC-MAIN-2026-43:vantagelandscaping.co.uk": true
+      },
+      "pages": [
+        {
+          "url": "https://vantagelandscaping.co.uk/",
+          "timestamp": "20261006035149",
+          "ok": true,
+          "chars": 4359
+        },
+        {
+          "url": "https://vantagelandscaping.co.uk/driveways-and-gates/imprinted-concrete-driveways/",
+          "ok": false
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "13999269",
+      "company_name": "HUSHOOM LTD",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "hushoom.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:hushoom.com": 4,
+        "CC-MAIN-2026-43:hushoom.com": 2
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:hushoom.com": true,
+        "CC-MAIN-2026-43:hushoom.com": true
+      },
+      "pages": [
+        {
+          "url": "https://www.hushoom.com/contact",
+          "ok": false
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "08616595",
+      "company_name": "JULIAN PINN LTD",
+      "live_tier": "high_confidence",
+      "hosts": [
+        "julianpinn.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:julianpinn.com": 0,
+        "CC-MAIN-2026-43:julianpinn.com": 5
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:julianpinn.com": false,
+        "CC-MAIN-2026-43:julianpinn.com": true
+      },
+      "pages": [
+        {
+          "url": "https://www.julianpinn.com/about",
+          "timestamp": "20261005154811",
+          "ok": true,
+          "chars": 1536
+        },
+        {
+          "url": "https://www.julianpinn.com/contact",
+          "timestamp": "20261005155354",
+          "ok": true,
+          "chars": 500
+        }
+      ],
+      "cc_candidates": [
+        {
+          "vrn": "167267481",
+          "kind": "standard",
+          "checksum_ok": true,
+          "context": " No. GB167 2674 81 Your details were sent successfully! Send"
+        }
+      ],
+      "live_candidates": [
+        "167267481"
+      ],
+      "cc_shows_company_number_or_name_postcode": true
+    },
+    {
+      "company_number": "14488004",
+      "company_name": "ICCD HOLDING LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "iccdholding.com"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:iccdholding.com": 2,
+        "CC-MAIN-2026-43:iccdholding.com": 1
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:iccdholding.com": true,
+        "CC-MAIN-2026-43:iccdholding.com": true
+      },
+      "pages": [],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    },
+    {
+      "company_number": "13526741",
+      "company_name": "JAMES ENGINEERING LIMITED",
+      "live_tier": "likely_owner",
+      "hosts": [
+        "jamesengineering.co.uk"
+      ],
+      "captures_by_crawl": {
+        "CC-MAIN-2026-47:jamesengineering.co.uk": 26,
+        "CC-MAIN-2026-43:jamesengineering.co.uk": 20
+      },
+      "index_ok_by_crawl": {
+        "CC-MAIN-2026-47:jamesengineering.co.uk": true,
+        "CC-MAIN-2026-43:jamesengineering.co.uk": true
+      },
+      "pages": [
+        {
+          "url": "https://www.jamesengineering.co.uk/",
+          "timestamp": "20261114232905",
+          "ok": true,
+          "chars": 6598
+        },
+        {
+          "url": "https://www.jamesengineering.co.uk/about/about-us",
+          "timestamp": "20261012145721",
+          "ok": true,
+          "chars": 6697
+        },
+        {
+          "url": "https://www.jamesengineering.co.uk/about/meet-the-team",
+          "timestamp": "20261108043834",
+          "ok": true,
+          "chars": 2577
+        },
+        {
+          "url": "https://www.jamesengineering.co.uk/about/meet-the-team/carl-harriman",
+          "ok": false
+        },
+        {
+          "url": "https://www.jamesengineering.co.uk/about/meet-the-team/kris-james",
+          "timestamp": "20261108051054",
+          "ok": true,
+          "chars": 3086
+        },
+        {
+          "url": "https://www.jamesengineering.co.uk/files/ww/Safecontractor%20certificate%20expiring%2026th%20October%202027.pdf",
+          "timestamp": "20261108050939",
+          "ok": true,
+          "chars": 1681
+        }
+      ],
+      "cc_candidates": [],
+      "live_candidates": [],
+      "cc_shows_company_number_or_name_postcode": false
+    }
+  ]
+}
