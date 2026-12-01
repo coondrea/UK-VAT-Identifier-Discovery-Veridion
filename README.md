@@ -5,6 +5,47 @@ random sample of active UK companies, with the evidence for every number. The fu
 experiment trail, with dates, commands and raw results, is in
 [RESEARCH_LOG.md](RESEARCH_LOG.md). Raw outputs are in [evidence/](evidence/).
 
+## How to reproduce
+
+Python 3.15, Windows or any OS. Free API keys: HMRC Developer Hub (sandbox app subscribed to
+"Check a UK VAT number" v2.0) and Companies House REST API.
+
+```
+python -m venv .venv
+.venv\Scripts\activate            (or: source .venv/bin/activate)
+pip install -r requirements.txt
+copy .env.example .env            (then fill in the three keys)
+```
+
+Run from the repo root, in this order:
+
+| Step | Command | Output |
+|---|---|---|
+| HMRC sandbox check | `python scripts/hmrc_sandbox_check.py` | `evidence/hmrc_sandbox_check_run.json` |
+| Sample of 20 | `python scripts/ch_random_sample.py` | `data/sample_companies.json` |
+| Extend to 150 | `python scripts/ch_random_sample.py 150` | `data/sample_companies_150.json` |
+| Accounts category | `python scripts/accounts_category.py data/sample_companies_150.json evidence/accounts_category_150.json` | |
+| Website funnel | `python scripts/website_funnel.py data/sample_companies_150.json evidence/website_funnel_run_150.json` | |
+| Summary + candidates | `python scripts/summarize_sample.py data/sample_companies_150.json evidence/accounts_category_150.json evidence/website_funnel_run_150.json 150` | `evidence/summary_150.json`, candidates CSV |
+| Record gov.uk checks | `python scripts/record_verification.py` | `evidence/verification_150.json` |
+| Snapshot validation | `python -I scripts/snapshot_validation.py data/raw/BasicCompanyDataAsOneFile-2026-12-01.zip data/sample_companies_150.json evidence/ch_sample_summary.json` | `evidence/snapshot_validation_tables.md` |
+| EORI test | `python scripts/eori_check.py <vat> <vat> ...` | `evidence/eori_check_run.json` |
+| Common Crawl test | `python scripts/commoncrawl_test.py` | `evidence/commoncrawl_run.json` |
+
+Notes:
+- The sample in `data/` is the one used. Running the sample-of-20 step again today would find
+  newer upper bounds and draw a different sample; the extend step replays the saved bounds and
+  draws from `evidence/ch_sample_summary.json`, so it reproduces the 150 exactly.
+- Websites and Common Crawl change over time, so the funnel and CC results will drift.
+- Manual steps, not scripted: gov.uk checks of candidates (results are typed into
+  `scripts/record_verification.py`) and the 3 aggregator lookups (kept out of the repo).
+- The snapshot step needs the Companies House bulk file in `data/raw/` (gitignored, 471 MB).
+
+## Use of AI tools
+
+The code was written with Claude Code. I made the decisions on sources, sampling, matching
+rules and what counts as found, and I verified the candidates manually on gov.uk.
+
 ## Summary
 
 - **Sample:** 150 active UK companies drawn uniformly at random from the Companies House
@@ -70,6 +111,36 @@ even on sites we could tie to the company, only 3 of 36 showed a VAT number.
 | HMRC EORI API as a discovery source | VAT number hidden inside the EORI | The relationship EORI = GB + VAT + 000 held for 3 of 3 real numbers (and failed for an altered control), but the API takes EORIs, not names, so it cannot discover anything. It returned no name or address for any of the 3, so it cannot confirm which company a number belongs to either | `evidence/eori_check_run.json` |
 | Third-party VAT aggregators (vat-search.com / btw-zoeken.nl, one Austrian operator; vat-lookup.co.uk) | A ready-made VAT-to-company mapping | Terms forbid retransmission and limit free use to 3 lookups a week; provenance is vague ("connected to public institutions"); vat-lookup.co.uk has no readable terms. On 3 random companies looked up by hand: 1 had a number, and it was wrong | log entries of 30 Nov and 1 Dec; numbers kept out of the repo |
 | Companies House accounts category as a VAT signal | Separate "not registered" from "not found" | Helps only at the edges: dormant (13.3%) and too new (24.0%). Micro-entities can have up to £1m turnover, far above the £90k VAT threshold, so 62.7% get no conclusion. A "too new" company turned out to be VAT-registered | `evidence/accounts_category_150.json` |
+
+### Dead end: Common Crawl for the linked sites (time-boxed, 1.5 h)
+
+I expected Common Crawl to hold deeper pages that my live crawl missed. For the 36 sites tied
+to a company, I queried the CC URL index for the two most recent crawls (Nov and Oct 2026),
+picked likely pages only (homepage, contact, terms, about, privacy, legal, PDFs; max 10 per site)
+and fetched just those WARC records with HTTP range requests (`scripts/commoncrawl_test.py`,
+`evidence/commoncrawl_run.json`). About 45 minutes of runs, 2.06 MB downloaded.
+
+| Sites | In CC | Not in CC | Unknown (index failed) | CC candidates | New vs live | Live candidates recovered |
+|---|---|---|---|---|---|---|
+| 36 | 17 | 15 | 4 | 1 | 0 | 1 of 3 |
+
+Conclusion: for small-company sites, CC adds nothing over the live crawl. Limits: this does
+not test CC's real strength (pages we cannot guess: directories, PDFs, profiles on other sites);
+the public index was unstable (time-outs, HTTP 504, one truncated response); and the keyword
+"conditions" pulled irrelevant pages on one site. CC has no full-text index, so a
+population-wide search means scanning the full text archive on a cluster, not possible on a
+laptop (see [Part 3](#part-3-what-id-do-with-real-resources)).
+
+### Sources not tested, and why
+
+- **Public sector spend data and procurement records (Contracts Finder):** might list suppliers
+  that public bodies pay; whether VAT numbers appear was not checked. Not tested: time.
+- **Insolvency notices (The Gazette):** might give extra identifying details for companies in
+  insolvency, a small and unrepresentative group; content not checked. Not tested: time.
+- **Online marketplaces' seller pages:** might show seller business details; each marketplace's
+  terms of service would need checking before any automated access. Not tested: terms of service.
+- **The customer's own invoices:** a VAT invoice must show the supplier's VAT number (see Part 3).
+  Not tested: not open web, and I have no access to them.
 
 ### How wrong numbers get attached to companies (two mechanisms seen)
 
