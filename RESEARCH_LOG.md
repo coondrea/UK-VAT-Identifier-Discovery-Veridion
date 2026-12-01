@@ -825,8 +825,8 @@ Cost and time: 199 index queries (24 failed after retries, cumulative over passe
   company whose own domain we do not know). That needs a full-text search over CC.
 - **Common Crawl has no full-text index.** The URL index only answers "which pages of this
   domain were captured". A population-wide search for "a UK VAT number on the same page as a
-  Companies House number" means scanning the full WET (extracted text) archive of a crawl,
-  which is many terabytes per crawl: a Part 3 cluster cost, not something a laptop can do.
+  Companies House number" means scanning the full WET (extracted text) archive of a crawl
+  (size not measured here): a Part 3 cluster cost, not something a laptop can do.
 - The public index is unreliable under load: 504 time-outs and one truncated response in a
   run of under 200 queries. At scale, one would use the columnar index on S3 / Athena or
   process the WARC/WET files directly, not the public API.
