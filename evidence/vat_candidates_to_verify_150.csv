@@ -1,0 +1,4 @@
+company_number,company_name,ch_postcode,accounts_category,tier,domain,vrn,kind,checksum_ok,context,govuk_result,govuk_name,govuk_postcode,matches_companies_house,checked_on
+12218642,NEW LEAF SHEDS LIMITED,PL4 0RW,no_conclusion,tier2_likely_owner,newleafsheds.co.uk,316713220,standard,True, No. 316713220 New Leaf Sheds Division is now a trading name,,,,,
+17073668,KBS SEATING LTD,WR13 5NE,too_new,tier1_high_confidence,kbsseating.com,517571091,standard,True, number: 517571091 © 2026 KBS Seating GDPR Cookie Banner We ,,,,,
+08616595,JULIAN PINN LTD,NW8 0DL,no_conclusion,tier1_high_confidence,julianpinn.com,167267481,standard,True, No. GB167 2674 81 Your details were sent successfully! Send,,,,,

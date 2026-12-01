@@ -1,0 +1,2018 @@
+{
+  "run_at_utc": "2026-12-01T11:15:11.985083+00:00",
+  "input": "data/sample_companies_150.json",
+  "category_counts": {
+    "no_conclusion": 94,
+    "dormant": 20,
+    "too_new": 36
+  },
+  "last_accounts_type_counts": {
+    "micro-entity": 56,
+    "dormant": 19,
+    "None": 39,
+    "unaudited-abridged": 2,
+    "total-exemption-full": 28,
+    "small": 2,
+    "audit-exemption-subsidiary": 2,
+    "group": 1,
+    "full": 1
+  },
+  "rows": [
+    {
+      "company_number": "04668891",
+      "company_name": "ORTHOSCOPICS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2003-02-18",
+      "sic_codes": [
+        "86900"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "11718103",
+      "company_name": "EMOSQ LONDON LTD",
+      "company_status": "active",
+      "date_of_creation": "2018-12-07",
+      "sic_codes": [
+        "46420",
+        "46900",
+        "47910"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "10470794",
+      "company_name": "DAN NETWORK LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2016-11-09",
+      "sic_codes": [
+        "82990"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2023-11-30",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "11488890",
+      "company_name": "COLCHESTER RADIO LTD",
+      "company_status": "active",
+      "date_of_creation": "2018-07-30",
+      "sic_codes": [
+        "60100"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "17284120",
+      "company_name": "PJP AESTHETICS LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-06-18",
+      "sic_codes": [
+        "86220"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "15055276",
+      "company_name": "SIMABEL REALTY LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2023-08-07",
+      "sic_codes": [
+        "68100",
+        "68209"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-08-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "SC440167",
+      "company_name": "ESPICE INNOVATIONS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2013-01-14",
+      "sic_codes": [
+        "62012",
+        "62020"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2021-08-31",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "10857816",
+      "company_name": "A SCHOLES JOINER LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2017-07-10",
+      "sic_codes": [
+        "43320"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "09529266",
+      "company_name": "LIMESTONEUK LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2015-04-08",
+      "sic_codes": [
+        "96090"
+      ],
+      "last_accounts_type": "unaudited-abridged",
+      "last_accounts_made_up_to": "2026-04-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "06801399",
+      "company_name": "LIFETIME FINANCIAL SOLUTIONS (YORKSHIRE) LTD",
+      "company_status": "active",
+      "date_of_creation": "2009-01-26",
+      "sic_codes": [
+        "66190"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17054647",
+      "company_name": "CHEMYCARE LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2026-02-25",
+      "sic_codes": [
+        "86900"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "05020794",
+      "company_name": "BOXELLE LTD",
+      "company_status": "active",
+      "date_of_creation": "2004-01-20",
+      "sic_codes": [
+        "46900",
+        "47430",
+        "68209"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "13992615",
+      "company_name": "RGD PLUMBING LTD",
+      "company_status": "active",
+      "date_of_creation": "2022-03-21",
+      "sic_codes": [
+        "43220"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16007385",
+      "company_name": "FLM RECRUIT LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-10-09",
+      "sic_codes": [
+        "78109"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08832957",
+      "company_name": "MANCHESTER PROPERTY MANAGEMENT LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2014-01-06",
+      "sic_codes": [
+        "68320"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-01-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15488239",
+      "company_name": "BESTLEG UK LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-02-14",
+      "sic_codes": [
+        "68209",
+        "93199"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-02-28",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17396076",
+      "company_name": "LUCIE'S COFFEE & BAKES LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-08-12",
+      "sic_codes": [
+        "56102"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "06733717",
+      "company_name": "ABUNDANCE HILL LTD",
+      "company_status": "active",
+      "date_of_creation": "2008-10-27",
+      "sic_codes": [
+        "69201",
+        "69202",
+        "69203"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-10-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12285855",
+      "company_name": "BLISSWELL LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2019-10-28",
+      "sic_codes": [
+        "98000"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-10-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08144055",
+      "company_name": "CHECKPROVIDE LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2012-07-16",
+      "sic_codes": [
+        "63120"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "16486964",
+      "company_name": "JVO TRANSPORT LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-05-31",
+      "sic_codes": [
+        "49410"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "16745546",
+      "company_name": "6428941 LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-09-26",
+      "sic_codes": [
+        "56103"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "16185747",
+      "company_name": "EVOLUTION SOLUTIONS LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-01-15",
+      "sic_codes": [
+        "70229"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16426991",
+      "company_name": "T HOUSTON LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-05-02",
+      "sic_codes": [
+        "86230"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "14067771",
+      "company_name": "PANTHER HOLDINGS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2022-04-25",
+      "sic_codes": [
+        "64209"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12913342",
+      "company_name": "THE LENARD PRACTICE LTD",
+      "company_status": "active",
+      "date_of_creation": "2020-09-29",
+      "sic_codes": [
+        "86900"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-09-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16557263",
+      "company_name": "SEMRAE PROPERTY LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-07-02",
+      "sic_codes": [
+        "68100",
+        "68209"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "16953872",
+      "company_name": "IOZI HIVE LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-01-09",
+      "sic_codes": [
+        "47910",
+        "63120",
+        "70229"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "10615906",
+      "company_name": "LAYSTONE CONSTRUCTION LTD",
+      "company_status": "active",
+      "date_of_creation": "2017-02-13",
+      "sic_codes": [
+        "41201"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2023-07-31",
+      "accounts_overdue": true,
+      "category": "dormant"
+    },
+    {
+      "company_number": "03056243",
+      "company_name": "CLIQUE PRODUCTIONS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "1995-05-15",
+      "sic_codes": [
+        "59200"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16039677",
+      "company_name": "THEGAMEWORKS LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-10-24",
+      "sic_codes": [
+        "58210"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "11573166",
+      "company_name": "LADY SUN LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2018-09-17",
+      "sic_codes": [
+        "90030"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-09-30",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "15529562",
+      "company_name": "DBM RETAIL CONSULTANCY LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2024-02-28",
+      "sic_codes": [
+        "82990"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-02-28",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "10462384",
+      "company_name": "LEAMINGTON GLASS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2016-11-04",
+      "sic_codes": [
+        "43342"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2022-02-28",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16386825",
+      "company_name": "ATOZ PICK LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-04-14",
+      "sic_codes": [
+        "47890"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "06434306",
+      "company_name": "DARAJA ARTS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2007-11-22",
+      "sic_codes": [
+        "47990"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-11-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "10775684",
+      "company_name": "BELLATRIX SONGS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2017-05-17",
+      "sic_codes": [
+        "90010"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2024-12-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "16966019",
+      "company_name": "GA ANALYTICS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2026-01-15",
+      "sic_codes": [
+        "70229"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "16273594",
+      "company_name": "M&S (LONDON) PROPERTY LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-02-25",
+      "sic_codes": [
+        "68100",
+        "68209"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-02-28",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "14459293",
+      "company_name": "TEMPLINE ELECTRICAL SERVICES LTD",
+      "company_status": "active",
+      "date_of_creation": "2022-11-02",
+      "sic_codes": [
+        "35140"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-11-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15751658",
+      "company_name": "KEYWISE SOLUTIONS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2024-05-31",
+      "sic_codes": [
+        "45320",
+        "80200"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16614583",
+      "company_name": "OUDWALEPERFUMES LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-07-29",
+      "sic_codes": [
+        "20420",
+        "47750"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "13114971",
+      "company_name": "PROPERTYXX LTD",
+      "company_status": "active",
+      "date_of_creation": "2021-01-05",
+      "sic_codes": [
+        "68310",
+        "68320"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-01-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16742543",
+      "company_name": "THE CLOSET APP LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-09-25",
+      "sic_codes": [
+        "62090"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "14315609",
+      "company_name": "TC INNOVATION LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2022-08-24",
+      "sic_codes": [
+        "70229",
+        "74909"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-08-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "17576736",
+      "company_name": "AH CUTZ LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2026-11-11",
+      "sic_codes": [
+        "96020"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "12299030",
+      "company_name": "WISTERIA GROUP LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2019-11-05",
+      "sic_codes": [
+        "29203",
+        "69201",
+        "69202"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2020-11-30",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16743177",
+      "company_name": "GEMINI OAR LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-09-25",
+      "sic_codes": [
+        "68100",
+        "68209"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "11331605",
+      "company_name": "EVA INTERNATIONAL LTD",
+      "company_status": "active",
+      "date_of_creation": "2018-04-26",
+      "sic_codes": [
+        "41201",
+        "41202",
+        "43290",
+        "43390"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2024-04-30",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16954194",
+      "company_name": "DIGNITY LABS LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-01-09",
+      "sic_codes": [
+        "32990",
+        "62012"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "11332581",
+      "company_name": "PEARTRI LTD",
+      "company_status": "active",
+      "date_of_creation": "2018-04-27",
+      "sic_codes": [
+        "74100"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2022-04-30",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "NI730510",
+      "company_name": "TASTY BITES PVT LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2025-06-16",
+      "sic_codes": [
+        "56210",
+        "56290"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "17605277",
+      "company_name": "PARK LINK SOLUTIONS LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-11-26",
+      "sic_codes": [
+        "96090"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "13612447",
+      "company_name": "THE DWELLING DOCTORS HOLDINGS LTD",
+      "company_status": "active",
+      "date_of_creation": "2021-09-09",
+      "sic_codes": [
+        "64209"
+      ],
+      "last_accounts_type": "unaudited-abridged",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08115340",
+      "company_name": "MW SURFACING (SOUTH WEST) LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2012-06-22",
+      "sic_codes": [
+        "42110",
+        "43999"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16220346",
+      "company_name": "SNM X LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2025-01-31",
+      "sic_codes": [
+        "90010"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-01-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17087597",
+      "company_name": "NAK HNC LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-03-12",
+      "sic_codes": [
+        "43320"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "09086672",
+      "company_name": "S WILKINSON CONSULTING LTD",
+      "company_status": "active",
+      "date_of_creation": "2014-06-16",
+      "sic_codes": [
+        "62020"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2022-06-30",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "06402392",
+      "company_name": "THE EZE TRADING COMPANY LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2007-10-18",
+      "sic_codes": [
+        "81210"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-09-30",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "07548647",
+      "company_name": "REBIKE CUMBRIA C.I.C.",
+      "company_status": "active",
+      "date_of_creation": "2011-03-02",
+      "sic_codes": [
+        "78200"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15824353",
+      "company_name": "MF22 LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2024-07-08",
+      "sic_codes": [
+        "47610",
+        "47910"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15553973",
+      "company_name": "JAKE DUNN LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2024-03-11",
+      "sic_codes": [
+        "71121"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-03-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "15719477",
+      "company_name": "STAR BRIDGE INTERIOR LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2024-05-14",
+      "sic_codes": [
+        "43290"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "10125572",
+      "company_name": "VISION ERP LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2016-04-14",
+      "sic_codes": [
+        "70229"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12601814",
+      "company_name": "EIGHTY4 GROUP LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2020-05-14",
+      "sic_codes": [
+        "68209"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16217535",
+      "company_name": "PULSE HEATING LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-01-29",
+      "sic_codes": [
+        "43220"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "14174212",
+      "company_name": "SVL2 LTD",
+      "company_status": "active",
+      "date_of_creation": "2022-06-15",
+      "sic_codes": [
+        "68100"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "SC838662",
+      "company_name": "SHH SCOTLAND LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-02-21",
+      "sic_codes": [
+        "56103"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "OC301881",
+      "company_name": "STUART FILMS LLP",
+      "company_status": "active",
+      "date_of_creation": "2002-04-03",
+      "sic_codes": [],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-04-05",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17099162",
+      "company_name": "WEFRQISO MART LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-03-18",
+      "sic_codes": [
+        "47910",
+        "47990"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "16736521",
+      "company_name": "VECTOR APPLIED SERVICES LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2025-09-23",
+      "sic_codes": [
+        "58290"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "15987168",
+      "company_name": "MACRIET LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-09-30",
+      "sic_codes": [
+        "68100",
+        "68209"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-09-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "13463081",
+      "company_name": "LACERTA SUISSE GROUP LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2021-06-17",
+      "sic_codes": [
+        "32120"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12218642",
+      "company_name": "NEW LEAF SHEDS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2019-09-20",
+      "sic_codes": [
+        "81300"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-04-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "14900154",
+      "company_name": "CAPS (SUFFOLK) LTD",
+      "company_status": "active",
+      "date_of_creation": "2023-05-29",
+      "sic_codes": [
+        "43210",
+        "43220"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16830593",
+      "company_name": "FL COMPONENTS LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-11-04",
+      "sic_codes": [
+        "45320"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "02131494",
+      "company_name": "D.G. FINANCE LIMITED",
+      "company_status": "active",
+      "date_of_creation": "1987-05-13",
+      "sic_codes": [
+        "64910"
+      ],
+      "last_accounts_type": "small",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12712204",
+      "company_name": "GOODSYARD (NO 1) MANAGEMENT COMPANY LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2020-07-01",
+      "sic_codes": [
+        "98000"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "10533109",
+      "company_name": "TROY DESIGN LTD",
+      "company_status": "active",
+      "date_of_creation": "2016-12-20",
+      "sic_codes": [
+        "74100"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12883127",
+      "company_name": "FAT EDDIES SMOKE HOUSE LTD",
+      "company_status": "active",
+      "date_of_creation": "2020-09-16",
+      "sic_codes": [
+        "56290"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-09-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "07667088",
+      "company_name": "SHIPSHAPE PROPERTY LTD",
+      "company_status": "active",
+      "date_of_creation": "2011-06-13",
+      "sic_codes": [
+        "81100"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "11426903",
+      "company_name": "JUST 2 U LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2018-06-21",
+      "sic_codes": [
+        "14131",
+        "14132"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2024-06-30",
+      "accounts_overdue": true,
+      "category": "dormant"
+    },
+    {
+      "company_number": "16167287",
+      "company_name": "EN POINTE WELLNESS LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-01-07",
+      "sic_codes": [
+        "86210"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-01-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "SC875050",
+      "company_name": "2MATO LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-01-13",
+      "sic_codes": [
+        "56103"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "14162254",
+      "company_name": "WAH WAL LTD",
+      "company_status": "active",
+      "date_of_creation": "2022-06-09",
+      "sic_codes": [
+        "68100"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "NI638388",
+      "company_name": "BELFAST DOMICILIARY SPECSAVERS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2016-05-11",
+      "sic_codes": [
+        "47782"
+      ],
+      "last_accounts_type": "audit-exemption-subsidiary",
+      "last_accounts_made_up_to": "2026-02-28",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08255817",
+      "company_name": "ACORN PROPERTY (SOUTH WALES) LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2012-10-16",
+      "sic_codes": [
+        "68100"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-10-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17475178",
+      "company_name": "EVERSTONE LANDSCAPES LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-09-22",
+      "sic_codes": [
+        "43999",
+        "81300"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "12211624",
+      "company_name": "NEW FOREST SPORTS CAR HIRE LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2019-09-17",
+      "sic_codes": [
+        "77110"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-09-30",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "07225385",
+      "company_name": "BR ANAESTHETICS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2010-04-16",
+      "sic_codes": [
+        "86220"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-04-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15978543",
+      "company_name": "APOLLO SWIM LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2024-09-25",
+      "sic_codes": [
+        "14190"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-09-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17588255",
+      "company_name": "ATALAY PROPERTY HOLDING LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-11-18",
+      "sic_codes": [
+        "68100",
+        "68209"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "16371487",
+      "company_name": "LBR CARPENTRY & CONSTRUCTION LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-04-07",
+      "sic_codes": [
+        "41202",
+        "43910"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-04-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "SC755161",
+      "company_name": "TEDPEN LTD",
+      "company_status": "active",
+      "date_of_creation": "2023-01-12",
+      "sic_codes": [
+        "58190",
+        "85590",
+        "96090"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-01-31",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17073668",
+      "company_name": "KBS SEATING LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-03-06",
+      "sic_codes": [
+        "13921"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "17084204",
+      "company_name": "VANTAGE LANDSCAPING LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-03-11",
+      "sic_codes": [
+        "81300"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "SC761377",
+      "company_name": "STEWART MORTGAGE & PROTECTION SOLUTIONS LTD",
+      "company_status": "active",
+      "date_of_creation": "2023-03-07",
+      "sic_codes": [
+        "64922"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15541961",
+      "company_name": "COMMPOUND LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-03-05",
+      "sic_codes": [
+        "68100",
+        "68201"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12045663",
+      "company_name": "TRIGGER GROUP LTD",
+      "company_status": "active",
+      "date_of_creation": "2019-06-12",
+      "sic_codes": [
+        "93290"
+      ],
+      "last_accounts_type": "group",
+      "last_accounts_made_up_to": "2024-07-28",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "13999269",
+      "company_name": "HUSHOOM LTD",
+      "company_status": "active",
+      "date_of_creation": "2022-03-23",
+      "sic_codes": [
+        "71111"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "NI022358",
+      "company_name": "UCM US HOLDINGS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "1989-02-16",
+      "sic_codes": [
+        "99999"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "OC393418",
+      "company_name": "CAMPUS LIVING VILLAGES (RCM 1) UK LLP",
+      "company_status": "active",
+      "date_of_creation": "2014-05-28",
+      "sic_codes": [],
+      "last_accounts_type": "full",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17235275",
+      "company_name": "MOVEKIND CIC",
+      "company_status": "active",
+      "date_of_creation": "2026-05-21",
+      "sic_codes": [
+        "86900",
+        "93130",
+        "93199",
+        "96040"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "16009693",
+      "company_name": "RAC ELECTRICAL HORNSEA LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-10-10",
+      "sic_codes": [
+        "43210"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-10-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12380355",
+      "company_name": "RETAIL & MEDIA LTD",
+      "company_status": "active",
+      "date_of_creation": "2019-12-30",
+      "sic_codes": [
+        "96090"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08466261",
+      "company_name": "LIM ERP LTD",
+      "company_status": "active",
+      "date_of_creation": "2013-03-28",
+      "sic_codes": [
+        "78109"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "09519644",
+      "company_name": "EFFECTIVE IT LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2015-03-31",
+      "sic_codes": [
+        "62012"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08616595",
+      "company_name": "JULIAN PINN LTD",
+      "company_status": "active",
+      "date_of_creation": "2013-07-19",
+      "sic_codes": [
+        "70229"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16573832",
+      "company_name": "ZAYNETSS LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-07-10",
+      "sic_codes": [
+        "41100"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "08879889",
+      "company_name": "ARKS DESIGNERS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2014-02-06",
+      "sic_codes": [
+        "31020",
+        "41202"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17102565",
+      "company_name": "ANAANI LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-03-19",
+      "sic_codes": [
+        "74100",
+        "81300"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "12299097",
+      "company_name": "RESOLVE COLLEGE LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2019-11-05",
+      "sic_codes": [
+        "85600"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-11-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "10551431",
+      "company_name": "JJ SEARCH LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2017-01-06",
+      "sic_codes": [
+        "70229"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-01-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17298024",
+      "company_name": "CIRCUITOUS CONSULTING LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2026-06-24",
+      "sic_codes": [
+        "74902"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "14398646",
+      "company_name": "HALO HOMES GROUP LTD",
+      "company_status": "active",
+      "date_of_creation": "2022-10-05",
+      "sic_codes": [
+        "86101",
+        "87200",
+        "87900"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-10-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "09850042",
+      "company_name": "PAY WINK LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2015-10-30",
+      "sic_codes": [
+        "64999"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "04547024",
+      "company_name": "MEADOWS NURSING HOME LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2002-09-27",
+      "sic_codes": [
+        "86900"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16912829",
+      "company_name": "SINGHS FOOD N WINE LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2025-12-15",
+      "sic_codes": [
+        "47110"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "07688553",
+      "company_name": "S J TOKELY LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2011-06-30",
+      "sic_codes": [
+        "45200"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15845532",
+      "company_name": "PRIME PROPERTIES MANAGEMENT COMPANY LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-07-18",
+      "sic_codes": [
+        "68201",
+        "68209",
+        "68320",
+        "98000"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "05121702",
+      "company_name": "C 2  ZERO LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2004-05-07",
+      "sic_codes": [
+        "82990"
+      ],
+      "last_accounts_type": "small",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "13913083",
+      "company_name": "THE COACH HIRE PEOPLE LTD",
+      "company_status": "active",
+      "date_of_creation": "2022-02-14",
+      "sic_codes": [
+        "49390"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15854737",
+      "company_name": "GRF MOTOR ENGINEERS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2024-07-23",
+      "sic_codes": [
+        "45200"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "12050233",
+      "company_name": "TLT BLESSINGS WORLD LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2019-06-13",
+      "sic_codes": [
+        "86900"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2021-06-30",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16407649",
+      "company_name": "JERRIESTOWN SOLAR LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2025-04-25",
+      "sic_codes": [
+        "35110"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "14887596",
+      "company_name": "LIMITLESS ADVENTURES LTD",
+      "company_status": "active",
+      "date_of_creation": "2023-05-23",
+      "sic_codes": [
+        "68209",
+        "70229"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12090617",
+      "company_name": "ALDWORTH RISE FORECOURT LTD",
+      "company_status": "active",
+      "date_of_creation": "2019-07-08",
+      "sic_codes": [
+        "98000"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "16601059",
+      "company_name": "SENSATIONAL VENTURES LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2025-07-23",
+      "sic_codes": [
+        "10890"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-07-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08076030",
+      "company_name": "MILE 34 LTD",
+      "company_status": "active",
+      "date_of_creation": "2012-05-21",
+      "sic_codes": [
+        "73200"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08198450",
+      "company_name": "NEXBROOK LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2012-09-03",
+      "sic_codes": [
+        "71200"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-09-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16463792",
+      "company_name": "HELISKY LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-05-20",
+      "sic_codes": [
+        "51101"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "09047606",
+      "company_name": "RHAZCAM LTD",
+      "company_status": "active",
+      "date_of_creation": "2014-05-20",
+      "sic_codes": [
+        "70221"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17209677",
+      "company_name": "THE WARMTH AND WATER GROUP LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-05-11",
+      "sic_codes": [
+        "43220"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "14488004",
+      "company_name": "ICCD HOLDING LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2022-11-16",
+      "sic_codes": [
+        "96090"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "06287539",
+      "company_name": "P.A.I. SERVICES LTD",
+      "company_status": "active",
+      "date_of_creation": "2007-06-20",
+      "sic_codes": [
+        "95230",
+        "96090"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-10-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "13526741",
+      "company_name": "JAMES ENGINEERING LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2021-07-23",
+      "sic_codes": [
+        "64209"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-05-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "13676795",
+      "company_name": "FX ELECTRICS LTD",
+      "company_status": "active",
+      "date_of_creation": "2021-10-13",
+      "sic_codes": [
+        "43390"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2022-10-31",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16358647",
+      "company_name": "MCCAW SCHOOL OF DANCE LTD",
+      "company_status": "active",
+      "date_of_creation": "2025-04-01",
+      "sic_codes": [
+        "93290"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16131338",
+      "company_name": "KENT BEAUTY TRAINING LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-12-11",
+      "sic_codes": [
+        "85410",
+        "96020"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "10576822",
+      "company_name": "M WRIGHT UTILITIES LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2017-01-23",
+      "sic_codes": [
+        "35220"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-01-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "10234247",
+      "company_name": "KINGSBURY MEADOWS (WAKEFIELD) MANAGEMENT COMPANY LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2016-06-15",
+      "sic_codes": [
+        "98000"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "07229547",
+      "company_name": "CREATIVE PARK LONDON LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2010-04-20",
+      "sic_codes": [
+        "73200"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "17371901",
+      "company_name": "JMC STORM LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2026-07-30",
+      "sic_codes": [
+        "64209"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "03778249",
+      "company_name": "COWLEY SPECSAVERS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "1999-05-26",
+      "sic_codes": [
+        "47782"
+      ],
+      "last_accounts_type": "audit-exemption-subsidiary",
+      "last_accounts_made_up_to": "2026-02-28",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08580653",
+      "company_name": "SUMMERWAY CONSULTING LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2013-06-24",
+      "sic_codes": [
+        "70229"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "08081727",
+      "company_name": "CONDUCO SOUTHEAST LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2012-05-24",
+      "sic_codes": [
+        "77110"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-02-28",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15428733",
+      "company_name": "R&E PLUMBING AND CONSTRUCTION LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-01-20",
+      "sic_codes": [
+        "43220"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-01-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "10212938",
+      "company_name": "RAEDAS CONSULTING LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2016-06-03",
+      "sic_codes": [
+        "80300"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17091552",
+      "company_name": "AWA ELECTRICAL LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-03-14",
+      "sic_codes": [
+        "43210"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "08183548",
+      "company_name": "FROST MARLBOROUGH LTD",
+      "company_status": "active",
+      "date_of_creation": "2012-08-17",
+      "sic_codes": [
+        "99999"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2025-08-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    }
+  ]
+}

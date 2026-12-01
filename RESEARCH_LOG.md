@@ -506,3 +506,121 @@ ended before the company existed).
 
 **Next step:** Use the Companies House accounts category to separate "not found" from
 "probably not VAT-registered" (plan below, waiting for the user's go-ahead).
+
+---
+
+## 2026-12-01 — Accounts category on the 20-company sample
+
+**Goal:** Use the Companies House accounts category to separate "not found" from
+"probably not VAT-registered".
+
+**What was run:** `scripts/accounts_category.py data/sample_companies.json
+evidence/accounts_category_20.json`: one profile call per company. Rules (approved by
+the user):
+- `dormant`: last accounts type `dormant`, or SIC code 99999. Probably not VAT-registered
+  (no sales), but a dormant company can keep a registration, so not certain.
+- `too_new`: no accounts filed yet and incorporated less than 21 months ago.
+- `no_conclusion`: everything else. Micro-entities can have up to GBP 1m turnover, far
+  above the GBP 90k VAT threshold, so the category says nothing about VAT.
+
+**Raw result:** dormant 3, too_new 3, no_conclusion 14 (n = 20).
+Last accounts types: micro-entity 10, dormant 3, none filed 4, total-exemption-full 2,
+unaudited-abridged 1. Dormant: 11718103, 11488890, 08144055. Too new: 17284120,
+17054647, 17396076. 16007385 (incorporated 2024-10-09) has no accounts filed but is over
+21 months old, so it is `no_conclusion` (accounts possibly overdue).
+
+**Interpretation:**
+- 6 of 20 can be put in a "probably not registered / too early to say" bucket; for the
+  other 14 the accounts say nothing about VAT.
+- Odd case: 08144055 CheckProvide files dormant accounts but has a live product website
+  (tier 2 site in the funnel). Accounts lag reality, or the trading entity is a
+  different company. Dormant is a hint, not proof.
+- **Limitation:** we cannot validate this classification; there is no ground truth.
+  This is a breakdown of the sample, not a measured rate.
+
+**Next step:** Scale to 150 (approved by the user).
+
+---
+
+## 2026-12-01 — Scaled run: 150 random active companies (accounts + website funnel)
+
+**Goal:** Get rates with usable confidence intervals for the accounts breakdown and the
+website route (user approved scaling to 150).
+
+**What was run:**
+1. `scripts/ch_random_sample.py 150`: extend mode. Reuses the 30 Nov upper bounds from
+   `evidence/ch_sample_summary.json`, replays the 80 original draws from seed 20261130
+   without API calls (asserting each matches `evidence/ch_sample_attempts.csv`), then keeps
+   drawing. Outputs: `data/sample_companies_150.json`, `evidence/ch_sample_attempts_150.csv`,
+   `evidence/ch_sample_summary_150.json`, `evidence/ch_sample_run_150_stdout.txt`.
+2. `scripts/accounts_category.py` on the 150 (same rules as the 20-company run).
+   Output: `evidence/accounts_category_150.json` (+ `_stdout.txt`).
+3. `scripts/website_funnel.py` on the 150 (both tiers, same discovery rules and
+   politeness). Output: `evidence/website_funnel_run_150.json` (+ `website_funnel_150_stdout.txt`).
+4. `scripts/summarize_sample.py`: table with 95% Wilson intervals
+   (`evidence/summary_150.json`, `summary_150_stdout.txt`), candidates CSV
+   (`evidence/vat_candidates_to_verify_150.csv`), and a cross-tab
+   (`evidence/summary_150_crosstab.txt`).
+
+**Raw result: sampling.** Replay: 80 draws, 20 accepted, all matched; the first 20 of the
+150 are the original sample. 603 numbers tried, 150 accepted (24.9%): 150 active,
+261 dissolved, 191 HTTP 404, 1 liquidation. Mean 4.02 tries per accepted company, max 22.
+Per prefix (tried / accepted): none 535 / 140, SC 20 / 5, NI 29 / 3, OC 11 / 2, SO 8 / 0,
+NC 0 / 0.
+
+**Raw result: summary table (n = 150, 95% Wilson CI).**
+| Measure | Count | Share | 95% CI |
+|---|---|---|---|
+| Dormant (probably not VAT-registered) | 20 | 13.3% | 8.8% – 19.7% |
+| Too new (no accounts yet, < 21 months) | 36 | 24.0% | 17.9% – 31.4% |
+| No conclusion from accounts | 94 | 62.7% | 54.7% – 70.0% |
+| Any guessed domain returned HTTP 200 | 55 | 36.7% | 29.4% – 44.6% |
+| Tier 1 site (company number / name + postcode) | 7 | 4.7% | 2.3% – 9.3% |
+| Tier 2 site (name only) | 29 | 19.3% | 13.8% – 26.4% |
+| Tier 1 or 2 site | 36 | 24.0% | 17.9% – 31.4% |
+| Companies with a VAT candidate (tier 1/2) | 3 | 2.0% | 0.7% – 5.7% |
+| Companies with a checksum-valid candidate (tier 1/2) | 3 | 2.0% | 0.7% – 5.7% |
+| Verified at HMRC (found) | 0 so far | – | pending the user's gov.uk checks |
+
+Other counts: 802 domains tried; 19 companies with a responding site of unknown owner;
+0 candidates on unknown-owner sites; 0 accounts lookup errors. Last accounts types:
+micro-entity 56, none filed 39, total-exemption-full 28, dormant 19, unaudited-abridged 2,
+small 2, audit-exemption-subsidiary 2, group 1, full 1.
+
+Cross-tab, accounts category x website tier:
+| | Tier 1 | Tier 2 | None |
+|---|---|---|---|
+| Dormant | 0 | 2 | 18 |
+| Too new | 1 | 6 | 29 |
+| No conclusion | 6 | 21 | 67 |
+
+The 3 candidates (all checksum-valid, all unverified):
+- 08616595 JULIAN PINN LTD, tier 1, julianpinn.com, accounts no_conclusion.
+- 17073668 KBS SEATING LTD, tier 1, kbsseating.com, accounts too_new.
+- 12218642 NEW LEAF SHEDS LIMITED, tier 2, newleafsheds.co.uk, accounts no_conclusion. The
+  text right after the number reads "New Leaf Sheds Division is now a trading name", so
+  the number may belong to another legal entity that trades under this name. This is a
+  case to watch at the name/address match.
+
+**Interpretation:**
+- The 20-company results held up at 150: the website route reaches a company-attributed
+  site for 24% (17.9–31.4%) of active companies, and a VAT candidate for 2.0% (0.7–5.7%).
+  Even if every candidate verifies, free website discovery covers at most a few percent
+  of a random sample of active companies.
+- Losses by stage: 95 of 150 have no guessed domain responding; of the 55 with a
+  responding site, 36 can be tied to the company (7 strictly); of those 36, 3 show a VAT
+  number. The largest single loss is at discovery, but even on attributed sites only
+  3 of 36 (8%) print a VAT number on the pages we read.
+- "Too new" is not "not registered": KBS Seating has no accounts filed yet but
+  publishes a VAT number. "Dormant" mostly lines up with no web presence (18 of 20 none).
+- Accounts give a lower bound on the "probably not registered or too early" share:
+  37.3% (dormant + too new, 56 of 150). The 62.7% with no conclusion is where "not found"
+  and "not registered" cannot be told apart with free data.
+- **Limitations:** the accounts breakdown cannot be validated (no ground truth); the
+  website route only reads homepage + up to 5 linked pages, without JavaScript; domains
+  are guessed from the registered name only; candidates are unverified until the user's
+  gov.uk check.
+
+**Next step:** The user verifies the 3 candidates on gov.uk; then record matched / false
+positive / not registered against Companies House, and compute the false-positive rate
+on the verified set with a Wilson interval.

@@ -1,0 +1,3772 @@
+{
+  "run_at_utc": "2026-12-01T11:56:37.902604+00:00",
+  "user_agent": "VATDiscoveryResearchBot/0.1 (one-off research prototype; low request rate)",
+  "input": "data/sample_companies_150.json",
+  "funnel": {
+    "companies": 150,
+    "stage1_no_site_found": 95,
+    "stage1_site_found_owner_unknown": 19,
+    "stage1_tier2_likely_owner": 29,
+    "stage1_tier1_high_confidence": 7,
+    "stage2_tier1_with_vat_candidate": 2,
+    "stage2_tier1_with_checksum_valid_candidate": 2,
+    "stage2_tier2_with_vat_candidate": 1,
+    "stage2_tier2_with_checksum_valid_candidate": 1,
+    "stage3_verified_at_hmrc": "pending: manual gov.uk check by the user; all candidates unverified",
+    "unconfirmed_sites_with_vat_candidate": 0,
+    "domains_tried": 802
+  },
+  "results": [
+    {
+      "company_number": "04668891",
+      "company_name": "ORTHOSCOPICS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "orthoscopics.co.uk",
+        "orthoscopics.com",
+        "orthoscopics.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "orthoscopics.co.uk",
+          "status": 200,
+          "final_url": "https://orthoscopics.co.uk/"
+        },
+        {
+          "domain": "orthoscopics.com",
+          "status": 200,
+          "final_url": "https://orthoscopics.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "11718103",
+      "company_name": "EMOSQ LONDON LTD",
+      "tier": "none",
+      "domains_tried": [
+        "emosqlondon.co.uk",
+        "emosqlondon.com",
+        "emosqlondon.uk",
+        "emosq-london.co.uk",
+        "emosq-london.com",
+        "emosq-london.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10470794",
+      "company_name": "DAN NETWORK LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "dannetwork.co.uk",
+        "dannetwork.com",
+        "dannetwork.uk",
+        "dan-network.co.uk",
+        "dan-network.com",
+        "dan-network.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "dannetwork.com",
+          "status": 530,
+          "final_url": "https://dannetwork.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "11488890",
+      "company_name": "COLCHESTER RADIO LTD",
+      "tier": "none",
+      "domains_tried": [
+        "colchesterradio.co.uk",
+        "colchesterradio.com",
+        "colchesterradio.uk",
+        "colchester-radio.co.uk",
+        "colchester-radio.com",
+        "colchester-radio.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "colchesterradio.com",
+          "status": 200,
+          "final_url": "https://www.actualradio.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17284120",
+      "company_name": "PJP AESTHETICS LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "pjpaesthetics.co.uk",
+        "pjpaesthetics.com",
+        "pjpaesthetics.uk",
+        "pjp-aesthetics.co.uk",
+        "pjp-aesthetics.com",
+        "pjp-aesthetics.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "pjpaesthetics.co.uk",
+          "status": 200,
+          "final_url": "https://www.pjpaesthetics.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "pjpaesthetics.co.uk",
+      "likely_owner_pages": [
+        "https://www.pjpaesthetics.co.uk/",
+        "https://www.pjpaesthetics.co.uk"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15055276",
+      "company_name": "SIMABEL REALTY LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "simabelrealty.co.uk",
+        "simabelrealty.com",
+        "simabelrealty.uk",
+        "simabel-realty.co.uk",
+        "simabel-realty.com",
+        "simabel-realty.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "simabelrealty.com",
+          "status": 200,
+          "final_url": "https://simabelrealty.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "simabelrealty.com",
+      "likely_owner_pages": [
+        "https://simabelrealty.com/",
+        "https://simabelrealty.com/about/",
+        "https://simabelrealty.com/contact/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "SC440167",
+      "company_name": "ESPICE INNOVATIONS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "espiceinnovations.co.uk",
+        "espiceinnovations.com",
+        "espiceinnovations.uk",
+        "espice-innovations.co.uk",
+        "espice-innovations.com",
+        "espice-innovations.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10857816",
+      "company_name": "A SCHOLES JOINER LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "ascholesjoiner.co.uk",
+        "ascholesjoiner.com",
+        "ascholesjoiner.uk",
+        "a-scholes-joiner.co.uk",
+        "a-scholes-joiner.com",
+        "a-scholes-joiner.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "09529266",
+      "company_name": "LIMESTONEUK LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "limestoneuk.co.uk",
+        "limestoneuk.com",
+        "limestoneuk.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "limestoneuk.co.uk",
+          "status": 200,
+          "final_url": "https://limestoneuk.com/"
+        },
+        {
+          "domain": "limestoneuk.com",
+          "status": 200,
+          "final_url": "https://limestoneuk.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "limestoneuk.co.uk",
+      "likely_owner_pages": [
+        "https://limestoneuk.com/",
+        "https://limestoneuk.com/contact.html",
+        "https://limestoneuk.com/about-us.html",
+        "https://limestoneuk.com/Cookie-policy.html",
+        "https://limestoneuk.com/Terms-and-Condition.pdf"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "06801399",
+      "company_name": "LIFETIME FINANCIAL SOLUTIONS (YORKSHIRE) LTD",
+      "tier": "none",
+      "domains_tried": [
+        "lifetimefinancialsolutionsyorkshire.co.uk",
+        "lifetimefinancialsolutionsyorkshire.com",
+        "lifetimefinancialsolutionsyorkshire.uk",
+        "lifetime-financial-solutions-yorkshire.co.uk",
+        "lifetime-financial-solutions-yorkshire.com",
+        "lifetime-financial-solutions-yorkshire.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17054647",
+      "company_name": "CHEMYCARE LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "chemycare.co.uk",
+        "chemycare.com",
+        "chemycare.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "chemycare.co.uk",
+          "status": 200,
+          "final_url": "https://chemycare.co.uk/"
+        },
+        {
+          "domain": "chemycare.com",
+          "status": 200,
+          "final_url": "https://chemycare.co.uk"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "chemycare.co.uk",
+      "likely_owner_pages": [
+        "https://chemycare.co.uk/",
+        "https://chemycare.co.uk/privacy-policy",
+        "https://chemycare.co.uk/cookies-policy",
+        "https://chemycare.co.uk/terms-and-conditions"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "05020794",
+      "company_name": "BOXELLE LTD",
+      "tier": "high_confidence",
+      "domains_tried": [
+        "boxelle.co.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "boxelle.co.uk",
+          "status": 200,
+          "final_url": "https://boxelle.co.uk/"
+        }
+      ],
+      "confirmed_site": "boxelle.co.uk",
+      "pages_fetched": [
+        "https://boxelle.co.uk/",
+        "https://boxelle.co.uk/about",
+        "https://boxelle.co.uk/privacy",
+        "https://boxelle.co.uk/cookies",
+        "https://boxelle.co.uk/terms"
+      ],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "13992615",
+      "company_name": "RGD PLUMBING LTD",
+      "tier": "none",
+      "domains_tried": [
+        "rgdplumbing.co.uk",
+        "rgdplumbing.com",
+        "rgdplumbing.uk",
+        "rgd-plumbing.co.uk",
+        "rgd-plumbing.com",
+        "rgd-plumbing.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16007385",
+      "company_name": "FLM RECRUIT LTD",
+      "tier": "none",
+      "domains_tried": [
+        "flmrecruit.co.uk",
+        "flmrecruit.com",
+        "flmrecruit.uk",
+        "flm-recruit.co.uk",
+        "flm-recruit.com",
+        "flm-recruit.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08832957",
+      "company_name": "MANCHESTER PROPERTY MANAGEMENT LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "manchesterpropertymanagement.co.uk",
+        "manchesterpropertymanagement.com",
+        "manchesterpropertymanagement.uk",
+        "manchester-property-management.co.uk",
+        "manchester-property-management.com",
+        "manchester-property-management.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "manchesterpropertymanagement.co.uk",
+          "status": 200,
+          "final_url": "https://mpmuk1.com"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "manchesterpropertymanagement.co.uk",
+      "likely_owner_pages": [
+        "https://mpmuk1.com",
+        "https://mpmuk1.com/contact.html"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15488239",
+      "company_name": "BESTLEG UK LTD",
+      "tier": "none",
+      "domains_tried": [
+        "bestleguk.co.uk",
+        "bestleguk.com",
+        "bestleguk.uk",
+        "bestleg-uk.co.uk",
+        "bestleg-uk.com",
+        "bestleg-uk.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17396076",
+      "company_name": "LUCIE'S COFFEE & BAKES LTD",
+      "tier": "none",
+      "domains_tried": [
+        "luciescoffeeandbakes.co.uk",
+        "luciescoffeeandbakes.com",
+        "luciescoffeeandbakes.uk",
+        "lucies-coffee-and-bakes.co.uk",
+        "lucies-coffee-and-bakes.com",
+        "lucies-coffee-and-bakes.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "06733717",
+      "company_name": "ABUNDANCE HILL LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "abundancehill.co.uk",
+        "abundancehill.com",
+        "abundancehill.uk",
+        "abundance-hill.co.uk",
+        "abundance-hill.com",
+        "abundance-hill.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "abundancehill.co.uk",
+          "status": 200,
+          "final_url": "https://abundancehill.co.uk/"
+        },
+        {
+          "domain": "abundancehill.com",
+          "status": 200,
+          "final_url": "https://abundancehill.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "abundancehill.com",
+      "likely_owner_pages": [
+        "https://abundancehill.com/",
+        "https://abundancehill.com/contact"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12285855",
+      "company_name": "BLISSWELL LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "blisswell.co.uk",
+        "blisswell.com",
+        "blisswell.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08144055",
+      "company_name": "CHECKPROVIDE LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "checkprovide.co.uk",
+        "checkprovide.com",
+        "checkprovide.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "checkprovide.co.uk",
+          "status": 200,
+          "final_url": "https://checkprovide.co.uk/"
+        },
+        {
+          "domain": "checkprovide.com",
+          "status": 200,
+          "final_url": "https://checkprovide.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "checkprovide.com",
+      "likely_owner_pages": [
+        "https://checkprovide.com/",
+        "https://checkprovide.com/products/dbs-checks",
+        "https://checkprovide.com/products/right-to-work",
+        "https://checkprovide.com/products/country-court-of-judgement",
+        "https://checkprovide.com/about-us",
+        "https://checkprovide.com/terms"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16486964",
+      "company_name": "JVO TRANSPORT LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "jvotransport.co.uk",
+        "jvotransport.com",
+        "jvotransport.uk",
+        "jvo-transport.co.uk",
+        "jvo-transport.com",
+        "jvo-transport.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "jvotransport.co.uk",
+          "status": 200,
+          "final_url": "https://jvotransport.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "jvotransport.co.uk",
+      "likely_owner_pages": [
+        "https://jvotransport.co.uk/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16745546",
+      "company_name": "6428941 LTD",
+      "tier": "none",
+      "domains_tried": [
+        "6428941.co.uk",
+        "6428941.com",
+        "6428941.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16185747",
+      "company_name": "EVOLUTION SOLUTIONS LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "evolutionsolutions.co.uk",
+        "evolutionsolutions.com",
+        "evolutionsolutions.uk",
+        "evolution-solutions.co.uk",
+        "evolution-solutions.com",
+        "evolution-solutions.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "evolutionsolutions.co.uk",
+          "status": 200,
+          "final_url": "https://www.evolutionsolutions.co.uk/"
+        },
+        {
+          "domain": "evolutionsolutions.com",
+          "status": 200,
+          "final_url": "https://evolutionsolutions.com/"
+        },
+        {
+          "domain": "evolution-solutions.com",
+          "status": 403,
+          "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=evolution-solutions.com"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "evolutionsolutions.co.uk",
+      "likely_owner_pages": [
+        "https://www.evolutionsolutions.co.uk/",
+        "https://www.evolutionsolutions.co.uk/about-us/",
+        "https://www.evolutionsolutions.co.uk/contact/",
+        "https://www.evolutionsolutions.co.uk/terms",
+        "https://www.evolutionsolutions.co.uk/returns-policy",
+        "https://www.evolutionsolutions.co.uk/contact-us/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16426991",
+      "company_name": "T HOUSTON LTD",
+      "tier": "none",
+      "domains_tried": [
+        "thouston.co.uk",
+        "thouston.com",
+        "thouston.uk",
+        "t-houston.co.uk",
+        "t-houston.com",
+        "t-houston.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "thouston.com",
+          "status": 403,
+          "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=thouston.com"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "14067771",
+      "company_name": "PANTHER HOLDINGS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "pantherholdings.co.uk",
+        "pantherholdings.com",
+        "pantherholdings.uk",
+        "panther-holdings.co.uk",
+        "panther-holdings.com",
+        "panther-holdings.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "pantherholdings.com",
+          "status": 403,
+          "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=pantherholdings.com"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12913342",
+      "company_name": "THE LENARD PRACTICE LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "thelenardpractice.co.uk",
+        "thelenardpractice.com",
+        "thelenardpractice.uk",
+        "the-lenard-practice.co.uk",
+        "the-lenard-practice.com",
+        "the-lenard-practice.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "thelenardpractice.co.uk",
+          "status": 200,
+          "final_url": "https://www.thelenardpractice.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "thelenardpractice.co.uk",
+      "likely_owner_pages": [
+        "https://www.thelenardpractice.co.uk/",
+        "https://www.thelenardpractice.co.uk/contact"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16557263",
+      "company_name": "SEMRAE PROPERTY LTD",
+      "tier": "none",
+      "domains_tried": [
+        "semraeproperty.co.uk",
+        "semraeproperty.com",
+        "semraeproperty.uk",
+        "semrae-property.co.uk",
+        "semrae-property.com",
+        "semrae-property.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16953872",
+      "company_name": "IOZI HIVE LTD",
+      "tier": "none",
+      "domains_tried": [
+        "iozihive.co.uk",
+        "iozihive.com",
+        "iozihive.uk",
+        "iozi-hive.co.uk",
+        "iozi-hive.com",
+        "iozi-hive.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "iozihive.com",
+          "status": "robots_blocked"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10615906",
+      "company_name": "LAYSTONE CONSTRUCTION LTD",
+      "tier": "none",
+      "domains_tried": [
+        "laystoneconstruction.co.uk",
+        "laystoneconstruction.com",
+        "laystoneconstruction.uk",
+        "laystone-construction.co.uk",
+        "laystone-construction.com",
+        "laystone-construction.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "03056243",
+      "company_name": "CLIQUE PRODUCTIONS LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "cliqueproductions.co.uk",
+        "cliqueproductions.com",
+        "cliqueproductions.uk",
+        "clique-productions.co.uk",
+        "clique-productions.com",
+        "clique-productions.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "cliqueproductions.com",
+          "status": 401,
+          "final_url": "https://cliqueproductions.com/"
+        },
+        {
+          "domain": "clique-productions.co.uk",
+          "status": 200,
+          "final_url": "https://clique-productions.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "clique-productions.co.uk",
+      "likely_owner_pages": [
+        "https://clique-productions.co.uk/",
+        "https://clique-productions.co.uk/contact",
+        "https://clique-productions.co.uk/privacy-policy"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16039677",
+      "company_name": "THEGAMEWORKS LTD",
+      "tier": "none",
+      "domains_tried": [
+        "thegameworks.co.uk",
+        "thegameworks.com",
+        "thegameworks.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "thegameworks.com",
+          "status": 200,
+          "final_url": "https://thegameworks.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "11573166",
+      "company_name": "LADY SUN LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "ladysun.co.uk",
+        "ladysun.com",
+        "ladysun.uk",
+        "lady-sun.co.uk",
+        "lady-sun.com",
+        "lady-sun.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15529562",
+      "company_name": "DBM RETAIL CONSULTANCY LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "dbmretailconsultancy.co.uk",
+        "dbmretailconsultancy.com",
+        "dbmretailconsultancy.uk",
+        "dbm-retail-consultancy.co.uk",
+        "dbm-retail-consultancy.com",
+        "dbm-retail-consultancy.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10462384",
+      "company_name": "LEAMINGTON GLASS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "leamingtonglass.co.uk",
+        "leamingtonglass.com",
+        "leamingtonglass.uk",
+        "leamington-glass.co.uk",
+        "leamington-glass.com",
+        "leamington-glass.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "leamingtonglass.com",
+          "status": 200,
+          "final_url": "https://leamingtonglass.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16386825",
+      "company_name": "ATOZ PICK LTD",
+      "tier": "none",
+      "domains_tried": [
+        "atozpick.co.uk",
+        "atozpick.com",
+        "atozpick.uk",
+        "atoz-pick.co.uk",
+        "atoz-pick.com",
+        "atoz-pick.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "06434306",
+      "company_name": "DARAJA ARTS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "darajaarts.co.uk",
+        "darajaarts.com",
+        "darajaarts.uk",
+        "daraja-arts.co.uk",
+        "daraja-arts.com",
+        "daraja-arts.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10775684",
+      "company_name": "BELLATRIX SONGS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "bellatrixsongs.co.uk",
+        "bellatrixsongs.com",
+        "bellatrixsongs.uk",
+        "bellatrix-songs.co.uk",
+        "bellatrix-songs.com",
+        "bellatrix-songs.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16966019",
+      "company_name": "GA ANALYTICS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "gaanalytics.co.uk",
+        "gaanalytics.com",
+        "gaanalytics.uk",
+        "ga-analytics.co.uk",
+        "ga-analytics.com",
+        "ga-analytics.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "gaanalytics.com",
+          "status": 404,
+          "final_url": "https://gaanalytics.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16273594",
+      "company_name": "M&S (LONDON) PROPERTY LTD",
+      "tier": "none",
+      "domains_tried": [
+        "mandslondonproperty.co.uk",
+        "mandslondonproperty.com",
+        "mandslondonproperty.uk",
+        "m-and-s-london-property.co.uk",
+        "m-and-s-london-property.com",
+        "m-and-s-london-property.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "14459293",
+      "company_name": "TEMPLINE ELECTRICAL SERVICES LTD",
+      "tier": "none",
+      "domains_tried": [
+        "templineelectricalservices.co.uk",
+        "templineelectricalservices.com",
+        "templineelectricalservices.uk",
+        "templine-electrical-services.co.uk",
+        "templine-electrical-services.com",
+        "templine-electrical-services.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15751658",
+      "company_name": "KEYWISE SOLUTIONS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "keywisesolutions.co.uk",
+        "keywisesolutions.com",
+        "keywisesolutions.uk",
+        "keywise-solutions.co.uk",
+        "keywise-solutions.com",
+        "keywise-solutions.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16614583",
+      "company_name": "OUDWALEPERFUMES LTD",
+      "tier": "none",
+      "domains_tried": [
+        "oudwaleperfumes.co.uk",
+        "oudwaleperfumes.com",
+        "oudwaleperfumes.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "13114971",
+      "company_name": "PROPERTYXX LTD",
+      "tier": "none",
+      "domains_tried": [
+        "propertyxx.co.uk",
+        "propertyxx.com",
+        "propertyxx.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "propertyxx.co.uk",
+          "status": 404,
+          "final_url": "https://propertyxx.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16742543",
+      "company_name": "THE CLOSET APP LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "theclosetapp.co.uk",
+        "theclosetapp.com",
+        "theclosetapp.uk",
+        "the-closet-app.co.uk",
+        "the-closet-app.com",
+        "the-closet-app.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "theclosetapp.com",
+          "status": 200,
+          "final_url": "https://theclosetapp.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "theclosetapp.com",
+      "likely_owner_pages": [
+        "https://theclosetapp.com/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "14315609",
+      "company_name": "TC INNOVATION LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "tcinnovation.co.uk",
+        "tcinnovation.com",
+        "tcinnovation.uk",
+        "tc-innovation.co.uk",
+        "tc-innovation.com",
+        "tc-innovation.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "tcinnovation.com",
+          "status": 403,
+          "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=tcinnovation.com"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17576736",
+      "company_name": "AH CUTZ LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "ahcutz.co.uk",
+        "ahcutz.com",
+        "ahcutz.uk",
+        "ah-cutz.co.uk",
+        "ah-cutz.com",
+        "ah-cutz.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12299030",
+      "company_name": "WISTERIA GROUP LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "wisteriagroup.co.uk",
+        "wisteriagroup.com",
+        "wisteriagroup.uk",
+        "wisteria-group.co.uk",
+        "wisteria-group.com",
+        "wisteria-group.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "wisteriagroup.com",
+          "status": 200,
+          "final_url": "https://www.wisteriagroup.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "wisteriagroup.com",
+      "likely_owner_pages": [
+        "https://www.wisteriagroup.com/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16743177",
+      "company_name": "GEMINI OAR LTD",
+      "tier": "none",
+      "domains_tried": [
+        "geminioar.co.uk",
+        "geminioar.com",
+        "geminioar.uk",
+        "gemini-oar.co.uk",
+        "gemini-oar.com",
+        "gemini-oar.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "geminioar.co.uk",
+          "status": 200,
+          "final_url": "https://geminioar.co.uk/"
+        },
+        {
+          "domain": "geminioar.com",
+          "status": 200,
+          "final_url": "https://geminioar.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "11331605",
+      "company_name": "EVA INTERNATIONAL LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "evainternational.co.uk",
+        "evainternational.com",
+        "evainternational.uk",
+        "eva-international.co.uk",
+        "eva-international.com",
+        "eva-international.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "eva-international.com",
+          "status": 200,
+          "final_url": "https://eva-international.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "eva-international.com",
+      "likely_owner_pages": [
+        "https://eva-international.com/",
+        "https://eva-international.com/pages/contact.html"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16954194",
+      "company_name": "DIGNITY LABS LTD",
+      "tier": "none",
+      "domains_tried": [
+        "dignitylabs.co.uk",
+        "dignitylabs.com",
+        "dignitylabs.uk",
+        "dignity-labs.co.uk",
+        "dignity-labs.com",
+        "dignity-labs.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "11332581",
+      "company_name": "PEARTRI LTD",
+      "tier": "none",
+      "domains_tried": [
+        "peartri.co.uk",
+        "peartri.com",
+        "peartri.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "NI730510",
+      "company_name": "TASTY BITES PVT LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "tastybitespvt.co.uk",
+        "tastybitespvt.com",
+        "tastybitespvt.uk",
+        "tasty-bites-pvt.co.uk",
+        "tasty-bites-pvt.com",
+        "tasty-bites-pvt.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17605277",
+      "company_name": "PARK LINK SOLUTIONS LTD",
+      "tier": "none",
+      "domains_tried": [
+        "parklinksolutions.co.uk",
+        "parklinksolutions.com",
+        "parklinksolutions.uk",
+        "park-link-solutions.co.uk",
+        "park-link-solutions.com",
+        "park-link-solutions.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "13612447",
+      "company_name": "THE DWELLING DOCTORS HOLDINGS LTD",
+      "tier": "none",
+      "domains_tried": [
+        "thedwellingdoctorsholdings.co.uk",
+        "thedwellingdoctorsholdings.com",
+        "thedwellingdoctorsholdings.uk",
+        "the-dwelling-doctors-holdings.co.uk",
+        "the-dwelling-doctors-holdings.com",
+        "the-dwelling-doctors-holdings.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08115340",
+      "company_name": "MW SURFACING (SOUTH WEST) LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "mwsurfacingsouthwest.co.uk",
+        "mwsurfacingsouthwest.com",
+        "mwsurfacingsouthwest.uk",
+        "mw-surfacing-south-west.co.uk",
+        "mw-surfacing-south-west.com",
+        "mw-surfacing-south-west.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16220346",
+      "company_name": "SNM X LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "snmx.co.uk",
+        "snmx.com",
+        "snmx.uk",
+        "snm-x.co.uk",
+        "snm-x.com",
+        "snm-x.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "snmx.uk",
+          "status": 200,
+          "final_url": "https://www.shapenurturemove.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17087597",
+      "company_name": "NAK HNC LTD",
+      "tier": "none",
+      "domains_tried": [
+        "nakhnc.co.uk",
+        "nakhnc.com",
+        "nakhnc.uk",
+        "nak-hnc.co.uk",
+        "nak-hnc.com",
+        "nak-hnc.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "09086672",
+      "company_name": "S WILKINSON CONSULTING LTD",
+      "tier": "none",
+      "domains_tried": [
+        "swilkinsonconsulting.co.uk",
+        "swilkinsonconsulting.com",
+        "swilkinsonconsulting.uk",
+        "s-wilkinson-consulting.co.uk",
+        "s-wilkinson-consulting.com",
+        "s-wilkinson-consulting.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "06402392",
+      "company_name": "THE EZE TRADING COMPANY LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "theezetradingcompany.co.uk",
+        "theezetradingcompany.com",
+        "theezetradingcompany.uk",
+        "the-eze-trading-company.co.uk",
+        "the-eze-trading-company.com",
+        "the-eze-trading-company.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "07548647",
+      "company_name": "REBIKE CUMBRIA C.I.C.",
+      "tier": "none",
+      "domains_tried": [
+        "rebikecumbriacic.co.uk",
+        "rebikecumbriacic.com",
+        "rebikecumbriacic.uk",
+        "rebike-cumbria-cic.co.uk",
+        "rebike-cumbria-cic.com",
+        "rebike-cumbria-cic.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15824353",
+      "company_name": "MF22 LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "mf22.co.uk",
+        "mf22.com",
+        "mf22.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15553973",
+      "company_name": "JAKE DUNN LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "jakedunn.co.uk",
+        "jakedunn.com",
+        "jakedunn.uk",
+        "jake-dunn.co.uk",
+        "jake-dunn.com",
+        "jake-dunn.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "jakedunn.com",
+          "status": 200,
+          "final_url": "https://jakedunn.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15719477",
+      "company_name": "STAR BRIDGE INTERIOR LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "starbridgeinterior.co.uk",
+        "starbridgeinterior.com",
+        "starbridgeinterior.uk",
+        "star-bridge-interior.co.uk",
+        "star-bridge-interior.com",
+        "star-bridge-interior.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10125572",
+      "company_name": "VISION ERP LIMITED",
+      "tier": "high_confidence",
+      "domains_tried": [
+        "visionerp.co.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "visionerp.co.uk",
+          "status": 200,
+          "final_url": "https://visionerp.co.uk/"
+        }
+      ],
+      "confirmed_site": "visionerp.co.uk",
+      "pages_fetched": [
+        "https://visionerp.co.uk/",
+        "https://visionerp.co.uk/about-us",
+        "https://visionerp.co.uk/contact-us",
+        "https://visionerp.co.uk/privacy-policy"
+      ],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12601814",
+      "company_name": "EIGHTY4 GROUP LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "eighty4group.co.uk",
+        "eighty4group.com",
+        "eighty4group.uk",
+        "eighty4-group.co.uk",
+        "eighty4-group.com",
+        "eighty4-group.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "eighty4group.co.uk",
+          "status": "robots_blocked"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16217535",
+      "company_name": "PULSE HEATING LTD",
+      "tier": "high_confidence",
+      "domains_tried": [
+        "pulseheating.co.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "pulseheating.co.uk",
+          "status": 200,
+          "final_url": "https://www.pulseheating.co.uk/"
+        }
+      ],
+      "confirmed_site": "pulseheating.co.uk",
+      "pages_fetched": [
+        "https://www.pulseheating.co.uk/",
+        "https://www.pulseheating.co.uk/about",
+        "https://www.pulseheating.co.uk/contact",
+        "https://www.pulseheating.co.uk/cookie-policy",
+        "https://www.pulseheating.co.uk/privacy-policy",
+        "https://www.pulseheating.co.uk/terms-of-service"
+      ],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "14174212",
+      "company_name": "SVL2 LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "svl2.co.uk",
+        "svl2.com",
+        "svl2.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "svl2.com",
+          "status": 200,
+          "final_url": "https://svl2.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "svl2.com",
+      "likely_owner_pages": [
+        "https://svl2.com/",
+        "https://svl2.com/about/",
+        "https://svl2.com/contact/",
+        "https://svl2.com//contact/",
+        "https://svl2.com/incoterms-2020-freight-risk-cost-guide/",
+        "https://svl2.com//about/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "SC838662",
+      "company_name": "SHH SCOTLAND LTD",
+      "tier": "none",
+      "domains_tried": [
+        "shhscotland.co.uk",
+        "shhscotland.com",
+        "shhscotland.uk",
+        "shh-scotland.co.uk",
+        "shh-scotland.com",
+        "shh-scotland.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "OC301881",
+      "company_name": "STUART FILMS LLP",
+      "tier": "none",
+      "domains_tried": [
+        "stuartfilms.co.uk",
+        "stuartfilms.com",
+        "stuartfilms.uk",
+        "stuart-films.co.uk",
+        "stuart-films.com",
+        "stuart-films.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17099162",
+      "company_name": "WEFRQISO MART LTD",
+      "tier": "none",
+      "domains_tried": [
+        "wefrqisomart.co.uk",
+        "wefrqisomart.com",
+        "wefrqisomart.uk",
+        "wefrqiso-mart.co.uk",
+        "wefrqiso-mart.com",
+        "wefrqiso-mart.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16736521",
+      "company_name": "VECTOR APPLIED SERVICES LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "vectorappliedservices.co.uk",
+        "vectorappliedservices.com",
+        "vectorappliedservices.uk",
+        "vector-applied-services.co.uk",
+        "vector-applied-services.com",
+        "vector-applied-services.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15987168",
+      "company_name": "MACRIET LTD",
+      "tier": "none",
+      "domains_tried": [
+        "macriet.co.uk",
+        "macriet.com",
+        "macriet.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "13463081",
+      "company_name": "LACERTA SUISSE GROUP LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "lacertasuissegroup.co.uk",
+        "lacertasuissegroup.com",
+        "lacertasuissegroup.uk",
+        "lacerta-suisse-group.co.uk",
+        "lacerta-suisse-group.com",
+        "lacerta-suisse-group.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12218642",
+      "company_name": "NEW LEAF SHEDS LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "newleafsheds.co.uk",
+        "newleafsheds.com",
+        "newleafsheds.uk",
+        "new-leaf-sheds.co.uk",
+        "new-leaf-sheds.com",
+        "new-leaf-sheds.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "newleafsheds.co.uk",
+          "status": 200,
+          "final_url": "https://newleafsheds.co.uk/"
+        },
+        {
+          "domain": "newleafsheds.com",
+          "status": 200,
+          "final_url": "https://newleafsheds.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "newleafsheds.co.uk",
+      "likely_owner_pages": [
+        "https://newleafsheds.co.uk/",
+        "https://newleafsheds.co.uk/about-us/",
+        "https://newleafsheds.co.uk/contact/",
+        "https://newleafsheds.co.uk/terms-and-conditions/",
+        "https://newleafsheds.co.uk/cookie-and-privacy-policy/",
+        "https://newleafsheds.co.uk/sustainability-policy/"
+      ],
+      "likely_owner_candidates": [
+        {
+          "vrn": "316713220",
+          "kind": "standard",
+          "checksum_ok": true,
+          "context": " No. 316713220 New Leaf Sheds Division is now a trading name",
+          "domain": "newleafsheds.co.uk"
+        }
+      ],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "14900154",
+      "company_name": "CAPS (SUFFOLK) LTD",
+      "tier": "none",
+      "domains_tried": [
+        "capssuffolk.co.uk",
+        "capssuffolk.com",
+        "capssuffolk.uk",
+        "caps-suffolk.co.uk",
+        "caps-suffolk.com",
+        "caps-suffolk.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16830593",
+      "company_name": "FL COMPONENTS LTD",
+      "tier": "none",
+      "domains_tried": [
+        "flcomponents.co.uk",
+        "flcomponents.com",
+        "flcomponents.uk",
+        "fl-components.co.uk",
+        "fl-components.com",
+        "fl-components.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "flcomponents.com",
+          "status": "robots_blocked"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "02131494",
+      "company_name": "D.G. FINANCE LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "dgfinance.co.uk",
+        "dgfinance.com",
+        "dgfinance.uk",
+        "dg-finance.co.uk",
+        "dg-finance.com",
+        "dg-finance.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "dgfinance.co.uk",
+          "status": 200,
+          "final_url": "https://dgfinance.co.uk/"
+        },
+        {
+          "domain": "dgfinance.com",
+          "status": 200,
+          "final_url": "https://dgfinance.com/"
+        },
+        {
+          "domain": "dg-finance.com",
+          "status": 200,
+          "final_url": "https://www.dg-finance.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12712204",
+      "company_name": "GOODSYARD (NO 1) MANAGEMENT COMPANY LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "goodsyardno1managementcompany.co.uk",
+        "goodsyardno1managementcompany.com",
+        "goodsyardno1managementcompany.uk",
+        "goodsyard-no-1-management-company.co.uk",
+        "goodsyard-no-1-management-company.com",
+        "goodsyard-no-1-management-company.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10533109",
+      "company_name": "TROY DESIGN LTD",
+      "tier": "none",
+      "domains_tried": [
+        "troydesign.co.uk",
+        "troydesign.com",
+        "troydesign.uk",
+        "troy-design.co.uk",
+        "troy-design.com",
+        "troy-design.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "troy-design.com",
+          "status": 404,
+          "final_url": "https://troy-design-com.l.ink/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12883127",
+      "company_name": "FAT EDDIES SMOKE HOUSE LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "fateddiessmokehouse.co.uk",
+        "fateddiessmokehouse.com",
+        "fateddiessmokehouse.uk",
+        "fat-eddies-smoke-house.co.uk",
+        "fat-eddies-smoke-house.com",
+        "fat-eddies-smoke-house.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "fateddiessmokehouse.co.uk",
+          "status": 200,
+          "final_url": "https://www.fateddiessmokehouse.com/"
+        },
+        {
+          "domain": "fateddiessmokehouse.com",
+          "status": 200,
+          "final_url": "https://www.fateddiessmokehouse.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "fateddiessmokehouse.co.uk",
+      "likely_owner_pages": [
+        "https://www.fateddiessmokehouse.com/",
+        "https://www.fateddiessmokehouse.com/contact-us/",
+        "https://www.fateddiessmokehouse.com/privacy-policy/",
+        "https://www.fateddiessmokehouse.com/terms-conditions/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "07667088",
+      "company_name": "SHIPSHAPE PROPERTY LTD",
+      "tier": "none",
+      "domains_tried": [
+        "shipshapeproperty.co.uk",
+        "shipshapeproperty.com",
+        "shipshapeproperty.uk",
+        "shipshape-property.co.uk",
+        "shipshape-property.com",
+        "shipshape-property.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "11426903",
+      "company_name": "JUST 2 U LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "just2u.co.uk",
+        "just2u.com",
+        "just2u.uk",
+        "just-2-u.co.uk",
+        "just-2-u.com",
+        "just-2-u.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16167287",
+      "company_name": "EN POINTE WELLNESS LTD",
+      "tier": "none",
+      "domains_tried": [
+        "enpointewellness.co.uk",
+        "enpointewellness.com",
+        "enpointewellness.uk",
+        "en-pointe-wellness.co.uk",
+        "en-pointe-wellness.com",
+        "en-pointe-wellness.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "enpointewellness.co.uk",
+          "status": 200,
+          "final_url": "https://enpointewellness.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "SC875050",
+      "company_name": "2MATO LTD",
+      "tier": "none",
+      "domains_tried": [
+        "2mato.co.uk",
+        "2mato.com",
+        "2mato.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "2mato.com",
+          "status": 200,
+          "final_url": "https://2mato.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "14162254",
+      "company_name": "WAH WAL LTD",
+      "tier": "none",
+      "domains_tried": [
+        "wahwal.co.uk",
+        "wahwal.com",
+        "wahwal.uk",
+        "wah-wal.co.uk",
+        "wah-wal.com",
+        "wah-wal.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "NI638388",
+      "company_name": "BELFAST DOMICILIARY SPECSAVERS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "belfastdomiciliaryspecsavers.co.uk",
+        "belfastdomiciliaryspecsavers.com",
+        "belfastdomiciliaryspecsavers.uk",
+        "belfast-domiciliary-specsavers.co.uk",
+        "belfast-domiciliary-specsavers.com",
+        "belfast-domiciliary-specsavers.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08255817",
+      "company_name": "ACORN PROPERTY (SOUTH WALES) LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "acornpropertysouthwales.co.uk",
+        "acornpropertysouthwales.com",
+        "acornpropertysouthwales.uk",
+        "acorn-property-south-wales.co.uk",
+        "acorn-property-south-wales.com",
+        "acorn-property-south-wales.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17475178",
+      "company_name": "EVERSTONE LANDSCAPES LTD",
+      "tier": "none",
+      "domains_tried": [
+        "everstonelandscapes.co.uk",
+        "everstonelandscapes.com",
+        "everstonelandscapes.uk",
+        "everstone-landscapes.co.uk",
+        "everstone-landscapes.com",
+        "everstone-landscapes.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12211624",
+      "company_name": "NEW FOREST SPORTS CAR HIRE LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "newforestsportscarhire.co.uk",
+        "newforestsportscarhire.com",
+        "newforestsportscarhire.uk",
+        "new-forest-sports-car-hire.co.uk",
+        "new-forest-sports-car-hire.com",
+        "new-forest-sports-car-hire.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "newforestsportscarhire.co.uk",
+          "status": 200,
+          "final_url": "https://newforestsportscarhire.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "07225385",
+      "company_name": "BR ANAESTHETICS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "branaesthetics.co.uk",
+        "branaesthetics.com",
+        "branaesthetics.uk",
+        "br-anaesthetics.co.uk",
+        "br-anaesthetics.com",
+        "br-anaesthetics.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15978543",
+      "company_name": "APOLLO SWIM LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "apolloswim.co.uk",
+        "apolloswim.com",
+        "apolloswim.uk",
+        "apollo-swim.co.uk",
+        "apollo-swim.com",
+        "apollo-swim.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "apolloswim.com",
+          "status": 200,
+          "final_url": "https://apolloswim.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "apolloswim.com",
+      "likely_owner_pages": [
+        "https://apolloswim.com/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17588255",
+      "company_name": "ATALAY PROPERTY HOLDING LTD",
+      "tier": "none",
+      "domains_tried": [
+        "atalaypropertyholding.co.uk",
+        "atalaypropertyholding.com",
+        "atalaypropertyholding.uk",
+        "atalay-property-holding.co.uk",
+        "atalay-property-holding.com",
+        "atalay-property-holding.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16371487",
+      "company_name": "LBR CARPENTRY & CONSTRUCTION LTD",
+      "tier": "none",
+      "domains_tried": [
+        "lbrcarpentryandconstruction.co.uk",
+        "lbrcarpentryandconstruction.com",
+        "lbrcarpentryandconstruction.uk",
+        "lbr-carpentry-and-construction.co.uk",
+        "lbr-carpentry-and-construction.com",
+        "lbr-carpentry-and-construction.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "SC755161",
+      "company_name": "TEDPEN LTD",
+      "tier": "none",
+      "domains_tried": [
+        "tedpen.co.uk",
+        "tedpen.com",
+        "tedpen.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "tedpen.com",
+          "status": 200,
+          "final_url": "https://tedpen.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17073668",
+      "company_name": "KBS SEATING LTD",
+      "tier": "high_confidence",
+      "domains_tried": [
+        "kbsseating.co.uk",
+        "kbsseating.com"
+      ],
+      "sites_responding": [
+        {
+          "domain": "kbsseating.com",
+          "status": 200,
+          "final_url": "https://kbsseating.com/"
+        }
+      ],
+      "confirmed_site": "kbsseating.com",
+      "pages_fetched": [
+        "https://kbsseating.com/",
+        "https://kbsseating.com/terms-and-conditions/",
+        "https://kbsseating.com/privacy-policy/"
+      ],
+      "vat_candidates": [
+        {
+          "vrn": "517571091",
+          "kind": "standard",
+          "checksum_ok": true,
+          "context": " number: 517571091 \u00a9 2026 KBS Seating GDPR Cookie Banner We "
+        }
+      ],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17084204",
+      "company_name": "VANTAGE LANDSCAPING LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "vantagelandscaping.co.uk",
+        "vantagelandscaping.com",
+        "vantagelandscaping.uk",
+        "vantage-landscaping.co.uk",
+        "vantage-landscaping.com",
+        "vantage-landscaping.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "vantagelandscaping.co.uk",
+          "status": 200,
+          "final_url": "https://vantagelandscaping.co.uk/"
+        },
+        {
+          "domain": "vantagelandscaping.com",
+          "status": 200,
+          "final_url": "https://vantagelandscaping.com/"
+        },
+        {
+          "domain": "vantage-landscaping.com",
+          "status": 200,
+          "final_url": "https://vantage-landscaping.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "vantagelandscaping.co.uk",
+      "likely_owner_pages": [
+        "https://vantagelandscaping.co.uk/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "SC761377",
+      "company_name": "STEWART MORTGAGE & PROTECTION SOLUTIONS LTD",
+      "tier": "none",
+      "domains_tried": [
+        "stewartmortgageandprotectionsolutions.co.uk",
+        "stewartmortgageandprotectionsolutions.com",
+        "stewartmortgageandprotectionsolutions.uk",
+        "stewart-mortgage-and-protection-solutions.co.uk",
+        "stewart-mortgage-and-protection-solutions.com",
+        "stewart-mortgage-and-protection-solutions.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15541961",
+      "company_name": "COMMPOUND LTD",
+      "tier": "none",
+      "domains_tried": [
+        "commpound.co.uk",
+        "commpound.com",
+        "commpound.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12045663",
+      "company_name": "TRIGGER GROUP LTD",
+      "tier": "none",
+      "domains_tried": [
+        "triggergroup.co.uk",
+        "triggergroup.com",
+        "triggergroup.uk",
+        "trigger-group.co.uk",
+        "trigger-group.com",
+        "trigger-group.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "triggergroup.com",
+          "status": 200,
+          "final_url": "http://www.8csoft.com/3850"
+        },
+        {
+          "domain": "trigger-group.com",
+          "status": 200,
+          "final_url": "https://trigger-group.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "13999269",
+      "company_name": "HUSHOOM LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "hushoom.co.uk",
+        "hushoom.com",
+        "hushoom.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "hushoom.com",
+          "status": 200,
+          "final_url": "https://www.hushoom.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "hushoom.com",
+      "likely_owner_pages": [
+        "https://www.hushoom.com/",
+        "https://www.hushoom.com/about",
+        "https://www.hushoom.com/contact"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "NI022358",
+      "company_name": "UCM US HOLDINGS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "ucmusholdings.co.uk",
+        "ucmusholdings.com",
+        "ucmusholdings.uk",
+        "ucm-us-holdings.co.uk",
+        "ucm-us-holdings.com",
+        "ucm-us-holdings.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "OC393418",
+      "company_name": "CAMPUS LIVING VILLAGES (RCM 1) UK LLP",
+      "tier": "none",
+      "domains_tried": [
+        "campuslivingvillagesrcm1uk.co.uk",
+        "campuslivingvillagesrcm1uk.com",
+        "campuslivingvillagesrcm1uk.uk",
+        "campus-living-villages-rcm-1-uk.co.uk",
+        "campus-living-villages-rcm-1-uk.com",
+        "campus-living-villages-rcm-1-uk.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17235275",
+      "company_name": "MOVEKIND CIC",
+      "tier": "none",
+      "domains_tried": [
+        "movekindcic.co.uk",
+        "movekindcic.com",
+        "movekindcic.uk",
+        "movekind-cic.co.uk",
+        "movekind-cic.com",
+        "movekind-cic.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16009693",
+      "company_name": "RAC ELECTRICAL HORNSEA LTD",
+      "tier": "none",
+      "domains_tried": [
+        "racelectricalhornsea.co.uk",
+        "racelectricalhornsea.com",
+        "racelectricalhornsea.uk",
+        "rac-electrical-hornsea.co.uk",
+        "rac-electrical-hornsea.com",
+        "rac-electrical-hornsea.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12380355",
+      "company_name": "RETAIL & MEDIA LTD",
+      "tier": "none",
+      "domains_tried": [
+        "retailandmedia.co.uk",
+        "retailandmedia.com",
+        "retailandmedia.uk",
+        "retail-and-media.co.uk",
+        "retail-and-media.com",
+        "retail-and-media.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "retailandmedia.com",
+          "status": 403,
+          "final_url": "https://retailandmedia.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08466261",
+      "company_name": "LIM ERP LTD",
+      "tier": "none",
+      "domains_tried": [
+        "limerp.co.uk",
+        "limerp.com",
+        "limerp.uk",
+        "lim-erp.co.uk",
+        "lim-erp.com",
+        "lim-erp.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "limerp.com",
+          "status": 200,
+          "final_url": "https://limerp.com/"
+        },
+        {
+          "domain": "lim-erp.com",
+          "status": 200,
+          "final_url": "https://lim-erp.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "09519644",
+      "company_name": "EFFECTIVE IT LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "effectiveit.co.uk",
+        "effectiveit.com",
+        "effectiveit.uk",
+        "effective-it.co.uk",
+        "effective-it.com",
+        "effective-it.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "effectiveit.co.uk",
+          "status": 200,
+          "final_url": "https://effectiveit.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08616595",
+      "company_name": "JULIAN PINN LTD",
+      "tier": "high_confidence",
+      "domains_tried": [
+        "julianpinn.co.uk",
+        "julianpinn.com"
+      ],
+      "sites_responding": [
+        {
+          "domain": "julianpinn.com",
+          "status": 200,
+          "final_url": "https://www.julianpinn.com/"
+        }
+      ],
+      "confirmed_site": "julianpinn.com",
+      "pages_fetched": [
+        "https://www.julianpinn.com/",
+        "https://www.julianpinn.com/about",
+        "https://www.julianpinn.com/contact"
+      ],
+      "vat_candidates": [
+        {
+          "vrn": "167267481",
+          "kind": "standard",
+          "checksum_ok": true,
+          "context": " No. GB167 2674 81 Your details were sent successfully! Send"
+        }
+      ],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16573832",
+      "company_name": "ZAYNETSS LTD",
+      "tier": "none",
+      "domains_tried": [
+        "zaynetss.co.uk",
+        "zaynetss.com",
+        "zaynetss.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08879889",
+      "company_name": "ARKS DESIGNERS LIMITED",
+      "tier": "high_confidence",
+      "domains_tried": [
+        "arksdesigners.co.uk",
+        "arksdesigners.com"
+      ],
+      "sites_responding": [
+        {
+          "domain": "arksdesigners.com",
+          "status": 200,
+          "final_url": "https://www.arksdesigners.com/"
+        }
+      ],
+      "confirmed_site": "arksdesigners.com",
+      "pages_fetched": [
+        "https://www.arksdesigners.com/",
+        "https://www.arksdesigners.com/about-us/",
+        "https://www.arksdesigners.com/contact-us/"
+      ],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17102565",
+      "company_name": "ANAANI LTD",
+      "tier": "none",
+      "domains_tried": [
+        "anaani.co.uk",
+        "anaani.com",
+        "anaani.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "anaani.co.uk",
+          "status": 200,
+          "final_url": "https://anaani.co.uk/"
+        },
+        {
+          "domain": "anaani.com",
+          "status": 200,
+          "final_url": "https://anaani.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12299097",
+      "company_name": "RESOLVE COLLEGE LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "resolvecollege.co.uk",
+        "resolvecollege.com",
+        "resolvecollege.uk",
+        "resolve-college.co.uk",
+        "resolve-college.com",
+        "resolve-college.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "resolvecollege.co.uk",
+          "status": 403,
+          "final_url": "https://www.resolve-apprenticeship.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10551431",
+      "company_name": "JJ SEARCH LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "jjsearch.co.uk",
+        "jjsearch.com",
+        "jjsearch.uk",
+        "jj-search.co.uk",
+        "jj-search.com",
+        "jj-search.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "jjsearch.co.uk",
+          "status": 200,
+          "final_url": "https://www.jjsearch.co.uk/"
+        },
+        {
+          "domain": "jjsearch.com",
+          "status": 403,
+          "final_url": "https://forsale.godaddy.com/forsale/jjsearch.com?utm_source=tdfs&utm_medium=sn_affiliate_click&utm_campaign=tdfs_godaddy_dls&traffic_type=tdfs&traffic_id=godaddy_dls"
+        },
+        {
+          "domain": "jj-search.com",
+          "status": 200,
+          "final_url": "https://jonathanjamessearch.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "jjsearch.co.uk",
+      "likely_owner_pages": [
+        "https://www.jjsearch.co.uk/",
+        "https://www.jjsearch.co.uk/privacy-policy/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17298024",
+      "company_name": "CIRCUITOUS CONSULTING LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "circuitousconsulting.co.uk",
+        "circuitousconsulting.com",
+        "circuitousconsulting.uk",
+        "circuitous-consulting.co.uk",
+        "circuitous-consulting.com",
+        "circuitous-consulting.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "14398646",
+      "company_name": "HALO HOMES GROUP LTD",
+      "tier": "none",
+      "domains_tried": [
+        "halohomesgroup.co.uk",
+        "halohomesgroup.com",
+        "halohomesgroup.uk",
+        "halo-homes-group.co.uk",
+        "halo-homes-group.com",
+        "halo-homes-group.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "halohomesgroup.co.uk",
+          "status": 404,
+          "final_url": "https://halohomesgroup.co.uk/"
+        },
+        {
+          "domain": "halohomesgroup.com",
+          "status": 403,
+          "final_url": "https://halohomesgroup.kw.com"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "09850042",
+      "company_name": "PAY WINK LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "paywink.co.uk",
+        "paywink.com",
+        "paywink.uk",
+        "pay-wink.co.uk",
+        "pay-wink.com",
+        "pay-wink.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "paywink.com",
+          "status": 200,
+          "final_url": "https://paywink.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "paywink.com",
+      "likely_owner_pages": [
+        "https://paywink.com/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "04547024",
+      "company_name": "MEADOWS NURSING HOME LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "meadowsnursinghome.co.uk",
+        "meadowsnursinghome.com",
+        "meadowsnursinghome.uk",
+        "meadows-nursing-home.co.uk",
+        "meadows-nursing-home.com",
+        "meadows-nursing-home.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16912829",
+      "company_name": "SINGHS FOOD N WINE LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "singhsfoodnwine.co.uk",
+        "singhsfoodnwine.com",
+        "singhsfoodnwine.uk",
+        "singhs-food-n-wine.co.uk",
+        "singhs-food-n-wine.com",
+        "singhs-food-n-wine.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "07688553",
+      "company_name": "S J TOKELY LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "sjtokely.co.uk",
+        "sjtokely.com",
+        "sjtokely.uk",
+        "s-j-tokely.co.uk",
+        "s-j-tokely.com",
+        "s-j-tokely.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15845532",
+      "company_name": "PRIME PROPERTIES MANAGEMENT COMPANY LTD",
+      "tier": "none",
+      "domains_tried": [
+        "primepropertiesmanagementcompany.co.uk",
+        "primepropertiesmanagementcompany.com",
+        "primepropertiesmanagementcompany.uk",
+        "prime-properties-management-company.co.uk",
+        "prime-properties-management-company.com",
+        "prime-properties-management-company.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "05121702",
+      "company_name": "C 2  ZERO LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "c2zero.co.uk",
+        "c2zero.com",
+        "c2zero.uk",
+        "c-2-zero.co.uk",
+        "c-2-zero.com",
+        "c-2-zero.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "c2zero.com",
+          "status": 200,
+          "final_url": "https://c2zero.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "13913083",
+      "company_name": "THE COACH HIRE PEOPLE LTD",
+      "tier": "high_confidence",
+      "domains_tried": [
+        "thecoachhirepeople.co.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "thecoachhirepeople.co.uk",
+          "status": 200,
+          "final_url": "https://www.thecoachhirepeople.co.uk/"
+        }
+      ],
+      "confirmed_site": "thecoachhirepeople.co.uk",
+      "pages_fetched": [
+        "https://www.thecoachhirepeople.co.uk/",
+        "https://www.thecoachhirepeople.co.uk/contact/"
+      ],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15854737",
+      "company_name": "GRF MOTOR ENGINEERS LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "grfmotorengineers.co.uk",
+        "grfmotorengineers.com",
+        "grfmotorengineers.uk",
+        "grf-motor-engineers.co.uk",
+        "grf-motor-engineers.com",
+        "grf-motor-engineers.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "grfmotorengineers.co.uk",
+          "status": 200,
+          "final_url": "https://www.grfmotorengineers.co.uk"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "grfmotorengineers.co.uk",
+      "likely_owner_pages": [
+        "https://www.grfmotorengineers.co.uk",
+        "https://www.grfmotorengineers.co.uk/about/",
+        "https://www.grfmotorengineers.co.uk/contact/",
+        "https://www.grfmotorengineers.co.uk/legal-notice/",
+        "https://www.grfmotorengineers.co.uk/privacy-policy/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12050233",
+      "company_name": "TLT BLESSINGS WORLD LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "tltblessingsworld.co.uk",
+        "tltblessingsworld.com",
+        "tltblessingsworld.uk",
+        "tlt-blessings-world.co.uk",
+        "tlt-blessings-world.com",
+        "tlt-blessings-world.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16407649",
+      "company_name": "JERRIESTOWN SOLAR LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "jerriestownsolar.co.uk",
+        "jerriestownsolar.com",
+        "jerriestownsolar.uk",
+        "jerriestown-solar.co.uk",
+        "jerriestown-solar.com",
+        "jerriestown-solar.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "14887596",
+      "company_name": "LIMITLESS ADVENTURES LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "limitlessadventures.co.uk",
+        "limitlessadventures.com",
+        "limitlessadventures.uk",
+        "limitless-adventures.co.uk",
+        "limitless-adventures.com",
+        "limitless-adventures.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "limitlessadventures.com",
+          "status": 200,
+          "final_url": "https://limitlessadventures.com/"
+        },
+        {
+          "domain": "limitlessadventures.uk",
+          "status": 200,
+          "final_url": "https://limitlessadventures.uk/"
+        },
+        {
+          "domain": "limitless-adventures.com",
+          "status": 200,
+          "final_url": "https://limitless-adventures.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "limitless-adventures.com",
+      "likely_owner_pages": [
+        "https://limitless-adventures.com/",
+        "https://limitless-adventures.com/about.php"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "12090617",
+      "company_name": "ALDWORTH RISE FORECOURT LTD",
+      "tier": "none",
+      "domains_tried": [
+        "aldworthriseforecourt.co.uk",
+        "aldworthriseforecourt.com",
+        "aldworthriseforecourt.uk",
+        "aldworth-rise-forecourt.co.uk",
+        "aldworth-rise-forecourt.com",
+        "aldworth-rise-forecourt.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16601059",
+      "company_name": "SENSATIONAL VENTURES LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "sensationalventures.co.uk",
+        "sensationalventures.com",
+        "sensationalventures.uk",
+        "sensational-ventures.co.uk",
+        "sensational-ventures.com",
+        "sensational-ventures.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "sensationalventures.com",
+          "status": 200,
+          "final_url": "https://sensationalventures.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08076030",
+      "company_name": "MILE 34 LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "mile34.co.uk",
+        "mile34.com",
+        "mile34.uk",
+        "mile-34.co.uk",
+        "mile-34.com",
+        "mile-34.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "mile34.com",
+          "status": 200,
+          "final_url": "https://mile34.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "mile34.com",
+      "likely_owner_pages": [
+        "https://mile34.com/",
+        "https://mile34.com/About.html"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08198450",
+      "company_name": "NEXBROOK LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "nexbrook.co.uk",
+        "nexbrook.com",
+        "nexbrook.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16463792",
+      "company_name": "HELISKY LTD",
+      "tier": "none",
+      "domains_tried": [
+        "helisky.co.uk",
+        "helisky.com",
+        "helisky.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "helisky.com",
+          "status": 200,
+          "final_url": "https://navcheck.de/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "09047606",
+      "company_name": "RHAZCAM LTD",
+      "tier": "none",
+      "domains_tried": [
+        "rhazcam.co.uk",
+        "rhazcam.com",
+        "rhazcam.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17209677",
+      "company_name": "THE WARMTH AND WATER GROUP LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "thewarmthandwatergroup.co.uk",
+        "thewarmthandwatergroup.com",
+        "thewarmthandwatergroup.uk",
+        "the-warmth-and-water-group.co.uk",
+        "the-warmth-and-water-group.com",
+        "the-warmth-and-water-group.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "thewarmthandwatergroup.co.uk",
+          "status": 200,
+          "final_url": "https://thewarmthandwatergroup.co.uk/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "thewarmthandwatergroup.co.uk",
+      "likely_owner_pages": [
+        "https://thewarmthandwatergroup.co.uk/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "14488004",
+      "company_name": "ICCD HOLDING LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "iccdholding.co.uk",
+        "iccdholding.com",
+        "iccdholding.uk",
+        "iccd-holding.co.uk",
+        "iccd-holding.com",
+        "iccd-holding.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "iccdholding.com",
+          "status": 200,
+          "final_url": "https://iccdholding.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "iccdholding.com",
+      "likely_owner_pages": [
+        "https://iccdholding.com/",
+        "https://iccdholding.com/about-us/",
+        "https://iccdholding.com/contact-us/"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "06287539",
+      "company_name": "P.A.I. SERVICES LTD",
+      "tier": "none",
+      "domains_tried": [
+        "paiservices.co.uk",
+        "paiservices.com",
+        "paiservices.uk",
+        "pai-services.co.uk",
+        "pai-services.com",
+        "pai-services.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "13526741",
+      "company_name": "JAMES ENGINEERING LIMITED",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "jamesengineering.co.uk",
+        "jamesengineering.com",
+        "jamesengineering.uk",
+        "james-engineering.co.uk",
+        "james-engineering.com",
+        "james-engineering.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "jamesengineering.co.uk",
+          "status": 200,
+          "final_url": "https://www.jamesengineering.co.uk/"
+        },
+        {
+          "domain": "jamesengineering.com",
+          "status": 403,
+          "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=jamesengineering.com"
+        },
+        {
+          "domain": "james-engineering.com",
+          "status": 200,
+          "final_url": "https://www.james-engineering.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "jamesengineering.co.uk",
+      "likely_owner_pages": [
+        "https://www.jamesengineering.co.uk/",
+        "https://www.jamesengineering.co.uk/about",
+        "https://www.jamesengineering.co.uk/about/about-us",
+        "https://www.jamesengineering.co.uk/about/accreditations",
+        "https://www.jamesengineering.co.uk/about/company-history",
+        "https://www.jamesengineering.co.uk/about/meet-the-team"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "13676795",
+      "company_name": "FX ELECTRICS LTD",
+      "tier": "none",
+      "domains_tried": [
+        "fxelectrics.co.uk",
+        "fxelectrics.com",
+        "fxelectrics.uk",
+        "fx-electrics.co.uk",
+        "fx-electrics.com",
+        "fx-electrics.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16358647",
+      "company_name": "MCCAW SCHOOL OF DANCE LTD",
+      "tier": "none",
+      "domains_tried": [
+        "mccawschoolofdance.co.uk",
+        "mccawschoolofdance.com",
+        "mccawschoolofdance.uk",
+        "mccaw-school-of-dance.co.uk",
+        "mccaw-school-of-dance.com",
+        "mccaw-school-of-dance.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "16131338",
+      "company_name": "KENT BEAUTY TRAINING LTD",
+      "tier": "likely_owner",
+      "domains_tried": [
+        "kentbeautytraining.co.uk",
+        "kentbeautytraining.com",
+        "kentbeautytraining.uk",
+        "kent-beauty-training.co.uk",
+        "kent-beauty-training.com",
+        "kent-beauty-training.uk"
+      ],
+      "sites_responding": [
+        {
+          "domain": "kentbeautytraining.com",
+          "status": 200,
+          "final_url": "https://www.kentbeautytraining.com/"
+        }
+      ],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": "kentbeautytraining.com",
+      "likely_owner_pages": [
+        "https://www.kentbeautytraining.com/",
+        "https://www.kentbeautytraining.com/about"
+      ],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10576822",
+      "company_name": "M WRIGHT UTILITIES LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "mwrightutilities.co.uk",
+        "mwrightutilities.com",
+        "mwrightutilities.uk",
+        "m-wright-utilities.co.uk",
+        "m-wright-utilities.com",
+        "m-wright-utilities.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10234247",
+      "company_name": "KINGSBURY MEADOWS (WAKEFIELD) MANAGEMENT COMPANY LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "kingsburymeadowswakefieldmanagementcompany.co.uk",
+        "kingsburymeadowswakefieldmanagementcompany.com",
+        "kingsburymeadowswakefieldmanagementcompany.uk",
+        "kingsbury-meadows-wakefield-management-company.co.uk",
+        "kingsbury-meadows-wakefield-management-company.com",
+        "kingsbury-meadows-wakefield-management-company.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "07229547",
+      "company_name": "CREATIVE PARK LONDON LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "creativeparklondon.co.uk",
+        "creativeparklondon.com",
+        "creativeparklondon.uk",
+        "creative-park-london.co.uk",
+        "creative-park-london.com",
+        "creative-park-london.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17371901",
+      "company_name": "JMC STORM LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "jmcstorm.co.uk",
+        "jmcstorm.com",
+        "jmcstorm.uk",
+        "jmc-storm.co.uk",
+        "jmc-storm.com",
+        "jmc-storm.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "03778249",
+      "company_name": "COWLEY SPECSAVERS LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "cowleyspecsavers.co.uk",
+        "cowleyspecsavers.com",
+        "cowleyspecsavers.uk",
+        "cowley-specsavers.co.uk",
+        "cowley-specsavers.com",
+        "cowley-specsavers.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08580653",
+      "company_name": "SUMMERWAY CONSULTING LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "summerwayconsulting.co.uk",
+        "summerwayconsulting.com",
+        "summerwayconsulting.uk",
+        "summerway-consulting.co.uk",
+        "summerway-consulting.com",
+        "summerway-consulting.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08081727",
+      "company_name": "CONDUCO SOUTHEAST LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "conducosoutheast.co.uk",
+        "conducosoutheast.com",
+        "conducosoutheast.uk",
+        "conduco-southeast.co.uk",
+        "conduco-southeast.com",
+        "conduco-southeast.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "15428733",
+      "company_name": "R&E PLUMBING AND CONSTRUCTION LTD",
+      "tier": "none",
+      "domains_tried": [
+        "randeplumbingandconstruction.co.uk",
+        "randeplumbingandconstruction.com",
+        "randeplumbingandconstruction.uk",
+        "r-and-e-plumbing-and-construction.co.uk",
+        "r-and-e-plumbing-and-construction.com",
+        "r-and-e-plumbing-and-construction.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "10212938",
+      "company_name": "RAEDAS CONSULTING LIMITED",
+      "tier": "none",
+      "domains_tried": [
+        "raedasconsulting.co.uk",
+        "raedasconsulting.com",
+        "raedasconsulting.uk",
+        "raedas-consulting.co.uk",
+        "raedas-consulting.com",
+        "raedas-consulting.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "17091552",
+      "company_name": "AWA ELECTRICAL LTD",
+      "tier": "none",
+      "domains_tried": [
+        "awaelectrical.co.uk",
+        "awaelectrical.com",
+        "awaelectrical.uk",
+        "awa-electrical.co.uk",
+        "awa-electrical.com",
+        "awa-electrical.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    },
+    {
+      "company_number": "08183548",
+      "company_name": "FROST MARLBOROUGH LTD",
+      "tier": "none",
+      "domains_tried": [
+        "frostmarlborough.co.uk",
+        "frostmarlborough.com",
+        "frostmarlborough.uk",
+        "frost-marlborough.co.uk",
+        "frost-marlborough.com",
+        "frost-marlborough.uk"
+      ],
+      "sites_responding": [],
+      "confirmed_site": null,
+      "pages_fetched": [],
+      "vat_candidates": [],
+      "likely_owner_site": null,
+      "likely_owner_pages": [],
+      "likely_owner_candidates": [],
+      "candidates_on_unconfirmed_sites": []
+    }
+  ]
+}

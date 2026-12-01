@@ -1,0 +1,320 @@
+04668891 ORTHOSCOPICS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['orthoscopics.co.uk', 'orthoscopics.com'] | VAT candidates: [] []
+11718103 EMOSQ LONDON LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+10470794 DAN NETWORK LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['dannetwork.com'] | VAT candidates: [] []
+11488890 COLCHESTER RADIO LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['colchesterradio.com'] | VAT candidates: [] []
+17284120 PJP AESTHETICS LTD
+   tier: likely_owner | confirmed: None | likely owner: pjpaesthetics.co.uk | responding: ['pjpaesthetics.co.uk'] | VAT candidates: [] []
+15055276 SIMABEL REALTY LIMITED
+   tier: likely_owner | confirmed: None | likely owner: simabelrealty.com | responding: ['simabelrealty.com'] | VAT candidates: [] []
+SC440167 ESPICE INNOVATIONS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+10857816 A SCHOLES JOINER LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+09529266 LIMESTONEUK LIMITED
+   tier: likely_owner | confirmed: None | likely owner: limestoneuk.co.uk | responding: ['limestoneuk.co.uk', 'limestoneuk.com'] | VAT candidates: [] []
+06801399 LIFETIME FINANCIAL SOLUTIONS (YORKSHIRE) LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+17054647 CHEMYCARE LIMITED
+   tier: likely_owner | confirmed: None | likely owner: chemycare.co.uk | responding: ['chemycare.co.uk', 'chemycare.com'] | VAT candidates: [] []
+05020794 BOXELLE LTD
+   tier: high_confidence | confirmed: boxelle.co.uk | likely owner: None | responding: ['boxelle.co.uk'] | VAT candidates: [] []
+13992615 RGD PLUMBING LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16007385 FLM RECRUIT LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+08832957 MANCHESTER PROPERTY MANAGEMENT LIMITED
+   tier: likely_owner | confirmed: None | likely owner: manchesterpropertymanagement.co.uk | responding: ['manchesterpropertymanagement.co.uk'] | VAT candidates: [] []
+15488239 BESTLEG UK LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+17396076 LUCIE'S COFFEE & BAKES LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+06733717 ABUNDANCE HILL LTD
+   tier: likely_owner | confirmed: None | likely owner: abundancehill.com | responding: ['abundancehill.co.uk', 'abundancehill.com'] | VAT candidates: [] []
+12285855 BLISSWELL LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+08144055 CHECKPROVIDE LIMITED
+   tier: likely_owner | confirmed: None | likely owner: checkprovide.com | responding: ['checkprovide.co.uk', 'checkprovide.com'] | VAT candidates: [] []
+16486964 JVO TRANSPORT LTD
+   tier: likely_owner | confirmed: None | likely owner: jvotransport.co.uk | responding: ['jvotransport.co.uk'] | VAT candidates: [] []
+16745546 6428941 LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16185747 EVOLUTION SOLUTIONS LTD
+   tier: likely_owner | confirmed: None | likely owner: evolutionsolutions.co.uk | responding: ['evolutionsolutions.co.uk', 'evolutionsolutions.com', 'evolution-solutions.com'] | VAT candidates: [] []
+16426991 T HOUSTON LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['thouston.com'] | VAT candidates: [] []
+14067771 PANTHER HOLDINGS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['pantherholdings.com'] | VAT candidates: [] []
+12913342 THE LENARD PRACTICE LTD
+   tier: likely_owner | confirmed: None | likely owner: thelenardpractice.co.uk | responding: ['thelenardpractice.co.uk'] | VAT candidates: [] []
+16557263 SEMRAE PROPERTY LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16953872 IOZI HIVE LTD
+    blocked by robots.txt: https://iozihive.com/
+   tier: none | confirmed: None | likely owner: None | responding: ['iozihive.com'] | VAT candidates: [] []
+10615906 LAYSTONE CONSTRUCTION LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+03056243 CLIQUE PRODUCTIONS LIMITED
+   tier: likely_owner | confirmed: None | likely owner: clique-productions.co.uk | responding: ['cliqueproductions.com', 'clique-productions.co.uk'] | VAT candidates: [] []
+16039677 THEGAMEWORKS LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['thegameworks.com'] | VAT candidates: [] []
+11573166 LADY SUN LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+15529562 DBM RETAIL CONSULTANCY LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+10462384 LEAMINGTON GLASS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['leamingtonglass.com'] | VAT candidates: [] []
+16386825 ATOZ PICK LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+06434306 DARAJA ARTS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+10775684 BELLATRIX SONGS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16966019 GA ANALYTICS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['gaanalytics.com'] | VAT candidates: [] []
+16273594 M&S (LONDON) PROPERTY LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+14459293 TEMPLINE ELECTRICAL SERVICES LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+15751658 KEYWISE SOLUTIONS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16614583 OUDWALEPERFUMES LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+13114971 PROPERTYXX LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['propertyxx.co.uk'] | VAT candidates: [] []
+16742543 THE CLOSET APP LTD
+   tier: likely_owner | confirmed: None | likely owner: theclosetapp.com | responding: ['theclosetapp.com'] | VAT candidates: [] []
+14315609 TC INNOVATION LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['tcinnovation.com'] | VAT candidates: [] []
+17576736 AH CUTZ LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+12299030 WISTERIA GROUP LIMITED
+   tier: likely_owner | confirmed: None | likely owner: wisteriagroup.com | responding: ['wisteriagroup.com'] | VAT candidates: [] []
+16743177 GEMINI OAR LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['geminioar.co.uk', 'geminioar.com'] | VAT candidates: [] []
+11331605 EVA INTERNATIONAL LTD
+   tier: likely_owner | confirmed: None | likely owner: eva-international.com | responding: ['eva-international.com'] | VAT candidates: [] []
+16954194 DIGNITY LABS LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+11332581 PEARTRI LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+NI730510 TASTY BITES PVT LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+17605277 PARK LINK SOLUTIONS LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+13612447 THE DWELLING DOCTORS HOLDINGS LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+08115340 MW SURFACING (SOUTH WEST) LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16220346 SNM X LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['snmx.uk'] | VAT candidates: [] []
+17087597 NAK HNC LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+09086672 S WILKINSON CONSULTING LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+06402392 THE EZE TRADING COMPANY LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+07548647 REBIKE CUMBRIA C.I.C.
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+15824353 MF22 LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+15553973 JAKE DUNN LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['jakedunn.com'] | VAT candidates: [] []
+15719477 STAR BRIDGE INTERIOR LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+10125572 VISION ERP LIMITED
+   tier: high_confidence | confirmed: visionerp.co.uk | likely owner: None | responding: ['visionerp.co.uk'] | VAT candidates: [] []
+12601814 EIGHTY4 GROUP LIMITED
+    blocked by robots.txt: https://eighty4group.co.uk/
+   tier: none | confirmed: None | likely owner: None | responding: ['eighty4group.co.uk'] | VAT candidates: [] []
+16217535 PULSE HEATING LTD
+   tier: high_confidence | confirmed: pulseheating.co.uk | likely owner: None | responding: ['pulseheating.co.uk'] | VAT candidates: [] []
+14174212 SVL2 LTD
+   tier: likely_owner | confirmed: None | likely owner: svl2.com | responding: ['svl2.com'] | VAT candidates: [] []
+SC838662 SHH SCOTLAND LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+OC301881 STUART FILMS LLP
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+17099162 WEFRQISO MART LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16736521 VECTOR APPLIED SERVICES LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+15987168 MACRIET LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+13463081 LACERTA SUISSE GROUP LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+12218642 NEW LEAF SHEDS LIMITED
+   tier: likely_owner | confirmed: None | likely owner: newleafsheds.co.uk | responding: ['newleafsheds.co.uk', 'newleafsheds.com'] | VAT candidates: [] ['316713220']
+14900154 CAPS (SUFFOLK) LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16830593 FL COMPONENTS LTD
+    blocked by robots.txt: https://flcomponents.com/
+   tier: none | confirmed: None | likely owner: None | responding: ['flcomponents.com'] | VAT candidates: [] []
+02131494 D.G. FINANCE LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['dgfinance.co.uk', 'dgfinance.com', 'dg-finance.com'] | VAT candidates: [] []
+12712204 GOODSYARD (NO 1) MANAGEMENT COMPANY LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+10533109 TROY DESIGN LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['troy-design.com'] | VAT candidates: [] []
+12883127 FAT EDDIES SMOKE HOUSE LTD
+   tier: likely_owner | confirmed: None | likely owner: fateddiessmokehouse.co.uk | responding: ['fateddiessmokehouse.co.uk', 'fateddiessmokehouse.com'] | VAT candidates: [] []
+07667088 SHIPSHAPE PROPERTY LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+11426903 JUST 2 U LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16167287 EN POINTE WELLNESS LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['enpointewellness.co.uk'] | VAT candidates: [] []
+SC875050 2MATO LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['2mato.com'] | VAT candidates: [] []
+14162254 WAH WAL LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+NI638388 BELFAST DOMICILIARY SPECSAVERS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+08255817 ACORN PROPERTY (SOUTH WALES) LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+17475178 EVERSTONE LANDSCAPES LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+12211624 NEW FOREST SPORTS CAR HIRE LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['newforestsportscarhire.co.uk'] | VAT candidates: [] []
+07225385 BR ANAESTHETICS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+15978543 APOLLO SWIM LIMITED
+   tier: likely_owner | confirmed: None | likely owner: apolloswim.com | responding: ['apolloswim.com'] | VAT candidates: [] []
+17588255 ATALAY PROPERTY HOLDING LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16371487 LBR CARPENTRY & CONSTRUCTION LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+SC755161 TEDPEN LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['tedpen.com'] | VAT candidates: [] []
+17073668 KBS SEATING LTD
+   tier: high_confidence | confirmed: kbsseating.com | likely owner: None | responding: ['kbsseating.com'] | VAT candidates: ['517571091'] []
+17084204 VANTAGE LANDSCAPING LTD
+   tier: likely_owner | confirmed: None | likely owner: vantagelandscaping.co.uk | responding: ['vantagelandscaping.co.uk', 'vantagelandscaping.com', 'vantage-landscaping.com'] | VAT candidates: [] []
+SC761377 STEWART MORTGAGE & PROTECTION SOLUTIONS LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+15541961 COMMPOUND LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+12045663 TRIGGER GROUP LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['triggergroup.com', 'trigger-group.com'] | VAT candidates: [] []
+13999269 HUSHOOM LTD
+   tier: likely_owner | confirmed: None | likely owner: hushoom.com | responding: ['hushoom.com'] | VAT candidates: [] []
+NI022358 UCM US HOLDINGS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+OC393418 CAMPUS LIVING VILLAGES (RCM 1) UK LLP
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+17235275 MOVEKIND CIC
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16009693 RAC ELECTRICAL HORNSEA LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+12380355 RETAIL & MEDIA LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['retailandmedia.com'] | VAT candidates: [] []
+08466261 LIM ERP LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['limerp.com', 'lim-erp.com'] | VAT candidates: [] []
+09519644 EFFECTIVE IT LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['effectiveit.co.uk'] | VAT candidates: [] []
+08616595 JULIAN PINN LTD
+   tier: high_confidence | confirmed: julianpinn.com | likely owner: None | responding: ['julianpinn.com'] | VAT candidates: ['167267481'] []
+16573832 ZAYNETSS LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+08879889 ARKS DESIGNERS LIMITED
+   tier: high_confidence | confirmed: arksdesigners.com | likely owner: None | responding: ['arksdesigners.com'] | VAT candidates: [] []
+17102565 ANAANI LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['anaani.co.uk', 'anaani.com'] | VAT candidates: [] []
+12299097 RESOLVE COLLEGE LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['resolvecollege.co.uk'] | VAT candidates: [] []
+10551431 JJ SEARCH LIMITED
+   tier: likely_owner | confirmed: None | likely owner: jjsearch.co.uk | responding: ['jjsearch.co.uk', 'jjsearch.com', 'jj-search.com'] | VAT candidates: [] []
+17298024 CIRCUITOUS CONSULTING LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+14398646 HALO HOMES GROUP LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['halohomesgroup.co.uk', 'halohomesgroup.com'] | VAT candidates: [] []
+09850042 PAY WINK LIMITED
+   tier: likely_owner | confirmed: None | likely owner: paywink.com | responding: ['paywink.com'] | VAT candidates: [] []
+04547024 MEADOWS NURSING HOME LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16912829 SINGHS FOOD N WINE LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+07688553 S J TOKELY LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+15845532 PRIME PROPERTIES MANAGEMENT COMPANY LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+05121702 C 2  ZERO LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['c2zero.com'] | VAT candidates: [] []
+13913083 THE COACH HIRE PEOPLE LTD
+    blocked by robots.txt: https://www.thecoachhirepeople.co.uk/privacy/
+    blocked by robots.txt: https://www.thecoachhirepeople.co.uk/cookies/
+   tier: high_confidence | confirmed: thecoachhirepeople.co.uk | likely owner: None | responding: ['thecoachhirepeople.co.uk'] | VAT candidates: [] []
+15854737 GRF MOTOR ENGINEERS LIMITED
+   tier: likely_owner | confirmed: None | likely owner: grfmotorengineers.co.uk | responding: ['grfmotorengineers.co.uk'] | VAT candidates: [] []
+12050233 TLT BLESSINGS WORLD LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16407649 JERRIESTOWN SOLAR LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+14887596 LIMITLESS ADVENTURES LTD
+   tier: likely_owner | confirmed: None | likely owner: limitless-adventures.com | responding: ['limitlessadventures.com', 'limitlessadventures.uk', 'limitless-adventures.com'] | VAT candidates: [] []
+12090617 ALDWORTH RISE FORECOURT LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16601059 SENSATIONAL VENTURES LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: ['sensationalventures.com'] | VAT candidates: [] []
+08076030 MILE 34 LTD
+   tier: likely_owner | confirmed: None | likely owner: mile34.com | responding: ['mile34.com'] | VAT candidates: [] []
+08198450 NEXBROOK LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16463792 HELISKY LTD
+   tier: none | confirmed: None | likely owner: None | responding: ['helisky.com'] | VAT candidates: [] []
+09047606 RHAZCAM LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+17209677 THE WARMTH AND WATER GROUP LTD
+   tier: likely_owner | confirmed: None | likely owner: thewarmthandwatergroup.co.uk | responding: ['thewarmthandwatergroup.co.uk'] | VAT candidates: [] []
+14488004 ICCD HOLDING LIMITED
+   tier: likely_owner | confirmed: None | likely owner: iccdholding.com | responding: ['iccdholding.com'] | VAT candidates: [] []
+06287539 P.A.I. SERVICES LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+13526741 JAMES ENGINEERING LIMITED
+   tier: likely_owner | confirmed: None | likely owner: jamesengineering.co.uk | responding: ['jamesengineering.co.uk', 'jamesengineering.com', 'james-engineering.com'] | VAT candidates: [] []
+13676795 FX ELECTRICS LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16358647 MCCAW SCHOOL OF DANCE LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+16131338 KENT BEAUTY TRAINING LTD
+   tier: likely_owner | confirmed: None | likely owner: kentbeautytraining.com | responding: ['kentbeautytraining.com'] | VAT candidates: [] []
+10576822 M WRIGHT UTILITIES LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+10234247 KINGSBURY MEADOWS (WAKEFIELD) MANAGEMENT COMPANY LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+07229547 CREATIVE PARK LONDON LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+17371901 JMC STORM LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+03778249 COWLEY SPECSAVERS LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+08580653 SUMMERWAY CONSULTING LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+08081727 CONDUCO SOUTHEAST LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+15428733 R&E PLUMBING AND CONSTRUCTION LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+10212938 RAEDAS CONSULTING LIMITED
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+17091552 AWA ELECTRICAL LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+08183548 FROST MARLBOROUGH LTD
+   tier: none | confirmed: None | likely owner: None | responding: [] | VAT candidates: [] []
+
+Funnel: {
+  "companies": 150,
+  "stage1_no_site_found": 95,
+  "stage1_site_found_owner_unknown": 19,
+  "stage1_tier2_likely_owner": 29,
+  "stage1_tier1_high_confidence": 7,
+  "stage2_tier1_with_vat_candidate": 2,
+  "stage2_tier1_with_checksum_valid_candidate": 2,
+  "stage2_tier2_with_vat_candidate": 1,
+  "stage2_tier2_with_checksum_valid_candidate": 1,
+  "stage3_verified_at_hmrc": "pending: manual gov.uk check by the user; all candidates unverified",
+  "unconfirmed_sites_with_vat_candidate": 0,
+  "domains_tried": 802
+}

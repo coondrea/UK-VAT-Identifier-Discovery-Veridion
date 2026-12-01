@@ -1,0 +1,21 @@
+Total sampled: 150
+measure                                                    k   share  95% Wilson CI
+dormant (probably not VAT-registered)                     20   13.3%  [8.8%, 19.7%]
+too new (no accounts yet, < 21 months)                    36   24.0%  [17.9%, 31.4%]
+no conclusion from accounts                               94   62.7%  [54.7%, 70.0%]
+any guessed domain returned HTTP 200                      55   36.7%  [29.4%, 44.6%]
+tier 1 site (company number / name+postcode)               7    4.7%  [2.3%, 9.3%]
+tier 2 site (name only)                                   29   19.3%  [13.8%, 26.4%]
+tier 1 or 2 site                                          36   24.0%  [17.9%, 31.4%]
+companies with a VAT candidate (tier 1/2)                  3    2.0%  [0.7%, 5.7%]
+companies with a checksum-valid candidate (tier 1/2)       3    2.0%  [0.7%, 5.7%]
+{
+  "total_sampled": 150,
+  "accounts_errors": 0,
+  "candidates_total_all_tiers": 3,
+  "candidates_tier1": 2,
+  "candidates_tier2": 1,
+  "candidates_owner_unknown": 0,
+  "candidates_checksum_ok_all_tiers": 3,
+  "verified_at_hmrc": "pending manual gov.uk checks; none counted as found"
+}

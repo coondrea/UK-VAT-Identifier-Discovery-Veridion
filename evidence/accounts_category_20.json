@@ -1,0 +1,287 @@
+{
+  "run_at_utc": "2026-12-01T11:06:28.885912+00:00",
+  "input": "data/sample_companies.json",
+  "category_counts": {
+    "no_conclusion": 14,
+    "dormant": 3,
+    "too_new": 3
+  },
+  "last_accounts_type_counts": {
+    "micro-entity": 10,
+    "dormant": 3,
+    "None": 4,
+    "unaudited-abridged": 1,
+    "total-exemption-full": 2
+  },
+  "rows": [
+    {
+      "company_number": "04668891",
+      "company_name": "ORTHOSCOPICS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2003-02-18",
+      "sic_codes": [
+        "86900"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-06-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "11718103",
+      "company_name": "EMOSQ LONDON LTD",
+      "company_status": "active",
+      "date_of_creation": "2018-12-07",
+      "sic_codes": [
+        "46420",
+        "46900",
+        "47910"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-12-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "10470794",
+      "company_name": "DAN NETWORK LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2016-11-09",
+      "sic_codes": [
+        "82990"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2023-11-30",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "11488890",
+      "company_name": "COLCHESTER RADIO LTD",
+      "company_status": "active",
+      "date_of_creation": "2018-07-30",
+      "sic_codes": [
+        "60100"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    },
+    {
+      "company_number": "17284120",
+      "company_name": "PJP AESTHETICS LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-06-18",
+      "sic_codes": [
+        "86220"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "15055276",
+      "company_name": "SIMABEL REALTY LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2023-08-07",
+      "sic_codes": [
+        "68100",
+        "68209"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-08-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "SC440167",
+      "company_name": "ESPICE INNOVATIONS LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2013-01-14",
+      "sic_codes": [
+        "62012",
+        "62020"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2021-08-31",
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "10857816",
+      "company_name": "A SCHOLES JOINER LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2017-07-10",
+      "sic_codes": [
+        "43320"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "09529266",
+      "company_name": "LIMESTONEUK LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2015-04-08",
+      "sic_codes": [
+        "96090"
+      ],
+      "last_accounts_type": "unaudited-abridged",
+      "last_accounts_made_up_to": "2026-04-30",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "06801399",
+      "company_name": "LIFETIME FINANCIAL SOLUTIONS (YORKSHIRE) LTD",
+      "company_status": "active",
+      "date_of_creation": "2009-01-26",
+      "sic_codes": [
+        "66190"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17054647",
+      "company_name": "CHEMYCARE LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2026-02-25",
+      "sic_codes": [
+        "86900"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "05020794",
+      "company_name": "BOXELLE LTD",
+      "company_status": "active",
+      "date_of_creation": "2004-01-20",
+      "sic_codes": [
+        "46900",
+        "47430",
+        "68209"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "13992615",
+      "company_name": "RGD PLUMBING LTD",
+      "company_status": "active",
+      "date_of_creation": "2022-03-21",
+      "sic_codes": [
+        "43220"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-03-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "16007385",
+      "company_name": "FLM RECRUIT LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-10-09",
+      "sic_codes": [
+        "78109"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": true,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08832957",
+      "company_name": "MANCHESTER PROPERTY MANAGEMENT LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2014-01-06",
+      "sic_codes": [
+        "68320"
+      ],
+      "last_accounts_type": "total-exemption-full",
+      "last_accounts_made_up_to": "2026-01-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "15488239",
+      "company_name": "BESTLEG UK LTD",
+      "company_status": "active",
+      "date_of_creation": "2024-02-14",
+      "sic_codes": [
+        "68209",
+        "93199"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2026-02-28",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "17396076",
+      "company_name": "LUCIE'S COFFEE & BAKES LTD",
+      "company_status": "active",
+      "date_of_creation": "2026-08-12",
+      "sic_codes": [
+        "56102"
+      ],
+      "last_accounts_type": null,
+      "last_accounts_made_up_to": null,
+      "accounts_overdue": false,
+      "category": "too_new"
+    },
+    {
+      "company_number": "06733717",
+      "company_name": "ABUNDANCE HILL LTD",
+      "company_status": "active",
+      "date_of_creation": "2008-10-27",
+      "sic_codes": [
+        "69201",
+        "69202",
+        "69203"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-10-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "12285855",
+      "company_name": "BLISSWELL LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2019-10-28",
+      "sic_codes": [
+        "98000"
+      ],
+      "last_accounts_type": "micro-entity",
+      "last_accounts_made_up_to": "2025-10-31",
+      "accounts_overdue": false,
+      "category": "no_conclusion"
+    },
+    {
+      "company_number": "08144055",
+      "company_name": "CHECKPROVIDE LIMITED",
+      "company_status": "active",
+      "date_of_creation": "2012-07-16",
+      "sic_codes": [
+        "63120"
+      ],
+      "last_accounts_type": "dormant",
+      "last_accounts_made_up_to": "2025-07-31",
+      "accounts_overdue": false,
+      "category": "dormant"
+    }
+  ]
+}

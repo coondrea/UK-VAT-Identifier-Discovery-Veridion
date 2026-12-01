@@ -1,0 +1,4 @@
+category        high_confidence  likely_owner     none            
+dormant         0                2                18              
+too_new         1                6                29              
+no_conclusion   6                21               67              

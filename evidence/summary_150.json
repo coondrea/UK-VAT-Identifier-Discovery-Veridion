@@ -1,0 +1,86 @@
+{
+  "table": [
+    {
+      "measure": "dormant (probably not VAT-registered)",
+      "count": 20,
+      "n": 150,
+      "share": 0.13333333333333333,
+      "ci95_low": 0.08799732892586415,
+      "ci95_high": 0.19698150644766288
+    },
+    {
+      "measure": "too new (no accounts yet, < 21 months)",
+      "count": 36,
+      "n": 150,
+      "share": 0.24,
+      "ci95_low": 0.17869214008148449,
+      "ci95_high": 0.3142928522742892
+    },
+    {
+      "measure": "no conclusion from accounts",
+      "count": 94,
+      "n": 150,
+      "share": 0.6266666666666667,
+      "ci95_low": 0.5470043657114055,
+      "ci95_high": 0.7000029457050124
+    },
+    {
+      "measure": "any guessed domain returned HTTP 200",
+      "count": 55,
+      "n": 150,
+      "share": 0.36666666666666664,
+      "ci95_low": 0.293773196710732,
+      "ci95_high": 0.4462191070614596
+    },
+    {
+      "measure": "tier 1 site (company number / name+postcode)",
+      "count": 7,
+      "n": 150,
+      "share": 0.04666666666666667,
+      "ci95_low": 0.02278625890187786,
+      "ci95_high": 0.09318757392357377
+    },
+    {
+      "measure": "tier 2 site (name only)",
+      "count": 29,
+      "n": 150,
+      "share": 0.19333333333333333,
+      "ci95_low": 0.13811802293025152,
+      "ci95_high": 0.2638642757457893
+    },
+    {
+      "measure": "tier 1 or 2 site",
+      "count": 36,
+      "n": 150,
+      "share": 0.24,
+      "ci95_low": 0.17869214008148449,
+      "ci95_high": 0.3142928522742892
+    },
+    {
+      "measure": "companies with a VAT candidate (tier 1/2)",
+      "count": 3,
+      "n": 150,
+      "share": 0.02,
+      "ci95_low": 0.006824627715648315,
+      "ci95_high": 0.05714766586424165
+    },
+    {
+      "measure": "companies with a checksum-valid candidate (tier 1/2)",
+      "count": 3,
+      "n": 150,
+      "share": 0.02,
+      "ci95_low": 0.006824627715648315,
+      "ci95_high": 0.05714766586424165
+    }
+  ],
+  "extra": {
+    "total_sampled": 150,
+    "accounts_errors": 0,
+    "candidates_total_all_tiers": 3,
+    "candidates_tier1": 2,
+    "candidates_tier2": 1,
+    "candidates_owner_unknown": 0,
+    "candidates_checksum_ok_all_tiers": 3,
+    "verified_at_hmrc": "pending manual gov.uk checks; none counted as found"
+  }
+}

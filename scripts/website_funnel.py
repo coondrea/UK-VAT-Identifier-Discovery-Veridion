@@ -18,6 +18,7 @@ between requests (requests are sequential, so this also holds per site).
 import json
 import os
 import re
+import sys
 import time
 from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
@@ -215,11 +216,17 @@ def check_company(company):
 
 
 def main():
-    with open(os.path.join("data", "sample_companies.json"), encoding="utf-8") as f:
+    """Usage: python scripts/website_funnel.py [input sample json] [output json]"""
+    in_path = sys.argv[1] if len(sys.argv) > 1 else os.path.join("data", "sample_companies.json")
+    out_path = sys.argv[2] if len(sys.argv) > 2 else os.path.join("evidence", "website_funnel_run.json")
+    with open(in_path, encoding="utf-8") as f:
         companies = json.load(f)
 
     results = []
     for company in companies:
+        # Save progress after every company, so a crash late in a long run loses little.
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump({"partial": True, "results": results}, f)
         print(company["company_number"], company["company_name"])
         result = check_company(company)
         print("   tier:", result["tier"], "| confirmed:", result["confirmed_site"],
@@ -251,14 +258,14 @@ def main():
         "stage2_tier1_with_checksum_valid_candidate": has_valid(confirmed, "vat_candidates"),
         "stage2_tier2_with_vat_candidate": has_candidate(likely, "likely_owner_candidates"),
         "stage2_tier2_with_checksum_valid_candidate": has_valid(likely, "likely_owner_candidates"),
-        "stage3_verified_at_hmrc": "not run (no production access): all candidates unverified",
+        "stage3_verified_at_hmrc": "pending: manual gov.uk check by the user; all candidates unverified",
         "unconfirmed_sites_with_vat_candidate": sum(
             1 for r in results if r["candidates_on_unconfirmed_sites"]),
         "domains_tried": sum(len(r["domains_tried"]) for r in results),
     }
     out = {"run_at_utc": datetime.now(timezone.utc).isoformat(), "user_agent": USER_AGENT,
-           "funnel": funnel, "results": results}
-    with open(os.path.join("evidence", "website_funnel_run.json"), "w", encoding="utf-8") as f:
+           "input": in_path, "funnel": funnel, "results": results}
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2)
     print("\nFunnel:", json.dumps(funnel, indent=2))
 

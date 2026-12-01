@@ -27,6 +27,7 @@ import csv
 import json
 import os
 import random
+import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 
@@ -145,7 +146,44 @@ def draw_number(rng, prefixes, bounds):
     raise AssertionError("k was outside the combined range")
 
 
+def next_new_number(rng, bounds, seen):
+    """Draw until we get a number not drawn before (sampling without replacement)."""
+    while True:
+        prefix, number = draw_number(rng, PREFIXES, bounds)
+        if number not in seen:
+            seen.add(number)
+            return prefix, number
+
+
+def lookup(session, prefix, number):
+    """Fetch one company profile. Return (attempt row, accepted company or None)."""
+    response = get(session, "/company/" + number)
+    profile = response.json() if response.status_code == 200 else {}
+    status = profile.get("company_status") or "http_" + str(response.status_code)
+    is_active = status == "active"
+    attempt = {"company_number": number, "prefix": prefix, "result": status,
+               "date_of_creation": profile.get("date_of_creation", ""), "accepted": is_active}
+    company = None
+    if is_active:
+        company = {
+            "company_number": number,
+            "company_name": profile.get("company_name"),
+            "company_status": status,
+            "type": profile.get("type"),
+            "date_of_creation": profile.get("date_of_creation"),
+            "sic_codes": profile.get("sic_codes", []),
+            "registered_office_address": profile.get("registered_office_address", {}),
+        }
+    return attempt, company
+
+
 def main():
+    """Fresh run:   python scripts/ch_random_sample.py
+    Extend run:  python scripts/ch_random_sample.py 150
+    The extend run reuses the bounds saved by the fresh run, replays its draws
+    (checking each one matches the saved attempts, no API calls), and then keeps
+    drawing, so the original sample stays as the first companies of the bigger one.
+    """
     load_dotenv()
     api_key = os.getenv("CH_API_KEY")
     if not api_key:
@@ -153,45 +191,54 @@ def main():
         return
     session = make_session(api_key)
     rng = random.Random(SEED)
-
-    bounds = find_upper_bounds(session)
-    print("Upper bounds per prefix:", bounds)
-    missing = [p for p in PREFIXES if p not in bounds]
-    if missing:
-        print("No upper bound found for prefixes:", missing, "- stopping.")
-        return
+    extend_to = int(sys.argv[1]) if len(sys.argv) > 1 else None
 
     attempts = []
     accepted = []
     seen = set()
     tries_since_last_accept = 0
-    while len(accepted) < SAMPLE_SIZE:
-        prefix, number = draw_number(rng, PREFIXES, bounds)
-        if number in seen:  # sample without replacement
-            continue
-        seen.add(number)
+
+    if extend_to is None:
+        target = SAMPLE_SIZE
+        suffix = ""
+        bounds = find_upper_bounds(session)
+        print("Upper bounds per prefix:", bounds)
+        missing = [p for p in PREFIXES if p not in bounds]
+        if missing:
+            print("No upper bound found for prefixes:", missing, "- stopping.")
+            return
+    else:
+        target = extend_to
+        suffix = "_" + str(extend_to)
+        with open(os.path.join("evidence", "ch_sample_summary.json"), encoding="utf-8") as f:
+            bounds = json.load(f)["upper_bounds"]
+        with open(os.path.join("evidence", "ch_sample_attempts.csv"), encoding="utf-8") as f:
+            old_attempts = list(csv.DictReader(f))
+        with open(os.path.join("data", "sample_companies.json"), encoding="utf-8") as f:
+            old_accepted = {c["company_number"]: c for c in json.load(f)}
+        # Replay: same seed + same bounds give the same numbers in the same order.
+        for old in old_attempts:
+            prefix, number = next_new_number(rng, bounds, seen)
+            assert number == old["company_number"], f"replay mismatch: {number} vs {old}"
+            old["accepted"] = old["accepted"] == "True"
+            attempts.append(old)
+            tries_since_last_accept += 1
+            if old["accepted"]:
+                company = dict(old_accepted[number])
+                company["tries_for_this_company"] = tries_since_last_accept
+                accepted.append(company)
+                tries_since_last_accept = 0
+        print(f"Replayed {len(attempts)} draws, {len(accepted)} accepted, all matched.")
+
+    while len(accepted) < target:
+        prefix, number = next_new_number(rng, bounds, seen)
         tries_since_last_accept += 1
-
-        response = get(session, "/company/" + number)
-        profile = response.json() if response.status_code == 200 else {}
-        status = profile.get("company_status") or "http_" + str(response.status_code)
-        is_active = status == "active"
-        attempts.append({"company_number": number, "prefix": prefix, "result": status,
-                         "date_of_creation": profile.get("date_of_creation", ""),
-                         "accepted": is_active})
-        print(f"  {number}: {status}")
-
-        if is_active:
-            accepted.append({
-                "company_number": number,
-                "company_name": profile.get("company_name"),
-                "company_status": status,
-                "type": profile.get("type"),
-                "date_of_creation": profile.get("date_of_creation"),
-                "sic_codes": profile.get("sic_codes", []),
-                "registered_office_address": profile.get("registered_office_address", {}),
-                "tries_for_this_company": tries_since_last_accept,
-            })
+        attempt, company = lookup(session, prefix, number)
+        attempts.append(attempt)
+        print(f"  {number}: {attempt['result']}")
+        if company:
+            company["tries_for_this_company"] = tries_since_last_accept
+            accepted.append(company)
             tries_since_last_accept = 0
 
     # Acceptance rate per prefix.
@@ -206,9 +253,9 @@ def main():
         results_count[a["result"]] = results_count.get(a["result"], 0) + 1
 
     os.makedirs("data", exist_ok=True)
-    with open(os.path.join("data", "sample_companies.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join("data", f"sample_companies{suffix}.json"), "w", encoding="utf-8") as f:
         json.dump(accepted, f, indent=2)
-    with open(os.path.join("evidence", "ch_sample_attempts.csv"), "w",
+    with open(os.path.join("evidence", f"ch_sample_attempts{suffix}.csv"), "w",
               newline="", encoding="utf-8") as f:
         fields = ["company_number", "prefix", "result", "date_of_creation", "accepted"]
         writer = csv.DictWriter(f, fieldnames=fields)
@@ -222,13 +269,12 @@ def main():
         "results_count": results_count,
         "per_prefix": per_prefix,
     }
-    with open(os.path.join("evidence", "ch_sample_summary.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join("evidence", f"ch_sample_summary{suffix}.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2)
 
     print("\nTried", len(attempts), "numbers, accepted", len(accepted))
     print("Results:", results_count)
     print("Per prefix:", per_prefix)
-    print("Tries per accepted company:", summary["tries_per_accepted_company"])
 
 
 if __name__ == "__main__":
