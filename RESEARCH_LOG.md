@@ -408,3 +408,46 @@ after first reading their terms (needs a working copy of the terms page) and rob
 (c) skip aggregators and record them only as a Part 1 finding.
 
 **Next step:** User decides (a), (b), (c) or a mix.
+
+---
+
+## 2026-12-01 — Decision: HMRC production access not pursued; manual gov.uk verification instead
+
+**Context:** Sandbox calls to "Check a UK VAT number" v2.0 are confirmed working (last
+sandbox API call on 30 Nov 2026, see the 30 Nov sandbox entry).
+
+**What happened (reported by the user):** The production access request was started on
+the HMRC Developer Hub but not submitted. It requires a full terms-of-use checklist and
+a manual review by HMRC; the API's own documentation says registration "should take
+around 2 weeks". That does not fit the 2 Dec 2026 deadline.
+
+**Decision (user):** Verify candidate numbers manually on the public checker
+(gov.uk/check-uk-vat-number) and record the returned name/address. Condition 2 of
+"found" (HMRC confirms) is met through the public checker instead of the API.
+
+**Consequence:** Verification throughput is limited to what can be done by hand, so the
+verified sample will be small. Any false-positive rate will be reported with a
+confidence interval on that small sample. At scale this is the first thing to change:
+production API access (see Part 3).
+
+---
+
+## 2026-12-01 — Aggregator coverage test: setup (manual, free tier, within terms)
+
+**Decision (user):** No paid API. Use the free tier of the Linkomat aggregator
+(3 lookups per week), done manually in a browser by the user. Any VAT number obtained
+is stored only in `evidence/private/` (gitignored, checked with `git check-ignore`).
+The log and README report aggregate counts only, never an aggregator VAT number.
+
+**Selection:** `scripts/pick_aggregator_subsample.py`: `random.Random(20261130).sample`
+of 3 from the 20-company sample (same seed as the sample; nobody chose them).
+Output: `evidence/aggregator_subsample.json`. Picked: 17284120 PJP AESTHETICS LTD,
+12285855 BLISSWELL LIMITED, 11718103 EMOSQ LONDON LTD.
+
+**Plan per company:** user reports whether a VAT number was shown. If yes:
+`scripts/private_vat_check.py <company_number> <vat>` runs the local checksum and the
+EORI check (GB + VAT + 000) and writes to `evidence/private/aggregator_checks.json`.
+The user then checks the number on gov.uk and reports name/address, and we record
+whether it matches the Companies House record.
+
+**Raw result:** pending.

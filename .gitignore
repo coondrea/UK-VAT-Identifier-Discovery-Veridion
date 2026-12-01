@@ -3,3 +3,4 @@ __pycache__/
 data/raw/
 *.zip
 .venv/
+evidence/private/
