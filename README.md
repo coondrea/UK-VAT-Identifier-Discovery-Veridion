@@ -259,13 +259,58 @@ They are re-searched periodically instead.
 
 ## Debate topics
 
-### 1. Enumerating valid VAT numbers against HMRC's checker
+### 1. Pointing the checksum at HMRC's checker
+Only the last two digits are check digits, and there are two valid schemes, so roughly 2 in 100
+nine-digit numbers pass: about 10^7 x 2 = 20 million candidates. Checking each one against HMRC and
+matching the returned name to Companies House would, in principle, be the most complete discovery
+route of all, because it turns the backwards-only verifier into a reverse lookup.
+At an assumed 3 requests/second, one pass takes about 77 days (20,000,000 / 3 / 86,400).
+I don't think it's a good idea for a product:
+- It uses a service against its evident intent. HMRC rate-limits applications precisely to stop
+  bulk use, and production access is granted after a manual review of what your software does.
+  Spreading calls across several applications to go faster would be circumvention.
+- The product would depend on access HMRC can revoke at any time.
+- The results include sole traders, whose registered name and address are often a private person's
+  home: personal data with no clear lawful basis for resale.
+- It doesn't remove entity resolution: the name returned by HMRC still has to be matched to a
+  company, with the reused-name and related-entity problems I found.
+Hypothesis, untested: some aggregators may have built their data this way. The same "12 May 2016"
+date appears on many of their pages, which looks more like a collection date than a registration date.
 
 ### 2. Keeping the dataset current
+- Diff the monthly Companies House snapshot (or use its change stream): new incorporations,
+  dissolutions, name and address changes. 12% of my sample were in "proposal to strike off", so
+  dissolution is a real, frequent event.
+- Re-verify delivered numbers on a schedule, prioritising risky records: strike-off proposals,
+  recent name or address changes, numbers that came from weaker sources.
+- An HMRC "not found" on re-check means deregistration: withdraw the number, don't keep serving it.
+- Re-search "too new" companies periodically: a company with no accounts filed yet already had a
+  verified VAT number in my sample.
+- Re-apply the date rule on every update: a VAT registration that ended before incorporation can
+  never belong to that company.
 
-### 3. Knowing the dataset is wrong at scale, with nothing to compare against
+### 3. Knowing the dataset is wrong at scale
+There is no complete reference, so I would build a small one and watch internal consistency:
+- A gold set of ~1,000 randomly sampled companies researched by people, re-audited monthly. It gives
+  an estimated coverage and false-positive rate with confidence intervals, like my Wilson intervals,
+  not a guess.
+- Consistency alarms that need no reference: one VAT number linked to two companies; VAT registration
+  ended before incorporation; HMRC name differs from the legal name; company dissolved but number still
+  served. Each of these is a known false-positive mechanism from my sample.
+- Trends, not just levels: a sudden rise in name-match failures or invalid re-checks usually means a
+  source changed.
+- Customer feedback: invoice matches that fail downstream are labelled errors worth collecting.
 
-### 4. Sources I would not use in a product we sell
+### 4. Sources I wouldn't be comfortable using in a product
+- Third-party VAT aggregators: their terms forbid redistribution, they don't explain how a VAT number
+  is linked to a company, and in my small test the only number attached was wrong. At most a lead to
+  verify, never a source to resell.
+- Brute-forcing HMRC's checker (topic 1).
+- Marketplaces or sites scraped against their terms of service, even where they display VAT numbers.
+- Anything exposing sole traders' personal data.
+Comfortable: Companies House (open licence), HMRC verification used per candidate, numbers a company
+publishes itself on its own site, and bulk web corpora within their terms, always followed by HMRC
+verification and a strict legal-name match.
 
 ## Repo layout
 

@@ -1,0 +1,3 @@
+exact valid 9-digit numbers: 20615843 of 10^9 = 2.0616%
+random check with passes_checksum on 1000000 numbers: 2.0706%
+days at an assumed 3/s for the exact count: 79.5
