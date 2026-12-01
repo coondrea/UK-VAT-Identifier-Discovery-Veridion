@@ -99,6 +99,35 @@ even on sites we could tie to the company, only 3 of 36 showed a VAT number.
   191 HTTP 404, 1 in liquidation. The first 20 were drawn first and analysed on their own;
   the 150 contains them as its first 20 (the draws were replayed and checked).
 
+### Validation against the bulk snapshot
+
+The bulk file became available on 1 Dec 2026, after the sample was drawn. I kept the API
+sample (uniform, reproducible, already verified) and used the snapshot only to check it
+([tables](evidence/snapshot_validation_tables.md), `scripts/snapshot_validation.py`).
+
+- **Population:** 5,422,749 active companies in scope (status "Active" or "Active -
+  Proposal to Strike off"). That is higher than the ~4.2M in the brief; the brief does not
+  say which date or definition its figure uses. A further 169,232 active entities (3.03%)
+  have excluded prefixes (CIOs, limited partnerships, overseas entities and others).
+- **Representativeness:** all 150 sampled companies are in the snapshot. For prefix,
+  company type, incorporation year, accounts category and London share, 36 of 37 population
+  shares fall inside the sample's 95% Wilson interval. The one deviation: companies
+  incorporated in 2009 or earlier are 9.3% of the sample (5.6–15.1%) against 15.4% of the
+  population.
+- **Bounds:** the API-derived upper bounds missed only 130 companies, all registered on
+  30 Nov–1 Dec 2026, after the bounds were taken (0.0024% of the population).
+- **Strike-off:** 18 of 150 sampled companies (12%) are "Active - Proposal to Strike off".
+  They count as active today but many will disappear soon, which matters for keeping a
+  product dataset current.
+
+Accounts breakdown, sample vs population (same rules on both):
+
+| Category | Sample (n = 150, 95% CI) | Population (N = 5,422,749) |
+|---|---|---|
+| Dormant | 13.3% (8.8–19.7%) | 11.9% (647,637) |
+| Too new (no accounts, < 21 months) | 24.0% (17.9–31.4%) | 22.2% (1,203,594) |
+| No conclusion | 62.7% (54.7–70.0%) | 65.9% (3,571,518) |
+
 ### Verification rule ("found")
 
 A number counts as found only if all three hold:
@@ -139,6 +168,9 @@ attached; 0 of 1 was correct.
 - **The accounts breakdown cannot be validated** against any ground truth. It is a
   description of the sample, not a measured rate of non-registration.
 - **Verification was manual on gov.uk,** which does not scale and was done once (on 1 Dec 2026).
+- **Older companies are under-represented** (9.3% vs 15.4% incorporated in 2009 or
+  earlier). Untested hypothesis: older companies may be more likely to be VAT-registered
+  and to have websites, so our coverage may be slightly underestimated.
 - **The sample is small for subgroups:** only 10 of 150 are not England & Wales limited
   companies (5 Scottish, 3 Northern Irish, 2 LLPs), so nothing can be said about
   Scotland, Northern Ireland or LLPs separately.
