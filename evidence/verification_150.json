@@ -1,0 +1,19 @@
+{
+  "rule": "valid at HMRC AND normalised HMRC name == normalised Companies House name",
+  "verified_coverage": {
+    "k": 2,
+    "n": 150,
+    "share": 0.013333333333333334,
+    "ci95_low": 0.0036640523882232115,
+    "ci95_high": 0.047307856380276334
+  },
+  "false_positive_rate_among_website_candidates": {
+    "k": 1,
+    "n": 3,
+    "share": 0.3333333333333333,
+    "ci95_low": 0.0614903152761605,
+    "ci95_high": 0.7923450448735121
+  },
+  "candidates_checked": 3,
+  "candidates_postcode_match": 3
+}

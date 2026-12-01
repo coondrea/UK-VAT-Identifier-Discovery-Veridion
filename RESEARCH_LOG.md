@@ -624,3 +624,65 @@ The 3 candidates (all checksum-valid, all unverified):
 **Next step:** The user verifies the 3 candidates on gov.uk; then record matched / false
 positive / not registered against Companies House, and compute the false-positive rate
 on the verified set with a Wilson interval.
+
+---
+
+## 2026-12-01 ~14:05 GMT — Manual gov.uk verification of the 3 website candidates
+
+**Goal:** Apply the "found" definition to the 3 website candidates from the 150 run and
+measure verified coverage and the false-positive rate.
+
+**Matching rule (fixed by the user BEFORE the checks):** match = gov.uk says the number is
+valid AND the HMRC name equals the Companies House name after normalisation (upper case,
+punctuation removed, all whitespace removed, LIMITED -> LTD). Address is recorded but not
+required, because the VAT address can be a trading address.
+
+**What was run:** The user checked the 3 numbers on gov.uk/check-uk-vat-number on
+2026-12-01 between ~14:03 and 14:06 GMT (screenshots `evidence/govuk_<company>.png`).
+`scripts/record_verification.py` applies the rule in code, fills
+`evidence/vat_candidates_to_verify_150.csv`, and writes rates to
+`evidence/verification_150.json` (+ `_stdout.txt`). A Companies House search for the name
+HMRC returned in case 3 is saved in `evidence/ch_lookup_new_leaf.txt`.
+
+**Raw result:**
+| Company | Tier | gov.uk | HMRC name | Name match | Postcode match | Result |
+|---|---|---|---|---|---|---|
+| 08616595 JULIAN PINN LTD | 1 | valid | JULIAN PINN LTD | yes | yes (NW8 0DL) | **found** |
+| 17073668 KBS SEATING LTD | 1 | valid | KBS SEATING LTD | yes | yes (WR13 5NE) | **found** |
+| 12218642 NEW LEAF SHEDS LIMITED | 2 | valid | NEW LEAF LANDSCAPING AND FENCING LIMITED | no | yes (PL4 0RW) | **false positive** |
+
+Companies House search: 11852023 NEW LEAF LANDSCAPING AND FENCING LIMITED, active,
+incorporated 2019-02-28, registered office Unit 30 Wallsend Industrial Estate,
+Cattedown Road, Plymouth PL4 0RW, the same as 12218642 NEW LEAF SHEDS LIMITED
+(incorporated 2019-09-20). The website text after the number reads "New Leaf Sheds
+Division is now a trading name".
+
+**Rates (95% Wilson intervals):**
+- Verified coverage on the random sample: **2 / 150 = 1.3% (0.4% – 4.7%)**.
+- False-positive rate among website candidates: **1 / 3 = 33.3% (6.1% – 79.2%)**.
+  With n = 3 this interval is very wide; it shows that false positives happen, not how often.
+- Both tier 1 candidates matched; the false positive came from tier 2. With 2 and 1
+  cases this is consistent with the tier design, not evidence for it.
+
+**Website and aggregator results, kept separate:**
+- Website route (150 random companies): 3 companies with a candidate, 2 verified matches,
+  1 false positive (related company at the same address).
+- Aggregator route (3 random companies, manual free lookups): 1 of 3 companies had a VAT
+  number attached; it was wrong (stale registration of an earlier same-name company,
+  "VAT registration not found" on gov.uk). No aggregator number is stored in the repo.
+
+**Lessons:**
+- **Related entities at the same address are a real false-positive mechanism.** The
+  number was valid and the HMRC postcode matched Companies House exactly. A postcode-only
+  (or address-only) rule would have accepted it. The name check is what rejected it.
+  Group companies, trading names and sister companies sharing one office will produce
+  this pattern at scale.
+- **Normalise whitespace completely before comparing names.** gov.uk returned the name
+  with broken spacing ("FEN CING LIMITE D"). Comparing with spaces kept would reject
+  correct matches, which would show up as false negatives.
+- **"Too new" does not predict "not VAT-registered":** KBS Seating had no accounts filed
+  yet and is VAT-registered under its own name.
+- The rule does not turn "&" into "AND"; names that differ only in that way would fail.
+  Not seen in this data; the rule was left as fixed.
+
+**Next step:** Draft README.md from this log.

@@ -1,0 +1,7 @@
+search HTTP 200
+11852023 | NEW LEAF LANDSCAPING AND FENCING LIMITED | active | 2019-02-28 | Unit 30 Wallsend Industrial Estate, Cattedown Road, Plymouth, Devon, England, PL4 0RW
+16266596 | NEW LEAF LANDSCAPING LIMITED | active | 2025-02-20 | 203 West Street, Fareham, Hampshire, England, PO16 0EN
+17104426 | NEW LEAF TREE & LANDSCAPING CARE LTD | active | 2026-03-19 | Moss End Farm, Cowling, Keighley, England, BD22 0NA
+14753443 | NEW FOREST FENCING & LANDSCAPING LTD | dissolved | 2023-03-23 | Roseneath Roman Road, Dibden Purlieu, Southampton, England, SO45 4PS
+11035084 | NEW LEAF GROUNDS MAINTENANCE & LANDSCAPING LTD | dissolved | 2017-10-27 | 304 High Street, Orpington, Kent, United Kingdom, BR6 0NF
+profile 12218642 | NEW LEAF SHEDS LIMITED | active | 2019-09-20 | {'address_line_1': 'Unit 30 Wallsend Industrial Estate', 'address_line_2': 'Cattedown Road', 'country': 'England', 'locality': 'Plymouth', 'postal_code': 'PL4 0RW', 'region': 'Devon'}

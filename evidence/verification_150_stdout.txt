@@ -1,0 +1,6 @@
+12218642 false_positive | name match: False | postcode match: True
+17073668 found | name match: True | postcode match: True
+08616595 found | name match: True | postcode match: True
+verified_coverage: 2/150 = 1.3%, 95% Wilson CI [0.4%, 4.7%]
+false_positive_rate_among_website_candidates: 1/3 = 33.3%, 95% Wilson CI [6.1%, 79.2%]
+postcode matched Companies House for 3 of 3
