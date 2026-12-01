@@ -686,3 +686,84 @@ Division is now a trading name".
   Not seen in this data; the rule was left as fixed.
 
 **Next step:** Draft README.md from this log.
+
+---
+
+## 2026-12-01 — Companies House bulk snapshot available: validation of the API sample
+
+**Decision (user):** The bulk file became available on 1 Dec; we kept the API sample
+(uniform, reproducible, already verified) and used the snapshot only for validation
+and population figures. The sample was not redrawn.
+
+**What was run:**
+- Downloaded `BasicCompanyDataAsOneFile-2026-12-01.zip` (494,034,905 bytes, HTTP 200)
+  from download.companieshouse.gov.uk into `data/raw/` (gitignored). Zip integrity check
+  passed; one CSV of 2,812,276,232 bytes.
+- `scripts/snapshot_validation.py` (stdlib only, run with `python -I`, reads the CSV
+  straight from the zip). Population = status "Active" or "Active - Proposal to Strike
+  off" (both are `active` in the API), prefixes none/SC/NI/OC/SO/NC. Sample companies
+  were looked up in the snapshot by number, so both sides use the same fields and date.
+  For each category: is the population share inside the sample's 95% Wilson interval?
+- Outputs (small tables only): `evidence/snapshot_validation_tables.md`,
+  `evidence/snapshot_validation.json`, `evidence/snapshot_validation_stdout.txt`.
+
+**Raw result: snapshot.** 5,707,445 rows read, 1 malformed (empty) row skipped.
+Active companies, all prefixes: 5,591,981. Inside our frame: **5,422,749**. Outside the
+frame: 169,232 (3.03% of active), mostly CE 41,271 (CIOs), SL 38,329 (Scottish limited
+partnerships), OE 30,141 (overseas entities), LP 22,010 (limited partnerships), FC 13,761
+(overseas companies).
+
+**Raw result: sample vs population.** All 150 sample companies are in the snapshot
+(132 "Active", 18 "Active - Proposal to Strike off"). 37 category comparisons; 36 have
+the population share inside the sample's 95% CI, 1 does not:
+| Variable | Sample | Population | Inside CI |
+|---|---|---|---|
+| Prefix none / SC / NI / OC | 93.3% / 3.3% / 2.0% / 1.3% | 92.5% / 5.0% / 1.6% / 0.8% | all yes |
+| Private limited company | 96.0% | 95.3% | yes |
+| Incorporated <= 2009 | 9.3% (5.6–15.1%) | 15.4% | **no** |
+| Incorporated 2025–2026 | 30.0% (23.2–37.8%) | 25.3% | yes |
+| Accounts DORMANT | 12.7% | 11.4% | yes |
+| Accounts MICRO ENTITY | 37.3% | 34.3% | yes |
+| Accounts NO ACCOUNTS FILED | 26.0% | 23.5% | yes |
+| Registered office in London postcode areas | 24.0% | 20.7% | yes |
+Full tables: `evidence/snapshot_validation_tables.md`.
+
+**Raw result: population figures for the accounts breakdown** (same rules as
+`scripts/accounts_category.py`, N = 5,422,749):
+| Category | Population | Share | Sample (n = 150) |
+|---|---|---|---|
+| Dormant | 647,637 | 11.9% | 13.3% (8.8–19.7%) |
+| Too new | 1,203,594 | 22.2% | 24.0% (17.9–31.4%) |
+| No conclusion | 3,571,518 | 65.9% | 62.7% (54.7–70.0%) |
+Dormant + too new: 34.1% of the population (sample: 37.3%).
+
+**Raw result: upper bounds vs snapshot.**
+| Prefix | API bound (30 Nov) | Snapshot max | Active above bound |
+|---|---|---|---|
+| none | 17611203 | 17611320 | 117 |
+| SC | 910657 | 910669 | 12 |
+| NI | 745708 | 745709 | 1 |
+| OC | 462168 | 462168 | 0 |
+| SO | 308461 | 308461 | 0 |
+| NC | 1858 | 1858 | 0 |
+All 130 companies above a bound were incorporated on 30 Nov 2026 (129) or 1 Dec 2026 (1),
+i.e. after the bounds were taken on 30 Nov. They are 0.0024% of the population.
+
+**Interpretation:**
+- The sample matches the population on prefix, company type, accounts category, London
+  share and the dormant/too new/no conclusion split. 1 of 37 comparisons outside a 95%
+  interval is about what chance alone gives (about 2 expected). The one miss is companies
+  incorporated in 2009 or earlier (9.3% vs 15.4%). This could be chance; it was not
+  tested further. If it were real, the sample would lean slightly towards younger companies,
+  which publish VAT numbers less, so our coverage figure would, if anything, be slightly low.
+- The bounds were correct for the population as it was when they were taken. Companies
+  registered after that moment could not be drawn; they are 130 companies (0.0024%).
+- The frame leaves out 3.03% of active entities (CIOs, limited partnerships, overseas
+  entities and others). These are excluded from all our rates.
+- Population figure for Part 3: about a third of active companies (34.1%, 1.85 million)
+  are dormant or too new to have filed accounts. For the remaining 3.57 million, accounts
+  data cannot tell "not VAT-registered" from "not found".
+- 18 of 150 sampled companies (12%) are under a proposal to strike off. They count as
+  active in the API, but many will be gone soon, which matters for a product.
+
+**Next step:** Update README with the validation results; Part 3 with the user.

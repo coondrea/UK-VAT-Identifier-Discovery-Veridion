@@ -1,0 +1,553 @@
+{
+  "snapshot": "BasicCompanyDataAsOneFile-2026-12-01.zip",
+  "rows_read": 5707445,
+  "malformed_rows_skipped": 1,
+  "population_definition": "status Active or Active - Proposal to Strike off, prefixes ['', 'SC', 'NI', 'OC', 'SO', 'NC']",
+  "population_size": 5422749,
+  "active_outside_frame_by_prefix": {
+    "CE": 41271,
+    "SL": 38329,
+    "OE": 30141,
+    "LP": 22010,
+    "FC": 13761,
+    "CS": 8095,
+    "IP": 6209,
+    "RS": 3808,
+    "NL": 930,
+    "RC": 909,
+    "AC": 877,
+    "IC": 710,
+    "SP": 633,
+    "NF": 488,
+    "GE": 259,
+    "SG": 238,
+    "SF": 175,
+    "NO": 146,
+    "NP": 132,
+    "SA": 43,
+    "ZC": 34,
+    "SI": 10,
+    "SZ": 8,
+    "GS": 6,
+    "SE": 6,
+    "PC": 3,
+    "SR": 1
+  },
+  "sample_found_in_snapshot": 150,
+  "sample_size": 150,
+  "sample_status_in_snapshot": {
+    "Active": 132,
+    "Active - Proposal to Strike off": 18
+  },
+  "comparisons_outside_ci": 1,
+  "comparisons_total": 37,
+  "bounds_check": {
+    "": {
+      "api_bound": 17611203,
+      "snapshot_max": 17611320,
+      "companies_above_bound": 117,
+      "active_above_bound": 117,
+      "incorporation_dates_above_bound": {
+        "30/11/2026": 116,
+        "01/12/2026": 1
+      }
+    },
+    "SC": {
+      "api_bound": 910657,
+      "snapshot_max": 910669,
+      "companies_above_bound": 12,
+      "active_above_bound": 12,
+      "incorporation_dates_above_bound": {
+        "30/11/2026": 12
+      }
+    },
+    "NI": {
+      "api_bound": 745708,
+      "snapshot_max": 745709,
+      "companies_above_bound": 1,
+      "active_above_bound": 1,
+      "incorporation_dates_above_bound": {
+        "30/11/2026": 1
+      }
+    },
+    "OC": {
+      "api_bound": 462168,
+      "snapshot_max": 462168,
+      "companies_above_bound": 0,
+      "active_above_bound": 0,
+      "incorporation_dates_above_bound": {}
+    },
+    "SO": {
+      "api_bound": 308461,
+      "snapshot_max": 308461,
+      "companies_above_bound": 0,
+      "active_above_bound": 0,
+      "incorporation_dates_above_bound": {}
+    },
+    "NC": {
+      "api_bound": 1858,
+      "snapshot_max": 1858,
+      "companies_above_bound": 0,
+      "active_above_bound": 0,
+      "incorporation_dates_above_bound": {}
+    }
+  },
+  "tables": {
+    "prefix": [
+      {
+        "value": "(none)",
+        "sample_count": 140,
+        "sample_share": 0.9333333333333333,
+        "sample_ci95": [
+          0.8816364734751868,
+          0.9633885392651903
+        ],
+        "population_count": 5014995,
+        "population_share": 0.9248067723584478,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "NC",
+        "sample_count": 0,
+        "sample_share": 0.0,
+        "sample_ci95": [
+          0.0,
+          0.02497113914571871
+        ],
+        "population_count": 555,
+        "population_share": 0.00010234661423569484,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "NI",
+        "sample_count": 3,
+        "sample_share": 0.02,
+        "sample_ci95": [
+          0.006824627715648315,
+          0.05714766586424165
+        ],
+        "population_count": 86714,
+        "population_share": 0.015990782534836115,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "OC",
+        "sample_count": 2,
+        "sample_share": 0.013333333333333334,
+        "sample_ci95": [
+          0.0036640523882232115,
+          0.047307856380276334
+        ],
+        "population_count": 45679,
+        "population_share": 0.00842358737238253,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "SC",
+        "sample_count": 5,
+        "sample_share": 0.03333333333333333,
+        "sample_ci95": [
+          0.014320220695575196,
+          0.07565284250709559
+        ],
+        "population_count": 271959,
+        "population_share": 0.05015150065031592,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "SO",
+        "sample_count": 0,
+        "sample_share": 0.0,
+        "sample_ci95": [
+          0.0,
+          0.02497113914571871
+        ],
+        "population_count": 2847,
+        "population_share": 0.0005250104697820238,
+        "population_inside_sample_ci": true
+      }
+    ],
+    "type": [
+      {
+        "value": "CIC",
+        "sample_count": 2,
+        "sample_share": 0.013333333333333334,
+        "sample_ci95": [
+          0.0036640523882232115,
+          0.047307856380276334
+        ],
+        "population_count": 45981,
+        "population_share": 0.008479278683191864,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "LLP",
+        "sample_count": 2,
+        "sample_share": 0.013333333333333334,
+        "sample_ci95": [
+          0.0036640523882232115,
+          0.047307856380276334
+        ],
+        "population_count": 49081,
+        "population_share": 0.009050944456400251,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "limited by guarantee",
+        "sample_count": 2,
+        "sample_share": 0.013333333333333334,
+        "sample_ci95": [
+          0.0036640523882232115,
+          0.047307856380276334
+        ],
+        "population_count": 153709,
+        "population_share": 0.02834521752712508,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "other",
+        "sample_count": 0,
+        "sample_share": 0.0,
+        "sample_ci95": [
+          0.0,
+          0.02497113914571871
+        ],
+        "population_count": 8557,
+        "population_share": 0.0015779819423690825,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "private limited",
+        "sample_count": 144,
+        "sample_share": 0.96,
+        "sample_ci95": [
+          0.9154854608728422,
+          0.9815410911130964
+        ],
+        "population_count": 5165421,
+        "population_share": 0.9525465773909138,
+        "population_inside_sample_ci": true
+      }
+    ],
+    "year_band": [
+      {
+        "value": "2010-2015",
+        "sample_count": 24,
+        "sample_share": 0.16,
+        "sample_ci95": [
+          0.10993931727556672,
+          0.22704105734352203
+        ],
+        "population_count": 706686,
+        "population_share": 0.13031877374372297,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "2016-2019",
+        "sample_count": 27,
+        "sample_share": 0.18,
+        "sample_ci95": [
+          0.1267568486333268,
+          0.24922468041993318
+        ],
+        "population_count": 871644,
+        "population_share": 0.16073840039433873,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "2020-2022",
+        "sample_count": 19,
+        "sample_share": 0.12666666666666668,
+        "sample_ci95": [
+          0.082610643407449,
+          0.18936780715468765
+        ],
+        "population_count": 829680,
+        "population_share": 0.15299988990823657,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "2023-2024",
+        "sample_count": 21,
+        "sample_share": 0.14,
+        "sample_ci95": [
+          0.09342578874476014,
+          0.20455343144015736
+        ],
+        "population_count": 809618,
+        "population_share": 0.14930029031400863,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "2025-2026",
+        "sample_count": 45,
+        "sample_share": 0.3,
+        "sample_ci95": [
+          0.23240716608801582,
+          0.3775812895702717
+        ],
+        "population_count": 1372728,
+        "population_share": 0.2531424559757422,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "<=2009",
+        "sample_count": 14,
+        "sample_share": 0.09333333333333334,
+        "sample_ci95": [
+          0.056411348659597745,
+          0.15056517784558682
+        ],
+        "population_count": 832393,
+        "population_share": 0.15350018966395088,
+        "population_inside_sample_ci": false
+      }
+    ],
+    "accounts": [
+      {
+        "value": "ACCOUNTS TYPE NOT AVAILABLE",
+        "sample_count": 0,
+        "sample_share": 0.0,
+        "sample_ci95": [
+          0.0,
+          0.02497113914571871
+        ],
+        "population_count": 1009,
+        "population_share": 0.00018606798876363262,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "AUDIT EXEMPTION SUBSIDIARY",
+        "sample_count": 2,
+        "sample_share": 0.013333333333333334,
+        "sample_ci95": [
+          0.0036640523882232115,
+          0.047307856380276334
+        ],
+        "population_count": 36252,
+        "population_share": 0.006685170196887224,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "AUDITED ABRIDGED",
+        "sample_count": 0,
+        "sample_share": 0.0,
+        "sample_ci95": [
+          0.0,
+          0.02497113914571871
+        ],
+        "population_count": 1110,
+        "population_share": 0.0002046932284713897,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "DORMANT",
+        "sample_count": 19,
+        "sample_share": 0.12666666666666668,
+        "sample_ci95": [
+          0.082610643407449,
+          0.18936780715468765
+        ],
+        "population_count": 616392,
+        "population_share": 0.11366780944498814,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "FILING EXEMPTION SUBSIDIARY",
+        "sample_count": 0,
+        "sample_share": 0.0,
+        "sample_ci95": [
+          0.0,
+          0.02497113914571871
+        ],
+        "population_count": 533,
+        "population_share": 9.828963132905469e-05,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "FULL",
+        "sample_count": 1,
+        "sample_share": 0.006666666666666667,
+        "sample_ci95": [
+          0.0011777710231334546,
+          0.036793752933975674
+        ],
+        "population_count": 73345,
+        "population_share": 0.013525427785796466,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "GROUP",
+        "sample_count": 1,
+        "sample_share": 0.006666666666666667,
+        "sample_ci95": [
+          0.0011777710231334546,
+          0.036793752933975674
+        ],
+        "population_count": 26608,
+        "population_share": 0.004906736417267331,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "MEDIUM",
+        "sample_count": 0,
+        "sample_share": 0.0,
+        "sample_ci95": [
+          0.0,
+          0.02497113914571871
+        ],
+        "population_count": 6159,
+        "population_share": 0.0011357708055453055,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "MICRO ENTITY",
+        "sample_count": 56,
+        "sample_share": 0.37333333333333335,
+        "sample_ci95": [
+          0.2999970542949877,
+          0.45299563428859446
+        ],
+        "population_count": 1857493,
+        "population_share": 0.34253715228198833,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "NO ACCOUNTS FILED",
+        "sample_count": 39,
+        "sample_share": 0.26,
+        "sample_ci95": [
+          0.19642034813317322,
+          0.33556579865677183
+        ],
+        "population_count": 1275628,
+        "population_share": 0.23523640869234405,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "PARTIAL EXEMPTION",
+        "sample_count": 0,
+        "sample_share": 0.0,
+        "sample_ci95": [
+          0.0,
+          0.02497113914571871
+        ],
+        "population_count": 9,
+        "population_share": 1.6596748254437002e-06,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "SMALL",
+        "sample_count": 2,
+        "sample_share": 0.013333333333333334,
+        "sample_ci95": [
+          0.0036640523882232115,
+          0.047307856380276334
+        ],
+        "population_count": 62800,
+        "population_share": 0.011580842115318265,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "TOTAL EXEMPTION FULL",
+        "sample_count": 28,
+        "sample_share": 0.18666666666666668,
+        "sample_ci95": [
+          0.13242330549709996,
+          0.25655860836755046
+        ],
+        "population_count": 1303559,
+        "population_share": 0.2403871173089516,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "TOTAL EXEMPTION SMALL",
+        "sample_count": 0,
+        "sample_share": 0.0,
+        "sample_ci95": [
+          0.0,
+          0.02497113914571871
+        ],
+        "population_count": 1906,
+        "population_share": 0.00035148224636618805,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "UNAUDITED ABRIDGED",
+        "sample_count": 2,
+        "sample_share": 0.013333333333333334,
+        "sample_ci95": [
+          0.0036640523882232115,
+          0.047307856380276334
+        ],
+        "population_count": 159946,
+        "population_share": 0.029495372181157564,
+        "population_inside_sample_ci": true
+      }
+    ],
+    "vat_proxy": [
+      {
+        "value": "dormant",
+        "sample_count": 20,
+        "sample_share": 0.13333333333333333,
+        "sample_ci95": [
+          0.08799732892586415,
+          0.19698150644766288
+        ],
+        "population_count": 647637,
+        "population_share": 0.11942964721398686,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "no_conclusion",
+        "sample_count": 94,
+        "sample_share": 0.6266666666666667,
+        "sample_ci95": [
+          0.5470043657114055,
+          0.7000029457050124
+        ],
+        "population_count": 3571518,
+        "population_share": 0.6586176125798926,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "too_new",
+        "sample_count": 36,
+        "sample_share": 0.24,
+        "sample_ci95": [
+          0.17869214008148449,
+          0.3142928522742892
+        ],
+        "population_count": 1203594,
+        "population_share": 0.22195274020612055,
+        "population_inside_sample_ci": true
+      }
+    ],
+    "london": [
+      {
+        "value": "London",
+        "sample_count": 36,
+        "sample_share": 0.24,
+        "sample_ci95": [
+          0.17869214008148449,
+          0.3142928522742892
+        ],
+        "population_count": 1121797,
+        "population_share": 0.2068686933509185,
+        "population_inside_sample_ci": true
+      },
+      {
+        "value": "not London",
+        "sample_count": 114,
+        "sample_share": 0.76,
+        "sample_ci95": [
+          0.6857071477257108,
+          0.8213078599185155
+        ],
+        "population_count": 4300952,
+        "population_share": 0.7931313066490815,
+        "population_inside_sample_ci": true
+      }
+    ]
+  }
+}
