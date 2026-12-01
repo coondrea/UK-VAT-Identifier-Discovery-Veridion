@@ -261,21 +261,28 @@ They are re-searched periodically instead.
 
 ### 1. Pointing the checksum at HMRC's checker
 Only the last two digits are check digits, and there are two valid schemes, so roughly 2 in 100
-nine-digit numbers pass: about 10^7 x 2 = 20 million candidates. Checking each one against HMRC and
-matching the returned name to Companies House would, in principle, be the most complete discovery
-route of all, because it turns the backwards-only verifier into a reverse lookup.
-At an assumed 3 requests/second, one pass takes about 77 days (20,000,000 / 3 / 86,400).
+nine-digit numbers pass: exactly 20,615,843 of 10^9 (2.06%) under the rule in
+`scripts/vat_checksum.py` ([calculation](evidence/checksum_valid_share.txt)). This is an upper
+bound: the code accepts both schemes for every number, and if HMRC uses each scheme only for
+certain number ranges, the real space is smaller (not verified; the checksum was tested on only
+3 real numbers). Checking each candidate against HMRC and matching the returned name to Companies
+House would, in principle, be the most complete discovery route of all, because it turns the
+backwards-only verifier into a reverse lookup.
+At an assumed 3 requests/second, one pass takes about 80 days (20,615,843 / 3 / 86,400 = 79.5).
 I don't think it's a good idea for a product:
-- It uses a service against its evident intent. HMRC rate-limits applications precisely to stop
-  bulk use, and production access is granted after a manual review of what your software does.
-  Spreading calls across several applications to go faster would be circumvention.
+- It uses a service against its evident intent. HMRC's own API specification says the API is
+  "for the sole purpose of allowing traders to do due diligence on VAT-registered businesses"
+  (`evidence/hmrc_check_vat_v2_openapi.yaml`, line 15). HMRC rate-limits each application, and
+  production access is granted after a manual review of what your software does. Spreading calls
+  across several applications to go faster would be circumvention.
 - The product would depend on access HMRC can revoke at any time.
 - The results include sole traders, whose registered name and address are often a private person's
   home: personal data with no clear lawful basis for resale.
 - It doesn't remove entity resolution: the name returned by HMRC still has to be matched to a
   company, with the reused-name and related-entity problems I found.
 Hypothesis, untested: some aggregators may have built their data this way. The same "12 May 2016"
-date appears on many of their pages, which looks more like a collection date than a registration date.
+date appears on several of their pages (including Tesco and John Lewis), observed manually, which
+looks more like a collection date than a registration date.
 
 ### 2. Keeping the dataset current
 - Diff the monthly Companies House snapshot (or use its change stream): new incorporations,
@@ -294,21 +301,27 @@ There is no complete reference, so I would build a small one and watch internal 
 - A gold set of ~1,000 randomly sampled companies researched by people, re-audited monthly. It gives
   an estimated coverage and false-positive rate with confidence intervals, like my Wilson intervals,
   not a guess.
-- Consistency alarms that need no reference: one VAT number linked to two companies; VAT registration
-  ended before incorporation; HMRC name differs from the legal name; company dissolved but number still
-  served. Each of these is a known false-positive mechanism from my sample.
+- Consistency alarms that need no reference.
+  - Observed in my sample: VAT registration ended before incorporation (Blisswell); HMRC name
+    differs from the legal name (New Leaf); one number tied to two companies (New Leaf and its
+    sister company at the same address).
+  - Logical rules, not observed in my sample: company dissolved but number still served.
 - Trends, not just levels: a sudden rise in name-match failures or invalid re-checks usually means a
   source changed.
 - Customer feedback: invoice matches that fail downstream are labelled errors worth collecting.
 
 ### 4. Sources I wouldn't be comfortable using in a product
-- Third-party VAT aggregators: their terms forbid redistribution, they don't explain how a VAT number
-  is linked to a company, and in my small test the only number attached was wrong. At most a lead to
-  verify, never a source to resell.
+- Third-party VAT aggregators: the one whose terms I could read (Linkomat: vat-search.com,
+  btw-zoeken.nl) forbids retransmission; the other (vat-lookup.co.uk) had no readable terms (TLS
+  errors). Neither explains how a VAT number is linked to a company, and in my small test the only
+  number attached was wrong. At most a lead to verify, never a source to resell.
 - Brute-forcing HMRC's checker (topic 1).
 - Marketplaces or sites scraped against their terms of service, even where they display VAT numbers.
 - Anything exposing sole traders' personal data.
-Comfortable: Companies House (open licence), HMRC verification used per candidate, numbers a company
+Comfortable: Companies House (free public register; Companies House states the free data product is
+not under the Open Government Licence, but has said it places no restrictions on reuse; worth a legal
+check before resale, see [sources](evidence/sources.md)), HMRC verification used per candidate,
+numbers a company
 publishes itself on its own site, and bulk web corpora within their terms, always followed by HMRC
 verification and a strict legal-name match.
 
