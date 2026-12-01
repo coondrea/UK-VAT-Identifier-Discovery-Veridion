@@ -208,15 +208,22 @@ I found two real false-positive mechanisms in a tiny sample:
   name at the same postcode. A postcode match alone would have accepted it.
 Neither is caught by the checksum. Rules: never accept a name-only match; reject a VAT number whose
 registration ended before the company was incorporated; require exact legal-name match after
-normalisation (including removing whitespace, since HMRC returns names with broken spacing);
+normalisation (including removing whitespace: the gov.uk checker returned one name with broken
+spacing ("FEN CING LIMITE D"), so names should be compared with whitespace removed; this was seen
+once, on the web checker, not the API);
 send same-address/different-name cases to human review. At 4-5M companies, even a 1% false-positive
 rate is tens of thousands of invisible wrong joins for the customer.
 
 ### HMRC verification at scale
-Free, but rate-limited to ~3 requests/second per application, and production access requires an
-approved organisation (terms-of-use checklist and manual review). Verification is per candidate, not
-per company: a monthly re-check of 1M numbers takes about 3.9 days of continuous calls
-(1,000,000 / 3 / 86,400). Feasible, but it is a business and legal dependency, not only a technical one.
+Free, but HMRC rate-limits each application (HMRC Developer Hub reference guide, which gives no
+number); a third-party summary (apis.io, HMRC rate limits profile) puts the default at about
+3 requests/second. I treat 3/s as an approximate assumption ([sources](evidence/sources.md)).
+Production access requires completing a terms-of-use checklist (organisation details, marketing,
+development and service management practices, personal data handling, software security),
+followed by manual review by HMRC (about 2 weeks according to HMRC documentation). Verification is
+per candidate, not per company: assuming 3/s, a monthly re-check of 1M numbers takes about 3.9 days
+of continuous calls (1,000,000 / 3 / 86,400). Feasible, but it is a business and legal dependency,
+not only a technical one.
 
 ### Annotation team
 1. **Gold set:** ~1,000 randomly sampled active companies researched in depth by people. This is the
@@ -234,8 +241,9 @@ per company: a monthly re-check of 1M numbers takes about 3.9 days of continuous
 | Human review | ~10% of candidates ambiguous, ~£1.25 each | ~£0.13 per candidate |
 | Commercial data | unknown until negotiated | measure on gold set first |
 
-The useful metric is **cost per verified number**, not per company searched: at my measured 1.3% web
-coverage, even £0.03 per company is about £2.30 per verified number. Only high-coverage sources
+The useful metric is **cost per verified number**, not per company searched: at £0.02 per company
+and my measured 1.3% web coverage, about £1.50 per verified number from the web layer alone, before
+human review. Only high-coverage sources
 (invoices, partnerships) make the product economically viable.
 
 "Too new" companies (22.2%) are not excluded: one verified match in my sample had no accounts filed yet.
