@@ -1,0 +1,174 @@
+# UK VAT Identifier Discovery
+
+Can a UK company VAT dataset be built from the open web? This repo is my answer for a
+random sample of active UK companies, with the evidence for every number. The full
+experiment trail, with dates, commands and raw results, is in
+[RESEARCH_LOG.md](RESEARCH_LOG.md). Raw outputs are in [evidence/](evidence/).
+
+## Summary
+
+- **Sample:** 150 active UK companies drawn uniformly at random from the Companies House
+  register (rejection sampling over company numbers, fixed seed, 603 numbers tried).
+- **Free website discovery** ties a website to the company for 24.0% of them (95% CI
+  17.9–31.4%), but only 2.0% (0.7–5.7%) show a VAT number on the pages we read.
+- **Verified coverage:** 2 of 150 = 1.3% (0.4–4.7%) passed all three conditions (local
+  checksum, valid at HMRC, HMRC name = Companies House name).
+- **False positives:** 1 of 3 website candidates (33%, CI 6–79%, n = 3 so very wide), a
+  sister company at the same address. On a separate aggregator test, 1 of 3 companies had
+  a VAT number attached, and it was wrong (a stale number from an earlier same-name company).
+- **Not found ≠ not registered:** 37.3% of the sample is dormant or too new to have filed
+  accounts. For the other 62.7% free data cannot tell "not registered" from "not published".
+- **Conclusion so far:** the open web gives a VAT number for a few percent of random companies.
+  The hard part is attaching a number to the right company: checksum and HMRC validity
+  do not catch that, only a strict name match does.
+
+## Part 1: Research
+
+### Starting point and constraints
+
+- **Companies House bulk snapshot was down.** The bulk download page showed "Service
+  Unavailable" on 29 and 30 Nov 2026 (a third party reported the same on 27 Nov). I drew
+  the sample through the Companies House REST API instead (see Part 2).
+- **HMRC "Check a UK VAT number" API v2.0 works, but only in sandbox.** OAuth
+  client-credentials token and lookups confirmed on 30 Nov 2026 (HTTP 200 found, 404 not
+  found, 400 bad format; `evidence/hmrc_sandbox_check_run.json`). HMRC returns only the
+  name, address line 1, postcode and country, so matching relies on name + postcode.
+  The sandbox serves fixed mock data and does not enforce the checksum (1 of its 40 test
+  numbers passes it), so it says nothing about real coverage.
+- **Production access was not obtained.** The request needs a full terms-of-use checklist
+  and manual review (HMRC says around 2 weeks). Instead, candidates were checked by hand on
+  the public gov.uk checker. This limits how many numbers can be verified.
+
+### What worked, partly: company websites
+
+Domains guessed from the registered name (`.co.uk`, `.com`, `.uk`); homepage plus up to 5
+same-site pages (contact, terms, privacy, about, legal); regex for a VAT number within
+60 characters after the word "VAT"; local checksum. A site counts as the company's only if
+it shows the company number or exact name + postcode (tier 1), or, as a weaker tier 2,
+the registered name. Polite crawling: named User-Agent, robots.txt, 1 request/second.
+
+On 150 random companies (`evidence/website_funnel_run_150.json`):
+
+| Stage | Companies | Share (95% CI) |
+|---|---|---|
+| Any guessed domain answered | 55 | 36.7% (29.4–44.6%) |
+| Site tied to the company (tier 1 or 2) | 36 | 24.0% (17.9–31.4%) |
+| ... tier 1 (company number on the site) | 7 | 4.7% (2.3–9.3%) |
+| VAT candidate on a tied site | 3 | 2.0% (0.7–5.7%) |
+| Verified (found) | 2 | 1.3% (0.4–4.7%) |
+
+What was not obvious at the start: the losses are not mainly missing websites. Small
+companies' sites rarely print their company number (so ownership is hard to prove), and
+even on sites we could tie to the company, only 3 of 36 showed a VAT number.
+
+### Dead ends
+
+| Source | What I expected | What happened | Evidence |
+|---|---|---|---|
+| Companies House bulk snapshot | Free sampling frame for all live companies | "Service Unavailable" on 29 and 30 Nov 2026 | RESEARCH_LOG.md, 30 Nov |
+| Companies House advanced search, wide date ranges | Find the latest company number per prefix | HTTP 500 past 10,000 results; results come oldest first, so wide queries silently miss the newest companies. Worked around with 3-day windows | log entries of 30 Nov, `evidence/ch_sample_run_stdout.txt` |
+| HMRC EORI API as a discovery source | VAT number hidden inside the EORI | The relationship EORI = GB + VAT + 000 held for 3 of 3 real numbers (and failed for an altered control), but the API takes EORIs, not names, so it cannot discover anything. It returned no name or address for any of the 3, so it cannot confirm which company a number belongs to either | `evidence/eori_check_run.json` |
+| Third-party VAT aggregators (vat-search.com / btw-zoeken.nl, one Austrian operator; vat-lookup.co.uk) | A ready-made VAT-to-company mapping | Terms forbid retransmission and limit free use to 3 lookups a week; provenance is vague ("connected to public institutions"); vat-lookup.co.uk has no readable terms. On 3 random companies looked up by hand: 1 had a number, and it was wrong | log entries of 30 Nov and 1 Dec; numbers kept out of the repo |
+| Companies House accounts category as a VAT signal | Separate "not registered" from "not found" | Helps only at the edges: dormant (13.3%) and too new (24.0%). Micro-entities can have up to £1m turnover, far above the £90k VAT threshold, so 62.7% get no conclusion. A "too new" company turned out to be VAT-registered | `evidence/accounts_category_150.json` |
+
+### How wrong numbers get attached to companies (two mechanisms seen)
+
+1. **Name reuse after dissolution (aggregator).** The number linked to a 2019 company had
+   a VAT registration that ended in 2016, at another address. It passes the checksum (it
+   was once real), but gov.uk says "not registered". Rule added: reject a candidate whose
+   registration ended before the company was incorporated; never link on name alone.
+2. **Related entities at the same address (website).** A shed company's site showed the
+   VAT number of a sister company that shares its registered office. Valid at HMRC, same
+   postcode as Companies House. Only the name check rejected it, so a postcode or address
+   match alone is not enough.
+
+## Part 2: Proof of concept
+
+### Sample
+
+- **Frame:** all companies ever registered under the prefixes none (England & Wales), SC,
+  NI, OC, SO and NC. Excluded and documented: FC/BR overseas entities, RC, IP/SP/NP
+  mutuals, SE/SZ and other rare prefixes.
+- **Method:** company numbers are issued in sequence within each prefix. I found the
+  highest issued number per prefix, drew a number uniformly over the union of all prefix
+  ranges (each prefix weighted by its range size), looked it up, and kept it only if the
+  company is active. This gives a uniform random sample of active companies, without
+  choosing companies that are likely to publish a VAT number. Seed 20261130
+  (`scripts/ch_random_sample.py`).
+- **Result:** 603 numbers tried, 150 accepted (24.9%); the rejects were 261 dissolved,
+  191 HTTP 404, 1 in liquidation. The first 20 were drawn first and analysed on their own;
+  the 150 contains them as its first 20 (the draws were replayed and checked).
+
+### Verification rule ("found")
+
+A number counts as found only if all three hold:
+1. it passes the UK VAT checksum locally (`scripts/vat_checksum.py`);
+2. HMRC confirms it is registered (manual gov.uk check, screenshots in `evidence/`);
+3. the HMRC name equals the Companies House name after normalisation (upper case, no
+   punctuation, no whitespace, LIMITED → LTD). The address is recorded but not required,
+   because the VAT address can be a trading address.
+
+The name rule was fixed before the checks. Whitespace is removed completely because
+gov.uk returned one name with broken spacing.
+
+### Results (n = 150)
+
+| Measure | Count | Share | 95% Wilson CI |
+|---|---|---|---|
+| Dormant (probably not VAT-registered) | 20 | 13.3% | 8.8–19.7% |
+| Too new (no accounts yet, < 21 months) | 36 | 24.0% | 17.9–31.4% |
+| No conclusion from accounts | 94 | 62.7% | 54.7–70.0% |
+| Any guessed domain answered | 55 | 36.7% | 29.4–44.6% |
+| Tier 1 site | 7 | 4.7% | 2.3–9.3% |
+| Tier 2 site | 29 | 19.3% | 13.8–26.4% |
+| Company with a VAT candidate | 3 | 2.0% | 0.7–5.7% |
+| ... passing the checksum | 3 | 2.0% | 0.7–5.7% |
+| **Found (verified)** | **2** | **1.3%** | **0.4–4.7%** |
+| False positives among candidates | 1 of 3 | 33.3% | 6.1–79.2% |
+
+Aggregator (separate test, 3 random companies, manual free lookups): 1 of 3 had a number
+attached; 0 of 1 was correct.
+
+### What these numbers don't capture
+
+- **The false-positive rate rests on 3 candidates.** It shows that false positives
+  happen, not how often.
+- **Only part of each site was read:** homepage plus 5 linked pages, no JavaScript, and
+  domains guessed from the registered name only. Brand domains that differ from the
+  registered name are missed.
+- **The accounts breakdown cannot be validated** against any ground truth. It is a
+  description of the sample, not a measured rate of non-registration.
+- **Verification was manual on gov.uk,** which does not scale and was done once (on 1 Dec 2026).
+- **The sample is small for subgroups:** only 10 of 150 are not England & Wales limited
+  companies (5 Scottish, 3 Northern Irish, 2 LLPs), so nothing can be said about
+  Scotland, Northern Ireland or LLPs separately.
+
+## Part 3: What I'd do with real resources
+
+### Coverage: sources and how they change the numbers
+
+### Accuracy: matching and false-positive control
+
+### Cost per company
+
+### What breaks first
+
+### What I'd monitor in production
+
+## Debate topics
+
+### 1. Enumerating valid VAT numbers against HMRC's checker
+
+### 2. Keeping the dataset current
+
+### 3. Knowing the dataset is wrong at scale, with nothing to compare against
+
+### 4. Sources I would not use in a product we sell
+
+## Repo layout
+
+- `scripts/`: one script per experiment (see the docstring at the top of each).
+- `data/`: the sampled companies (`sample_companies.json`, `sample_companies_150.json`).
+- `evidence/`: raw outputs, API specs, screenshots. `evidence/private/` is gitignored and
+  holds aggregator numbers that their terms do not allow us to republish.
+- `RESEARCH_LOG.md`: every experiment, including failures, in order.
